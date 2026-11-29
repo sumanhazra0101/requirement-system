@@ -15,7 +15,21 @@ COMMANDS = {
     "conformance": "check the orchestrator against the master architecture",
     "schemas": "check schemas against the spec examples",
 }
-HANDLERS = {}  # name -> callable(args); filled in by later tasks
+
+
+def _secrets(args):
+    from getpass import getpass
+
+    from reqagent.core.settings import set_secret
+
+    if len(args.args) != 2 or args.args[0] != "set":
+        print("usage: reqagent secrets set <name>", file=sys.stderr)
+        return 2
+    set_secret(args.args[1], getpass(f"{args.args[1]}: "))
+    return 0
+
+
+HANDLERS = {"secrets": _secrets}  # name -> callable(args); later tasks add theirs
 
 
 def main(argv=None):
