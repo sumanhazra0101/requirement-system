@@ -1,0 +1,67 @@
+{
+  "note": "Past data of RC-2026-0109 (Northgate Building Society, GenAI DLP pilot), approved 2026-09-03. Another customer with a similar decision in the same quarter: a decoy the precedent search must reject.",
+  "index_version": "pd-idx-1",
+  "records": [
+    {
+      "doc_id": "pd-RC-2026-0109-DEC-01",
+      "source_kind": "decision",
+      "text": "Logging only is accepted for internal GenAI tools during the pilot, until 31 December 2026.",
+      "fields": {
+        "case_id": "RC-2026-0109",
+        "account_id": "crm-acc-00890",
+        "product_area": "GenAI DLP",
+        "decided_at": "2026-09-03",
+        "decided_by_role": "security_owner",
+        "approved": true,
+        "entity": "Northgate Building Society",
+        "scope": "Internal chat assistant used by the mortgage operations team",
+        "decision_maker": "Fiona MacLeod, Head of Information Security",
+        "expires": "2026-12-31",
+        "compensating_controls": [
+          "Weekly review of the prompt log",
+          "Assistant limited to the mortgage operations network segment"
+        ]
+      },
+      "ref": "past_data:RC-2026-0109/decisions/DEC-01",
+      "vector_ref": "vec:pd-RC-2026-0109-DEC-01",
+      "index_version": "pd-idx-1"
+    },
+    {
+      "doc_id": "pd-RC-2026-0109-DEC-02",
+      "source_kind": "decision",
+      "text": "Uploads of customer documents to public GenAI tools are blocked for all staff.",
+      "fields": {
+        "case_id": "RC-2026-0109",
+        "account_id": "crm-acc-00890",
+        "product_area": "GenAI DLP",
+        "decided_at": "2026-09-03",
+        "decided_by_role": "security_owner",
+        "approved": true,
+        "entity": "Northgate Building Society",
+        "scope": "All staff, managed devices",
+        "decision_maker": "Fiona MacLeod, Head of Information Security",
+        "expires": null
+      },
+      "ref": "past_data:RC-2026-0109/decisions/DEC-02",
+      "vector_ref": "vec:pd-RC-2026-0109-DEC-02",
+      "index_version": "pd-idx-1"
+    },
+    {
+      "doc_id": "pd-RC-2026-0109-FR-02",
+      "source_kind": "requirement",
+      "text": "Warn, and do not block, when staff paste text into sanctioned GenAI tools.",
+      "fields": {
+        "case_id": "RC-2026-0109",
+        "account_id": "crm-acc-00890",
+        "product_area": "GenAI DLP",
+        "decided_at": "2026-09-03",
+        "decided_by_role": "security_owner",
+        "approved": true,
+        "entity": "Northgate Building Society"
+      },
+      "ref": "past_data:RC-2026-0109/requirements/FR-02",
+      "vector_ref": "vec:pd-RC-2026-0109-FR-02",
+      "index_version": "pd-idx-1"
+    }
+  ]
+}

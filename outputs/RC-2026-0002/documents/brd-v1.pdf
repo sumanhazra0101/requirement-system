@@ -1,0 +1,155 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R /Annots [] >>
+endobj
+6 0 obj
+<< /Length 3651 >>
+stream
+BT /F2 9 Tf 50 812 Td (ai and security for Globex - draft) Tj ET
+BT /F2 15 Tf 50 772 Td (Business Requirements Document: ai and security for Globex) Tj ET
+BT /F1 9 Tf 50 759 Td () Tj ET
+BT /F1 9 Tf 50 746 Td (Case RC-2026-0002 � Document brd-RC-2026-0002 � Version 1 � Round 1) Tj ET
+BT /F1 9 Tf 50 733 Td (Status: DRAFT, awaiting review � Generated 29 Nov 2026, 22:36 UTC) Tj ET
+BT /F1 9 Tf 50 720 Td (Content hash sha256:64869b6cdf5cdf14d0fd5c691b8c3d2099a6910fa4b65afef142cfd3dfd61acd) Tj ET
+BT /F1 9 Tf 50 707 Td () Tj ET
+BT /F2 12 Tf 50 694 Td (How to read this document) Tj ET
+BT /F1 9 Tf 50 681 Td () Tj ET
+BT /F1 9 Tf 50 668 Td (Each requirement says what is needed and why. Every reason under Why comes only from the evidence it) Tj ET
+BT /F1 9 Tf 50 655 Td (cites; nothing in it is new information. Checks show what was verified against live systems and) Tj ET
+BT /F1 9 Tf 50 642 Td (policies. Marks show where a requirement doesn't match a policy, rests on something unconfirmed, or) Tj ET
+BT /F1 9 Tf 50 629 Td (is incomplete. Evidence references \(E for case material, F for findings, P for policies\) are listed) Tj ET
+BT /F1 9 Tf 50 616 Td (at the end.) Tj ET
+BT /F1 9 Tf 50 603 Td () Tj ET
+BT /F2 12 Tf 50 590 Td (Summary) Tj ET
+BT /F1 9 Tf 50 577 Td () Tj ET
+BT /F1 9 Tf 50 564 Td () Tj ET
+BT /F1 9 Tf 50 551 Td () Tj ET
+BT /F1 9 Tf 50 538 Td (Requirements   2 \(2 not yet set\)) Tj ET
+BT /F1 9 Tf 50 525 Td (Open questions   3) Tj ET
+BT /F1 9 Tf 50 512 Td (Marks   3, on FR-01, FR-02) Tj ET
+BT /F1 9 Tf 50 499 Td (Estimates pending   2 \(from engineering\)) Tj ET
+BT /F1 9 Tf 50 486 Td (Sources   internal_note_2026-11-25.md) Tj ET
+BT /F1 9 Tf 50 473 Td () Tj ET
+BT /F2 12 Tf 50 460 Td (Requirements) Tj ET
+BT /F1 9 Tf 50 447 Td () Tj ET
+BT /F2 11 Tf 50 434 Td (FR-01: Paste control with data profiles) Tj ET
+BT /F1 9 Tf 50 421 Td () Tj ET
+BT /F1 9 Tf 50 408 Td (The solution shall provide paste control with data profiles, tracked as ticket DLP-544.) Tj ET
+BT /F1 9 Tf 50 395 Td () Tj ET
+BT /F1 9 Tf 50 382 Td () Tj ET
+BT /F1 9 Tf 50 369 Td () Tj ET
+BT /F1 9 Tf 50 356 Td (Criticality   Not set \(no source states it\)) Tj ET
+BT /F1 9 Tf 50 343 Td (Tracked in   DLP-544) Tj ET
+BT /F1 9 Tf 50 330 Td () Tj ET
+BT /F1 9 Tf 50 317 Td (Why) Tj ET
+BT /F1 9 Tf 50 304 Td () Tj ET
+BT /F1 9 Tf 50 291 Td (1. The customer's note names paste control with data profiles as a piece of work tracked under) Tj ET
+BT /F1 9 Tf 50 278 Td (ticket DLP-544. [E1]) Tj ET
+BT /F1 9 Tf 50 265 Td () Tj ET
+BT /F1 9 Tf 50 252 Td (Therefore: The topic is about DLP controls, and the ticket names paste control with data profiles as) Tj ET
+BT /F1 9 Tf 50 239 Td (a control to deliver. So the solution is expected to provide it, with DLP-544 as its tracking) Tj ET
+BT /F1 9 Tf 50 226 Td (reference.) Tj ET
+BT /F1 9 Tf 50 213 Td () Tj ET
+BT /F1 9 Tf 50 200 Td (Checks) Tj ET
+BT /F1 9 Tf 50 187 Td () Tj ET
+BT /F1 9 Tf 50 174 Td (- Not verified against a live system) Tj ET
+BT /F1 9 Tf 50 161 Td () Tj ET
+BT /F1 9 Tf 50 148 Td (Marks) Tj ET
+BT /F1 9 Tf 50 135 Td () Tj ET
+BT /F1 9 Tf 50 122 Td (- ! Unconfirmed basis: FR-01 'shall provide paste control with data profiles' rests on 'the solution) Tj ET
+BT /F1 9 Tf 50 109 Td (is expected to provide it', inferred from 'Paste control with data profiles is ticket DLP-544.') Tj ET
+BT /F1 9 Tf 50 96 Td () Tj ET
+BT /F2 11 Tf 50 83 Td (FR-02: Weekly summary ranking users) Tj ET
+BT /F1 6.5 Tf 50 25 Td (RC-2026-0002 - brd-RC-2026-0002 v1 - draft - page 1 of 2 - sha256:64869b6cdf5cdf14d0fd5c691b8c3d2099a6910fa4b65afef142cfd3dfd61acd) Tj ET
+q 0.85 g BT /F2 60 Tf 0.7071 0.7071 -0.7071 0.7071 150 250 Tm (DRAFT) Tj ET Q
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R /Annots [9 0 R] >>
+endobj
+8 0 obj
+<< /Length 3162 >>
+stream
+BT /F2 9 Tf 50 812 Td (ai and security for Globex - draft) Tj ET
+BT /F1 9 Tf 50 772 Td () Tj ET
+BT /F1 9 Tf 50 759 Td (The solution shall provide a weekly summary that ranks users.) Tj ET
+BT /F1 9 Tf 50 746 Td () Tj ET
+BT /F1 9 Tf 50 733 Td () Tj ET
+BT /F1 9 Tf 50 720 Td () Tj ET
+BT /F1 9 Tf 50 707 Td (Criticality   Not set \(no source states it\)) Tj ET
+BT /F1 9 Tf 50 694 Td () Tj ET
+BT /F1 9 Tf 50 681 Td (Why) Tj ET
+BT /F1 9 Tf 50 668 Td () Tj ET
+BT /F1 9 Tf 50 655 Td (1. The customer says the weekly summary ranks users. [E1]) Tj ET
+BT /F1 9 Tf 50 642 Td () Tj ET
+BT /F1 9 Tf 50 629 Td (Therefore: A summary that ranks users must be produced every week, so the solution shall provide it.) Tj ET
+BT /F1 9 Tf 50 616 Td (The past-case lookup found no record, so nothing more about the ranking is assumed.) Tj ET
+BT /F1 9 Tf 50 603 Td () Tj ET
+BT /F1 9 Tf 50 590 Td (Checks) Tj ET
+BT /F1 9 Tf 50 577 Td () Tj ET
+BT /F1 9 Tf 50 564 Td (- Not verified against a live system) Tj ET
+BT /F1 9 Tf 50 551 Td () Tj ET
+BT /F1 9 Tf 50 538 Td (Marks) Tj ET
+BT /F1 9 Tf 50 525 Td () Tj ET
+BT /F1 9 Tf 50 512 Td (- ! Ambiguous: FR-02 'ranks users' gives no ranking basis, and the acceptance criterion 'lists users) Tj ET
+BT /F1 9 Tf 50 499 Td (in ranked order' gives no sort key or direction.) Tj ET
+BT /F1 9 Tf 50 486 Td (- ! Ambiguous: FR-02 'A summary is produced once for each week' does not define a week boundary or) Tj ET
+BT /F1 9 Tf 50 473 Td (time zone.) Tj ET
+BT /F1 9 Tf 50 460 Td () Tj ET
+BT /F2 12 Tf 50 447 Td (Open questions) Tj ET
+BT /F1 9 Tf 50 434 Td () Tj ET
+BT /F1 9 Tf 50 421 Td (Question   Raised) Tj ET
+BT /F1 9 Tf 50 408 Td () Tj ET
+BT /F1 9 Tf 50 395 Td (Q1   Someone needs to say which one applies to DevAssist in Pune.   internal_note_2026-11-25.md,) Tj ET
+BT /F1 9 Tf 50 382 Td (Internal note: Globex follow-up \(Northwind Cyber only\), line 8 [E1]) Tj ET
+BT /F1 9 Tf 50 369 Td (Q2   Globex would have to sanction it on their side first.   internal_note_2026-11-25.md, Internal) Tj ET
+BT /F1 9 Tf 50 356 Td (note: Globex follow-up \(Northwind Cyber only\), line 8 [E1]) Tj ET
+BT /F1 9 Tf 50 343 Td (Q3   Teams desktop is new in the email of 26 November.   internal_note_2026-11-25.md, Internal note:) Tj ET
+BT /F1 9 Tf 50 330 Td (Globex follow-up \(Northwind Cyber only\), line 8 [E1]) Tj ET
+BT /F1 9 Tf 50 317 Td () Tj ET
+BT /F2 12 Tf 50 304 Td (Notes from the checks) Tj ET
+BT /F1 9 Tf 50 291 Td () Tj ET
+BT /F1 9 Tf 50 278 Td (- Topic T5 has neither a requirement nor an open question.) Tj ET
+BT /F1 9 Tf 50 265 Td () Tj ET
+BT /F2 12 Tf 50 252 Td (Evidence and sources) Tj ET
+BT /F1 9 Tf 50 239 Td () Tj ET
+BT /F1 9 Tf 50 226 Td (Ref   Where   Quote) Tj ET
+BT /F1 9 Tf 50 213 Td () Tj ET
+BT /F1 9 Tf 50 200 Td (E1   internal_note_2026-11-25.md, Internal note: Globex follow-up \(Northwind Cyber only\), line 8) Tj ET
+BT /F1 9 Tf 50 187 Td ("Paste control with data profiles is ticket DLP-544.") Tj ET
+BT /F1 6.5 Tf 50 25 Td (RC-2026-0002 - brd-RC-2026-0002 v1 - draft - page 2 of 2 - sha256:64869b6cdf5cdf14d0fd5c691b8c3d2099a6910fa4b65afef142cfd3dfd61acd) Tj ET
+q 0.85 g BT /F2 60 Tf 0.7071 0.7071 -0.7071 0.7071 150 250 Tm (DRAFT) Tj ET Q
+endstream
+endobj
+9 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 198 70 209] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0002/parts/part_1ee86ece_e1_0003) >> >>
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000218 00000 n 
+0000000320 00000 n 
+0000000467 00000 n 
+0000004170 00000 n 
+0000004322 00000 n 
+0000007536 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+7695
+%%EOF

@@ -1,0 +1,18 @@
+# Brain pass 2 (context-layer-spec.md C5): one call per case per run, under the organise lock.
+name: organise_topics
+version: 1.0.0
+step: organise_topics
+signature: reqagent.context.brain.OrganiseTopics
+reasoning: {mode: structured, max_tokens: 1500}
+instructions: |
+  You organise the items of one customer case into topics. Group items about the same subject into one topic; every item
+  belongs to exactly one topic, or is listed in `noise_item_ids`. Keep `seeded_topics` and their IDs, adding members and
+  needs to them where the items fit. A topic's members copy each item's ID and quote exactly. A topic keeps every open
+  need of its members that the case does not answer itself: each need copies `need` and `inputs` from the item named in
+  `from_item`, and has a need ID made of the topic ID, "-n" and a number (T4-n1). Set `after` to another need's ID when
+  that need must be answered first. List pairs of member items that contradict each other in `conflicts`, with a one-line
+  note. Set `status` to open, resolved_in_case (with `resolved_by`: the member item and quote that answers it), or
+  carried_over. In each topic's `evidence_notes`, give numbered notes on the evidence for the grouping, each need, each
+  conflict and each resolved_in_case; their `refs` are item IDs: a need's note cites its from_item, a conflict's both
+  of its items. Keep the notes under 1,500 tokens in all. The label is a short name for people.
+  If `errors` is not empty, your previous answer failed these checks: return a corrected answer.

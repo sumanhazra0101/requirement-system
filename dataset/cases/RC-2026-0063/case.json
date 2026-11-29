@@ -1,0 +1,25 @@
+{
+  "case_id": "RC-2026-0063",
+  "title": "Microsoft 365 Copilot pilot guardrails for Globex Bank AG",
+  "status": "done",
+  "classification": "internal",
+  "metadata": {
+    "account": {
+      "account_id": "crm-acc-00731",
+      "company": "Globex",
+      "industry": "Financial services",
+      "region": "EMEA"
+    },
+    "case_type": "customer_requirements",
+    "product_area": "Microsoft 365 data security"
+  },
+  "packages": [
+    "pkg-2026-03-30-0004"
+  ],
+  "approved": {
+    "review_id": "rev-RC-2026-0063-r1",
+    "decided_by_role": "security_owner",
+    "decided_at": "2026-04-16T10:20:00Z"
+  },
+  "past_data": "past_data.json"
+}

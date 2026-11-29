@@ -1,0 +1,20 @@
+# The master's worked example, case RC-2026-0142, approved at the first review.
+case_id: RC-2026-0142
+trace_id: tr-4f1c2a9e
+packages: [pkg-2026-10-15-0007]
+rounds:
+  - context:
+      tasks:
+        - {task_id: task-RC-2026-0142-live-0001, topic_id: T4, need_id: T4-n1, agent: live_system_verifier, depends_on: []}
+        - {task_id: task-RC-2026-0142-research-0001, topic_id: T7, need_id: T7-n1, agent: external_research, depends_on: []}
+        - {task_id: task-RC-2026-0142-live-0002, topic_id: T7, need_id: T7-n2, agent: live_system_verifier, depends_on: [task-RC-2026-0142-research-0001]}
+        - {task_id: task-RC-2026-0142-past-0001, topic_id: T9, need_id: T9-n1, agent: precedent, depends_on: []}
+      open_question_ids: [T11-n1]
+    agents:
+      task-RC-2026-0142-live-0001: answered
+      task-RC-2026-0142-research-0001: answered
+      task-RC-2026-0142-live-0002: answered
+      task-RC-2026-0142-past-0001: not_found
+    consolidation: completed
+    publish: ok
+    review: {decision: approved}

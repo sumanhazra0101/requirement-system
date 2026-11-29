@@ -1,0 +1,13 @@
+{
+  "event": "review.decided",
+  "run_id": "run-RC-2026-0142-02",
+  "case_id": "RC-2026-0142",
+  "review_id": "rev-RC-2026-0142-r2",
+  "round": 2,
+  "decision": "approved",
+  "decided_by": "u-rev-1",
+  "role": "requirement_owner",
+  "channel": "inbox",
+  "feedback": [],
+  "decided_at": "2026-10-18T16:00:00Z"
+}

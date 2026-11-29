@@ -1,0 +1,21 @@
+{
+  "event": "review.decided",
+  "run_id": "run-RC-2026-0142-01",
+  "case_id": "RC-2026-0142",
+  "review_id": "rev-RC-2026-0142-r1",
+  "round": 1,
+  "decision": "rejected",
+  "decided_by": "u-rev-1",
+  "role": "requirement_owner",
+  "channel": "slack",
+  "feedback": [
+    { "feedback_id": "fb-r1-01", "type": "answer", "about": { "question_id": "T11-n1" },
+      "comment": "Block for contractors too. They are covered like employees." },
+    { "feedback_id": "fb-r1-02", "type": "edit", "about": { "req_id": "FR-07" },
+      "comment": "Internal tools must block restricted data as well. Logging only is not acceptable." },
+    { "feedback_id": "fb-r1-03", "type": "recheck", "about": { "req_id": "FR-09" },
+      "comment": "Check DLP-517 again. I think it was closed last week." }
+  ],
+  "feedback_key": "case/RC-2026-0142/reviews/rev-RC-2026-0142-r1.json",
+  "decided_at": "2026-10-17T11:30:00Z"
+}

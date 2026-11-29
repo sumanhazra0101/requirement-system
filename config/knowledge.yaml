@@ -1,0 +1,56 @@
+# Knowledge base collections (plan Phase K, Task K.1; decision D33). `case` and `past_data` are the spec's two indexes
+# (multi-agent-layer-spec.md §4.4): ingestion and the context layer fill them, and agents search them with case.search
+# and past_data.search. The other collections are filled by `reqagent knowledge index <collection> <folder>`, one per
+# folder of data/knowledge/. `readers` lists the agent IDs that may search a collection with knowledge.search (each also needs
+# role:knowledge_reader and knowledge.search in its definition). A change needs a second config_maintainer, as every configuration change does.
+# Chunk size and overlap are in characters (about 4 characters a token).
+collections:
+  - name: case
+    description: Each case's own parts (the case index).
+    owner_role: requirement_owner
+    classification: internal
+    readers: []
+    chunking: {size: 2000, overlap: 0}
+    embedding_model: qwen3-embedding:0.6b
+  - name: past_data
+    description: Approved requirements, decisions and answers of earlier cases (the past data index).
+    owner_role: requirement_owner
+    classification: internal
+    readers: []
+    chunking: {size: 2000, overlap: 0}
+    embedding_model: qwen3-embedding:0.6b
+  - name: company
+    description: Palo Alto Networks profile, financials, platforms, platformization strategy and acquisitions.
+    owner_role: config_maintainer
+    classification: public
+    readers: [external_research]
+    chunking: {size: 1200, overlap: 150}
+    embedding_model: qwen3-embedding:0.6b
+  - name: customers
+    description: Customer segments and regions, industry profiles, buying drivers and objections, and published case studies.
+    owner_role: config_maintainer
+    classification: public
+    readers: [external_research, precedent]
+    chunking: {size: 1200, overlap: 150}
+    embedding_model: qwen3-embedding:0.6b
+  - name: products
+    description: Enterprise DLP, AI Access Security, SaaS Security, Prisma Access and Browser, Prisma AIRS, deployment and licensing, and the GenAI DLP solution map.
+    owner_role: config_maintainer
+    classification: public
+    readers: [precedent, external_research, live_system_verifier]
+    chunking: {size: 1200, overlap: 150}
+    embedding_model: qwen3-embedding:0.6b
+  - name: compliance
+    description: GDPR, HIPAA, PCI DSS, SOX, EU AI Act, NIST AI RMF, India DPDP Act, and how Palo Alto Networks positions against them.
+    owner_role: privacy_owner
+    classification: public
+    readers: [policy, external_research]
+    chunking: {size: 1200, overlap: 150}
+    embedding_model: qwen3-embedding:0.6b
+  - name: market
+    description: GenAI DLP market sizing, analyst positioning, competitor profiles and the competitive landscape.
+    owner_role: config_maintainer
+    classification: public
+    readers: [external_research, precedent]
+    chunking: {size: 1200, overlap: 150}
+    embedding_model: qwen3-embedding:0.6b

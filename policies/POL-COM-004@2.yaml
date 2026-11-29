@@ -1,0 +1,11 @@
+# earlier version, kept: the registry never overwrites
+policy_id: POL-COM-004
+version: "2"
+kind: commercial
+title: Maximum discount
+statement: Discounts above 25% are not offered without written VP Sales approval.
+scope: {case_types: [customer_requirements], product_areas: ["*"], regions: ["*"]}
+check: {type: numeric_limit, field: discount_percent, max: 25}
+exception: {approver_role: vp_sales}
+owner: finance
+effective_from: 2025-01-01

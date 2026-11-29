@@ -1,0 +1,62 @@
+Message-ID: <20261020154200.7731@mail.globex.example>
+Date: Tue, 20 Oct 2026 17:42:00 +0200
+From: Priya Nair <priya.n@globex.example>
+To: Daniel Ortiz <daniel.ortiz@northwind.example>
+Cc: Leo Martins <leo.martins@northwind.example>, Katrin Vogel <katrin.vogel@globex.example>,
+ Elena Rossi <elena.rossi@globex.example>, Jonas Weber <jonas.weber@globex.example>,
+ Lukas Brandt <lukas.brandt@globex.example>, Petra Hoffmann <petra.hoffmann@globex.example>,
+ Hannah Fischer <hannah.fischer@globex.example>, Arjun Mehta <arjun.mehta@globex.example>
+Subject: Re: Globex GenAI DLP: follow-ups from the 14 Oct call
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Daniel, Leo,
+
+Thanks for the recap. I've collected the replies from my colleagues below, so you have everything in one place before the review of the draft. Five points from my side.
+
+1. Pilot users. Hannah's team has sent the pilot user list: 200 developers in two directory groups, GG-DLP-PILOT-FRA (100, Frankfurt, managed Windows and Mac) and GG-DLP-PILOT-PUN (100, Pune, managed Windows and Linux). Contractors are not in the pilot.
+
+2. New requirement from the works council. Block notifications must explain, in German and English, which rule stopped the action and why, and link to CP-17. Jonas will not agree to the pilot without it. I know from Leo's note that custom block pages are not supported on the firewalls or in Prisma Access, so please tell us how you would meet this.
+
+3. Retention. Katrin and Elena disagree (see below). I need a proposal that both can sign, not a choice between them.
+
+4. Review of the past. Elena asks that we review everything employees sent to ChatGPT Enterprise since the pilot started in March. Please confirm what is possible.
+
+5. Commercials. Petra's discount request is below. That is her call with your sales team, not mine, but she asked me to forward it.
+
+The timing is tight: the Pune logging exception ends with Q1 2027, the DPDP Phase III obligations start in May 2027, and Tomasz's PAN-OS upgrade window is in Q1. The pilot has to finish before all three.
+
+Best regards,
+Priya
+
+-- 
+Priya Nair
+Group CISO, Globex Bank AG
+Frankfurt am Main
+
+This e-mail is confidential and may contain privileged information. If you are not the intended recipient, please notify the sender and delete it. Globex Bank AG, Frankfurt am Main.
+
+On Tue, 20 Oct 2026 at 15:10, Petra Hoffmann <petra.hoffmann@globex.example> wrote:
+> Priya, for Northwind: for a three-year term covering 38,000 users we expect a discount of 28% on list price. That is in line with our other security contracts. The pricing calculator Northwind sent last week would not open in our procurement tool because of its macros, so please ask them for a plain spreadsheet.
+> Petra Hoffmann, Procurement, Globex Bank AG
+>
+> On Mon, 19 Oct 2026 at 18:31, Lukas Brandt <lukas.brandt@globex.example> wrote:
+>> DORA Art 30(2)(b) requires the contract to name the locations where data is processed. Northwind's answer so far is that processing happens in the lowest-latency location and that logs stay in the region chosen at onboarding. That is not a location list. I need the countries, per data type, before I can add the service to the register of information. DevAssist's model API is not in the register either, by the way.
+>> Lukas Brandt, Head of ICT Third-Party Risk
+>>
+>> On Mon, 19 Oct 2026 at 16:02, Elena Rossi <elena.rossi@globex.example> wrote:
+>>> From Legal and Compliance: we must be able to evidence every attempted transfer of Restricted data, including what was sent, for the regulatory period. For breach notification that means 72 hours under GDPR Art 33 and under the DPDP Rules; for the brokerage arm, MiFID II record-keeping may mean five to seven years. Please also review everything employees sent to ChatGPT Enterprise since rollout. And one open legal question I need Northwind's view on: if the DLP uses machine learning to profile employee behaviour, is it a high-risk system under AI Act Annex III point 4(b)?
+>>> Elena Rossi, General Counsel and Head of Compliance
+>>>
+>>> On Mon, 19 Oct 2026 at 11:47, Katrin Vogel <katrin.vogel@globex.example> wrote:
+>>>> From the data protection side: monitoring must be limited to the minimum necessary. Content snippets off, logs pseudonymised, no per-person analysis. A data protection impact assessment (GDPR Art 35) must be completed before any inspection of employee content starts, including the pilot. I understand the DLP keeps snippets for 90 days and that they can be turned off. Please turn them off.
+>>>> Dr Katrin Vogel, Group Data Protection Officer
+>>>>
+>>>> On Fri, 16 Oct 2026 at 09:15, Jonas Weber <jonas.weber@globex.example> wrote:
+>>>>> The group works council has to be involved under section 87(1) no. 6 BetrVG, because these logs show the employer what each person does. Before any rollout, including a pilot, we need a works agreement. It must exclude per-person performance analysis, and every block notification must explain the rule to the employee. We would also prefer masking over blocking where the rest of a prompt is harmless.
+>>>>> Jonas Weber, Chair, Group Works Council
+>>>>>
+>>>>> On Thu, 15 Oct 2026 at 10:05, Daniel Ortiz <daniel.ortiz@northwind.example> wrote:
+>>>>>> Priya, thanks for the call. Recap: source code is blocked, not logged; the desktop app is in scope; internal tools are logged, to be confirmed; phones and responses are gaps; I'll check the Codeloom Workspace plugin; contractors (block or warn) is open; the pilot user list by Friday.
+>>>>>> Daniel Ortiz, Director of Product, Northwind Cyber, +44 20 7946 0958

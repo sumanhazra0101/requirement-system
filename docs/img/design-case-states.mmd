@@ -1,0 +1,21 @@
+stateDiagram-v2
+    [*] --> collecting: package ready
+    collecting --> consolidating: every task closed
+    consolidating --> held: serious safety finding
+    held --> consolidating: owner decides
+    consolidating --> publishing_draft: documents built
+    publishing_draft --> awaiting_review: draft published
+    awaiting_review --> revising: sent back with feedback
+    revising --> collecting: revision plan runs
+    awaiting_review --> updating_context: approved
+    updating_context --> publishing_final: memory updated
+    awaiting_review --> closing: closed by reviewer
+    closing --> publishing_final: final documents built
+    publishing_final --> archiving: final version published
+    archiving --> done: approved case
+    archiving --> closed: closed case
+    collecting --> failed: a step failed
+    consolidating --> failed: a step failed
+    failed --> collecting: resumed by an admin
+    done --> [*]
+    closed --> [*]

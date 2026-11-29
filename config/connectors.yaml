@@ -1,0 +1,7 @@
+ticket_system:
+  transport: stdio
+  command: [python, mock_servers/tickets_mcp.py]
+  identity: svc:connector-ticket-system
+  read_only: true
+  tools: [get_issue, search_issues]
+  projects_by_account: {crm-acc-00731: [DLP], crm-acc-01187: [DLP]}   # plan B2: project allow-list (PA: no account)

@@ -1,0 +1,128 @@
+{
+  "note": "Past data written when RC-2026-0098 was approved (multi-agent-layer-spec.md section 4.4, past data index records). Seeds the Precedent Agent: on a later run, the search for 'last quarter' finds DEC-03 once the account filter is dropped. The other cases in dataset/cases are decoys the search must reject.",
+  "index_version": "pd-idx-1",
+  "records": [
+    {
+      "doc_id": "pd-RC-2026-0098-DEC-01",
+      "source_kind": "decision",
+      "text": "The sanctioned GenAI app list v1 for the Pune entity is GitHub Copilot Business and DevAssist.",
+      "fields": {
+        "case_id": "RC-2026-0098",
+        "account_id": "crm-acc-00412",
+        "product_area": "GenAI DLP",
+        "decided_at": "2026-08-20",
+        "decided_by_role": "security_owner",
+        "approved": true,
+        "decision_maker": "Arjun Mehta, site leader, Globex Technology & Operations India",
+        "entity": "Globex Technology & Operations India Pvt Ltd (Pune)",
+        "scope": "GenAI apps used from the Pune network",
+        "expires": "2027-03-31"
+      },
+      "ref": "past_data:RC-2026-0098/decisions/DEC-01",
+      "vector_ref": "vec:pd-RC-2026-0098-DEC-01",
+      "index_version": "pd-idx-1"
+    },
+    {
+      "doc_id": "pd-RC-2026-0098-DEC-02",
+      "source_kind": "decision",
+      "text": "Email DLP blocks card numbers (PAN) and Aadhaar numbers in outbound Exchange Online mail.",
+      "fields": {
+        "case_id": "RC-2026-0098",
+        "account_id": "crm-acc-00412",
+        "product_area": "GenAI DLP",
+        "decided_at": "2026-08-20",
+        "decided_by_role": "security_owner",
+        "approved": true,
+        "decision_maker": "Arjun Mehta, site leader, Globex Technology & Operations India",
+        "entity": "Globex Technology & Operations India Pvt Ltd (Pune)",
+        "scope": "Outbound Exchange Online mail of Pune staff",
+        "expires": null
+      },
+      "ref": "past_data:RC-2026-0098/decisions/DEC-02",
+      "vector_ref": "vec:pd-RC-2026-0098-DEC-02",
+      "index_version": "pd-idx-1"
+    },
+    {
+      "doc_id": "pd-RC-2026-0098-DEC-03",
+      "source_kind": "decision",
+      "text": "Logging only is accepted for internal developer tools until Q1 2027.",
+      "fields": {
+        "case_id": "RC-2026-0098",
+        "account_id": "crm-acc-00412",
+        "product_area": "GenAI DLP",
+        "decided_at": "2026-08-20",
+        "decided_by_role": "security_owner",
+        "approved": true,
+        "decision_maker": "Arjun Mehta, site leader, Globex Technology & Operations India",
+        "entity": "Globex Technology & Operations India Pvt Ltd (Pune)",
+        "scope": "Internal developer tools (DevAssist) used by Pune developers; not other Globex entities, not public GenAI tools",
+        "expires": "2027-03-31",
+        "exception_to": "CP-17 control 3.2 (Restricted data egress), granted locally under CP-17 section 5",
+        "compensating_controls": [
+          "Every DevAssist prompt is logged and the log is reviewed weekly by the Pune security lead, Sanjay Kulkarni",
+          "DevAssist reachable only from the Pune developer network",
+          "Email DLP and USB blocking for card and Aadhaar numbers stay on (DEC-02)",
+          "Coding-assistant controls evaluated by Northwind engineering before the end date (OQ-01)"
+        ]
+      },
+      "ref": "past_data:RC-2026-0098/decisions/DEC-03",
+      "vector_ref": "vec:pd-RC-2026-0098-DEC-03",
+      "index_version": "pd-idx-1"
+    },
+    {
+      "doc_id": "pd-RC-2026-0098-DEC-04",
+      "source_kind": "decision",
+      "text": "The Pune entity targets DPDP readiness by May 2027.",
+      "fields": {
+        "case_id": "RC-2026-0098",
+        "account_id": "crm-acc-00412",
+        "product_area": "GenAI DLP",
+        "decided_at": "2026-08-20",
+        "decided_by_role": "security_owner",
+        "approved": true,
+        "decision_maker": "Arjun Mehta, site leader, Globex Technology & Operations India",
+        "entity": "Globex Technology & Operations India Pvt Ltd (Pune)",
+        "scope": "Personal data processed by the Pune entity",
+        "expires": null
+      },
+      "ref": "past_data:RC-2026-0098/decisions/DEC-04",
+      "vector_ref": "vec:pd-RC-2026-0098-DEC-04",
+      "index_version": "pd-idx-1"
+    },
+    {
+      "doc_id": "pd-RC-2026-0098-FR-04",
+      "source_kind": "requirement",
+      "text": "Log, and do not block, prompts to internal developer tools until the end of Q1 2027.",
+      "fields": {
+        "case_id": "RC-2026-0098",
+        "account_id": "crm-acc-00412",
+        "product_area": "GenAI DLP",
+        "decided_at": "2026-08-20",
+        "decided_by_role": "security_owner",
+        "approved": true,
+        "entity": "Globex Technology & Operations India Pvt Ltd (Pune)",
+        "expires": "2027-03-31"
+      },
+      "ref": "past_data:RC-2026-0098/requirements/FR-04",
+      "vector_ref": "vec:pd-RC-2026-0098-FR-04",
+      "index_version": "pd-idx-1"
+    },
+    {
+      "doc_id": "pd-RC-2026-0098-OQ-01",
+      "source_kind": "open_question",
+      "text": "Do coding-assistant plugins need blocking?",
+      "fields": {
+        "case_id": "RC-2026-0098",
+        "account_id": "crm-acc-00412",
+        "product_area": "GenAI DLP",
+        "decided_at": "2026-08-20",
+        "decided_by_role": "security_owner",
+        "approved": true,
+        "entity": "Globex Technology & Operations India Pvt Ltd (Pune)"
+      },
+      "ref": "past_data:RC-2026-0098/open_questions/OQ-01",
+      "vector_ref": "vec:pd-RC-2026-0098-OQ-01",
+      "index_version": "pd-idx-1"
+    }
+  ]
+}

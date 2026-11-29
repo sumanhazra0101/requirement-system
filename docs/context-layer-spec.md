@@ -202,7 +202,7 @@ The Brain runs once per window, and windows can run in parallel. The Brain finds
     { "need": "unknown_term", "description": "Uses a term that is not in the brief's known terms (the L6 glossary plus terms approved in earlier cases), so its meaning here is unclear",
       "copied_inputs": ["term"] },
     { "need": "external_fact", "description": "Makes a claim about a standard, regulation, vendor or product outside the company",
-      "copied_inputs": ["subject"] },
+      "copied_inputs": ["term"] },
     { "need": "confirmation", "description": "Only a person can decide it: scope, priority, or a security choice",
       "copied_inputs": [] }
   ],
@@ -1116,9 +1116,13 @@ When the reviewer rejects a draft with comments, the feedback goes to the **orch
   "action_id": "a1",
   "feedback_ids": ["fb-r2-01"],
   "feedback_key": "case/RC-2026-0142/reviews/rev-RC-2026-0142-r2.json",
-  "scope": { "topic_ids": ["T4"], "req_ids": ["FR-04"], "new_topic": false }
+  "scope": { "topic_ids": ["T4"], "req_ids": ["FR-04"], "new_topic": false },
+  "task_ids_in_use": ["task-RC-2026-0142-live-0001", "task-RC-2026-0142-live-0002", "task-RC-2026-0142-live-0003",
+                      "task-RC-2026-0142-past-0001", "task-RC-2026-0142-research-0001"]
 }
 ```
+
+`task_ids_in_use` lists every task ID the case already uses, the orchestrator's re-runs included (round 2 re-ran `live-0002` as `live-0003`), so a new task never reuses one; here the new live task becomes `live-0004`. The context layer learns these IDs only from this command, never from the orchestrator's records.
 
 In the example, the round 2 reviewer wrote, with type `missing_or_wrong` on FR-04: *"FR-04 only covers the browser. The customer said the desktop app too. Check whether DLP-482 includes it."*
 

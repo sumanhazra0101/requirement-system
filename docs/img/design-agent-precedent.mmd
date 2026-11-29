@@ -1,0 +1,4 @@
+flowchart LR
+    S1["1 · Work out the time range<br/>rules"] --> S2["2 · Search past data<br/>customer · product · dates"]
+    S2 -->|"nothing found:<br/>widen the search"| S2
+    S2 --> S3["3 · Search this case"] --> S3b["3b · Search the knowledge base"] --> S4["4 · Judge the matches<br/>AI"] --> S5["5 · Check rule policies<br/>rules"]

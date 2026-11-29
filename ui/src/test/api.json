@@ -1,0 +1,3956 @@
+{
+ "/api/me": {
+  "person_id": "u-rev-1",
+  "name": "Riya Reviewer",
+  "roles": [
+   "requirement_owner"
+  ]
+ },
+ "/api/people": [
+  {
+   "person_id": "u-sub-1",
+   "name": "Sam Submitter",
+   "roles": [
+    "submitter"
+   ]
+  },
+  {
+   "person_id": "u-rev-1",
+   "name": "Riya Reviewer",
+   "roles": [
+    "requirement_owner"
+   ]
+  },
+  {
+   "person_id": "u-1042",
+   "name": "Leo Martins",
+   "roles": [
+    "submitter"
+   ]
+  },
+  {
+   "person_id": "u-1007",
+   "name": "Daniel Ortiz",
+   "roles": [
+    "requirement_owner"
+   ]
+  },
+  {
+   "person_id": "u-priv-1",
+   "name": "Priya Privacy",
+   "roles": [
+    "privacy_owner"
+   ]
+  },
+  {
+   "person_id": "u-sec-1",
+   "name": "Sid Security",
+   "roles": [
+    "security_owner"
+   ]
+  },
+  {
+   "person_id": "u-agent-1",
+   "name": "Ana Agents",
+   "roles": [
+    "agent_owner"
+   ]
+  },
+  {
+   "person_id": "u-agent-2",
+   "name": "Ari Agents",
+   "roles": [
+    "agent_owner"
+   ]
+  },
+  {
+   "person_id": "u-maint-1",
+   "name": "Mo Maintainer",
+   "roles": [
+    "config_maintainer"
+   ]
+  },
+  {
+   "person_id": "u-maint-2",
+   "name": "Mia Maintainer",
+   "roles": [
+    "config_maintainer"
+   ]
+  },
+  {
+   "person_id": "u-pol-1",
+   "name": "Pat Policy",
+   "roles": [
+    "policy_owner"
+   ]
+  },
+  {
+   "person_id": "u-pol-2",
+   "name": "Paz Policy",
+   "roles": [
+    "policy_owner"
+   ]
+  },
+  {
+   "person_id": "u-access-1",
+   "name": "Ash Access",
+   "roles": [
+    "access_admin"
+   ]
+  },
+  {
+   "person_id": "u-eval-1",
+   "name": "Eve Eval",
+   "roles": [
+    "eval_annotator"
+   ]
+  },
+  {
+   "person_id": "u-eval-2",
+   "name": "Eli Eval",
+   "roles": [
+    "eval_annotator"
+   ]
+  },
+  {
+   "person_id": "u-admin-1",
+   "name": "Ada Admin",
+   "roles": [
+    "platform_admin"
+   ]
+  },
+  {
+   "person_id": "u-audit-1",
+   "name": "Aud Auditor",
+   "roles": [
+    "auditor"
+   ]
+  }
+ ],
+ "/api/cases": [
+  {
+   "case_id": "RC-2026-0142",
+   "state": "awaiting_review",
+   "round": 1,
+   "trace_id": "tr-4f1c2a9e",
+   "created_at": "2026-11-29T13:28:48.272880Z",
+   "updated_at": "2026-11-29T13:28:48.571604Z",
+   "review_open": true
+  }
+ ],
+ "/api/knowledge": [
+  {
+   "name": "case",
+   "description": "Each case's own parts (the case index).",
+   "owner_role": "requirement_owner",
+   "classification": "internal",
+   "documents": []
+  },
+  {
+   "name": "past_data",
+   "description": "Approved requirements, decisions and answers of earlier cases (the past data index).",
+   "owner_role": "requirement_owner",
+   "classification": "internal",
+   "documents": []
+  },
+  {
+   "name": "company",
+   "description": "Palo Alto Networks profile, financials, platforms, platformization strategy and acquisitions.",
+   "owner_role": "config_maintainer",
+   "classification": "public",
+   "documents": []
+  },
+  {
+   "name": "customers",
+   "description": "Customer segments and regions, industry profiles, buying drivers and objections, and published case studies.",
+   "owner_role": "config_maintainer",
+   "classification": "public",
+   "documents": []
+  },
+  {
+   "name": "products",
+   "description": "Enterprise DLP, AI Access Security, SaaS Security, Prisma Access and Browser, Prisma AIRS, deployment and licensing, and the GenAI DLP solution map.",
+   "owner_role": "config_maintainer",
+   "classification": "public",
+   "documents": []
+  },
+  {
+   "name": "compliance",
+   "description": "GDPR, HIPAA, PCI DSS, SOX, EU AI Act, NIST AI RMF, India DPDP Act, and how Palo Alto Networks positions against them.",
+   "owner_role": "privacy_owner",
+   "classification": "public",
+   "documents": []
+  },
+  {
+   "name": "market",
+   "description": "GenAI DLP market sizing, analyst positioning, competitor profiles and the competitive landscape.",
+   "owner_role": "config_maintainer",
+   "classification": "public",
+   "documents": []
+  }
+ ],
+ "/api/cases/RC-2026-0142": {
+  "case": {
+   "case_id": "RC-2026-0142",
+   "state": "awaiting_review",
+   "round": 1,
+   "trace_id": "tr-4f1c2a9e",
+   "created_at": "2026-11-29T13:28:48.272880Z",
+   "updated_at": "2026-11-29T13:28:48.571604Z",
+   "review_open": true
+  },
+  "classification": "internal",
+  "runs": [
+   {
+    "run_id": "run-RC-2026-0142-01",
+    "round": 1,
+    "state": "tasks_closed",
+    "started_by": "package.ingested",
+    "package_id": "pkg-2026-10-15-0007",
+    "created_at": "2026-11-29T13:28:48.530571Z",
+    "updated_at": "2026-11-29T13:28:48.560574Z"
+   }
+  ],
+  "tasks": [
+   {
+    "task_id": "task-RC-2026-0142-live-0001",
+    "run_id": "run-RC-2026-0142-01",
+    "agent": "live_system_verifier",
+    "depends_on": [],
+    "state": "answered",
+    "attempts": 1,
+    "result_key": "case/RC-2026-0142/results/task-RC-2026-0142-live-0001.json",
+    "reason_code": null
+   },
+   {
+    "task_id": "task-RC-2026-0142-past-0001",
+    "run_id": "run-RC-2026-0142-01",
+    "agent": "precedent",
+    "depends_on": [],
+    "state": "answered",
+    "attempts": 1,
+    "result_key": "case/RC-2026-0142/results/task-RC-2026-0142-past-0001.json",
+    "reason_code": null
+   },
+   {
+    "task_id": "task-RC-2026-0142-research-0001",
+    "run_id": "run-RC-2026-0142-01",
+    "agent": "external_research",
+    "depends_on": [],
+    "state": "failed",
+    "attempts": 1,
+    "result_key": null,
+    "reason_code": "tool_unavailable"
+   }
+  ],
+  "failures": [
+   {
+    "failure_id": 1,
+    "run_id": "run-RC-2026-0142-01",
+    "task_id": "task-RC-2026-0142-research-0001",
+    "step": "agents",
+    "reason_code": "tool_unavailable",
+    "detail": "search down",
+    "at": "2026-11-29T13:28:48.553162Z"
+   }
+  ],
+  "review": {
+   "kind": "review",
+   "review_id": "rev-RC-2026-0142-r1",
+   "run_id": "run-RC-2026-0142-01",
+   "round": 1,
+   "reviewer_role": "requirement_owner",
+   "choices": [
+    "approved",
+    "rejected",
+    "closed"
+   ]
+  },
+  "hold": null
+ },
+ "/api/cases/RC-2026-0142/graph": {
+  "nodes": [
+   {
+    "id": "sources",
+    "label": "Requirement sources",
+    "parent": null,
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "ingestion",
+    "label": "Ingestion",
+    "parent": null,
+    "status": "done",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "orchestrator",
+    "label": "Orchestrator",
+    "parent": null,
+    "status": "running",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "context",
+    "label": "Context",
+    "parent": null,
+    "status": "done",
+    "calls": 1,
+    "retries": 0
+   },
+   {
+    "id": "agents",
+    "label": "Agents",
+    "parent": null,
+    "status": "partial",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "consolidation",
+    "label": "Consolidation",
+    "parent": null,
+    "status": "done",
+    "calls": 1,
+    "retries": 0
+   },
+   {
+    "id": "review_publishing",
+    "label": "Review and publishing",
+    "parent": null,
+    "status": "running",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "capabilities",
+    "label": "Capabilities",
+    "parent": null,
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "services",
+    "label": "Shared services",
+    "parent": null,
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "agent.precedent",
+    "label": "Precedent Agent",
+    "parent": "agents",
+    "status": "done",
+    "calls": 1,
+    "retries": 0
+   },
+   {
+    "id": "agent.live_system_verifier",
+    "label": "Live System Verifier",
+    "parent": "agents",
+    "status": "done",
+    "calls": 1,
+    "retries": 0
+   },
+   {
+    "id": "agent.external_research",
+    "label": "External Research Agent",
+    "parent": "agents",
+    "status": "failed",
+    "calls": 1,
+    "retries": 0
+   },
+   {
+    "id": "model_step",
+    "label": "Model step",
+    "parent": "capabilities",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "retrieval",
+    "label": "Retrieval",
+    "parent": "capabilities",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "live_system",
+    "label": "Live system call",
+    "parent": "capabilities",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "web_research",
+    "label": "Web research",
+    "parent": "capabilities",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "sources.upload",
+    "label": "Upload",
+    "parent": "sources",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "sources.folder",
+    "label": "Folder",
+    "parent": "sources",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "sources.email",
+    "label": "Email",
+    "parent": "sources",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "sources.crm",
+    "label": "CRM",
+    "parent": "sources",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "sources.drive",
+    "label": "Drive",
+    "parent": "sources",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "ingestion.gateway",
+    "label": "Gateway",
+    "parent": "ingestion",
+    "status": "done",
+    "calls": 1,
+    "retries": 0
+   },
+   {
+    "id": "ingestion.staging",
+    "label": "Staging",
+    "parent": "ingestion",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "ingestion.adapter.text",
+    "label": "Text adapter",
+    "parent": "ingestion",
+    "status": "done",
+    "calls": 1,
+    "retries": 0
+   },
+   {
+    "id": "ingestion.adapter.pdf",
+    "label": "PDF adapter",
+    "parent": "ingestion",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "ingestion.adapter.office",
+    "label": "Office adapter",
+    "parent": "ingestion",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "ingestion.adapter.email",
+    "label": "Email adapter",
+    "parent": "ingestion",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "ingestion.adapter.chat",
+    "label": "Chat adapter",
+    "parent": "ingestion",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "ingestion.adapter.audio",
+    "label": "Audio adapter",
+    "parent": "ingestion",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "ingestion.adapter.video",
+    "label": "Video adapter",
+    "parent": "ingestion",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "ingestion.adapter.image",
+    "label": "Image adapter",
+    "parent": "ingestion",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "ingestion.adapter.zip",
+    "label": "ZIP adapter",
+    "parent": "ingestion",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "ingestion.to_buffer",
+    "label": "To-buffer",
+    "parent": "ingestion",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "ingestion.guardrails",
+    "label": "Guardrails",
+    "parent": "ingestion",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "ingestion.quarantine",
+    "label": "Quarantine",
+    "parent": "ingestion",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "ingestion.security_store",
+    "label": "Security store",
+    "parent": "ingestion",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "ingestion.token_vault",
+    "label": "Token vault",
+    "parent": "ingestion",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "ingestion.package_store",
+    "label": "Package store",
+    "parent": "ingestion",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "ingestion.reject",
+    "label": "Reject",
+    "parent": "ingestion",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "orchestrator.run_record",
+    "label": "Run record",
+    "parent": "orchestrator",
+    "status": "done",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "orchestrator.case_record",
+    "label": "Case record",
+    "parent": "orchestrator",
+    "status": "done",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "orchestrator.limits",
+    "label": "Limits",
+    "parent": "orchestrator",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "orchestrator.revision_plan",
+    "label": "Revision plan",
+    "parent": "orchestrator",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "orchestrator.organise_lock",
+    "label": "Organise lock",
+    "parent": "orchestrator",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "context.case_loader",
+    "label": "Case loader",
+    "parent": "context",
+    "status": "done",
+    "calls": 1,
+    "retries": 0
+   },
+   {
+    "id": "context.warm_up",
+    "label": "Warm up",
+    "parent": "context",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "context.prepare",
+    "label": "Prepare",
+    "parent": "context",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "context.extract_items",
+    "label": "Extract items",
+    "parent": "context",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "context.organise_topics",
+    "label": "Organise topics",
+    "parent": "context",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "context.task_builder",
+    "label": "Task builder",
+    "parent": "context",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "memory.working",
+    "label": "Working memory",
+    "parent": "context",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "memory.case",
+    "label": "Case memory",
+    "parent": "context",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "memory.configuration",
+    "label": "Configuration",
+    "parent": "context",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "memory.past_data",
+    "label": "Past data",
+    "parent": "context",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "memory.policy_registry",
+    "label": "Policy registry",
+    "parent": "context",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "consolidation.intake",
+    "label": "Intake",
+    "parent": "consolidation",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "consolidation.requirement_drafter",
+    "label": "Requirement drafter",
+    "parent": "consolidation",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "consolidation.rationale_checks",
+    "label": "Rationale checks",
+    "parent": "consolidation",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "consolidation.feedback_accounting",
+    "label": "Feedback accounting",
+    "parent": "consolidation",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "consolidation.critics",
+    "label": "Critics",
+    "parent": "consolidation",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "consolidation.policy_check",
+    "label": "Policy check",
+    "parent": "consolidation",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "consolidation.guardrails_check",
+    "label": "Guardrails check",
+    "parent": "consolidation",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "consolidation.hold",
+    "label": "Hold",
+    "parent": "consolidation",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "consolidation.document_builder",
+    "label": "Document builder",
+    "parent": "consolidation",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "consolidation.provenance",
+    "label": "Provenance",
+    "parent": "consolidation",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "consolidation.completion",
+    "label": "Completion",
+    "parent": "consolidation",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "agent.policy",
+    "label": "Policy Agent",
+    "parent": "consolidation",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "review.channel",
+    "label": "Channel",
+    "parent": "review_publishing",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "review.human",
+    "label": "Human review",
+    "parent": "review_publishing",
+    "status": "running",
+    "calls": 1,
+    "retries": 0
+   },
+   {
+    "id": "guardrail.owner",
+    "label": "Class owner",
+    "parent": "review_publishing",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "service.publisher",
+    "label": "Publisher",
+    "parent": "review_publishing",
+    "status": "done",
+    "calls": 1,
+    "retries": 0
+   },
+   {
+    "id": "store.document_repository",
+    "label": "Document repository",
+    "parent": "review_publishing",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "store.case_archive",
+    "label": "Case archive",
+    "parent": "review_publishing",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "case_source_viewer",
+    "label": "Case source viewer",
+    "parent": "review_publishing",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "policy_registry_read",
+    "label": "Policy registry read",
+    "parent": "capabilities",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "rules",
+    "label": "Rules",
+    "parent": "capabilities",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "service.model_gateway",
+    "label": "Model gateway",
+    "parent": "services",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "service.tool_gateway",
+    "label": "Tool gateway",
+    "parent": "services",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "service.identity",
+    "label": "Identity",
+    "parent": "services",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "service.guardrails",
+    "label": "Guardrails Service",
+    "parent": "services",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "service.secrets",
+    "label": "Secrets",
+    "parent": "services",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "external.ticket_system",
+    "label": "Ticket system",
+    "parent": "services",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "external.public_web",
+    "label": "Public web",
+    "parent": "services",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "agent.precedent.task_intake",
+    "label": "Task intake",
+    "parent": "agent.precedent",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "agent.precedent.working_context",
+    "label": "Working context",
+    "parent": "agent.precedent",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "agent.precedent.step_runner",
+    "label": "Step runner",
+    "parent": "agent.precedent",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "agent.precedent.budget_meter",
+    "label": "Budget meter",
+    "parent": "agent.precedent",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "agent.precedent.checkpoint_store",
+    "label": "Checkpoint store",
+    "parent": "agent.precedent",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "agent.precedent.reply_builder",
+    "label": "Reply builder",
+    "parent": "agent.precedent",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "agent.precedent.reply_check",
+    "label": "Reply check",
+    "parent": "agent.precedent",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "agent.precedent.result_writer",
+    "label": "Result writer",
+    "parent": "agent.precedent",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "agent.precedent.trace_emitter",
+    "label": "Trace emitter",
+    "parent": "agent.precedent",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "agent.live_system_verifier.task_intake",
+    "label": "Task intake",
+    "parent": "agent.live_system_verifier",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "agent.live_system_verifier.working_context",
+    "label": "Working context",
+    "parent": "agent.live_system_verifier",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "agent.live_system_verifier.step_runner",
+    "label": "Step runner",
+    "parent": "agent.live_system_verifier",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "agent.live_system_verifier.budget_meter",
+    "label": "Budget meter",
+    "parent": "agent.live_system_verifier",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "agent.live_system_verifier.checkpoint_store",
+    "label": "Checkpoint store",
+    "parent": "agent.live_system_verifier",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "agent.live_system_verifier.reply_builder",
+    "label": "Reply builder",
+    "parent": "agent.live_system_verifier",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "agent.live_system_verifier.reply_check",
+    "label": "Reply check",
+    "parent": "agent.live_system_verifier",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "agent.live_system_verifier.result_writer",
+    "label": "Result writer",
+    "parent": "agent.live_system_verifier",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "agent.live_system_verifier.trace_emitter",
+    "label": "Trace emitter",
+    "parent": "agent.live_system_verifier",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "agent.external_research.task_intake",
+    "label": "Task intake",
+    "parent": "agent.external_research",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "agent.external_research.working_context",
+    "label": "Working context",
+    "parent": "agent.external_research",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "agent.external_research.step_runner",
+    "label": "Step runner",
+    "parent": "agent.external_research",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "agent.external_research.budget_meter",
+    "label": "Budget meter",
+    "parent": "agent.external_research",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "agent.external_research.checkpoint_store",
+    "label": "Checkpoint store",
+    "parent": "agent.external_research",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "agent.external_research.reply_builder",
+    "label": "Reply builder",
+    "parent": "agent.external_research",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "agent.external_research.reply_check",
+    "label": "Reply check",
+    "parent": "agent.external_research",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "agent.external_research.result_writer",
+    "label": "Result writer",
+    "parent": "agent.external_research",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "agent.external_research.trace_emitter",
+    "label": "Trace emitter",
+    "parent": "agent.external_research",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "model_step.prompt_builder",
+    "label": "Prompt builder",
+    "parent": "model_step",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "model_step.model_call",
+    "label": "Model call",
+    "parent": "model_step",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "model_step.output_parser",
+    "label": "Output parser",
+    "parent": "model_step",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "model_step.output_validator",
+    "label": "Output validator",
+    "parent": "model_step",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "model_step.repair",
+    "label": "Repair",
+    "parent": "model_step",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "retrieval.query_builder",
+    "label": "Query builder",
+    "parent": "retrieval",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "retrieval.keyword_search",
+    "label": "Keyword search",
+    "parent": "retrieval",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "retrieval.vector_search",
+    "label": "Vector search",
+    "parent": "retrieval",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "retrieval.merge",
+    "label": "Merge",
+    "parent": "retrieval",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "retrieval.filter",
+    "label": "Filter",
+    "parent": "retrieval",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "retrieval.rerank",
+    "label": "Rerank",
+    "parent": "retrieval",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "retrieval.pack",
+    "label": "Pack",
+    "parent": "retrieval",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "index.case",
+    "label": "Case index",
+    "parent": "retrieval",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "index.past_data",
+    "label": "Past data index",
+    "parent": "retrieval",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "live_system.tool_resolver",
+    "label": "Tool resolver",
+    "parent": "live_system",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "live_system.argument_builder",
+    "label": "Argument builder",
+    "parent": "live_system",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "live_system.tool_gateway_call",
+    "label": "Tool gateway call",
+    "parent": "live_system",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "live_system.connector",
+    "label": "Connector",
+    "parent": "live_system",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "live_system.normaliser",
+    "label": "Normaliser",
+    "parent": "live_system",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "live_system.content_check",
+    "label": "Content check",
+    "parent": "live_system",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "live_system.snapshot",
+    "label": "Snapshot",
+    "parent": "live_system",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "web_research.search_request",
+    "label": "Search request",
+    "parent": "web_research",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "web_research.search",
+    "label": "Search",
+    "parent": "web_research",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "web_research.allow_list_filter",
+    "label": "Allow list filter",
+    "parent": "web_research",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "web_research.fetcher",
+    "label": "Fetcher",
+    "parent": "web_research",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "web_research.content_extractor",
+    "label": "Content extractor",
+    "parent": "web_research",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "web_research.page_check",
+    "label": "Page check",
+    "parent": "web_research",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "web_research.page_store",
+    "label": "Page store",
+    "parent": "web_research",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   }
+  ],
+  "edges": [
+   {
+    "id": "sources>ingestion.gateway:package_submission",
+    "source": "sources",
+    "target": "ingestion.gateway",
+    "message": "package_submission",
+    "status": "done"
+   },
+   {
+    "id": "ingestion.package_store>orchestrator:package.ingested",
+    "source": "ingestion.package_store",
+    "target": "orchestrator",
+    "message": "package.ingested",
+    "status": "done"
+   },
+   {
+    "id": "orchestrator>context:context.run",
+    "source": "orchestrator",
+    "target": "context",
+    "message": "context.run",
+    "status": "done"
+   },
+   {
+    "id": "context>orchestrator:context.completed",
+    "source": "context",
+    "target": "orchestrator",
+    "message": "context.completed",
+    "status": "done"
+   },
+   {
+    "id": "orchestrator>agent.precedent:agent.run",
+    "source": "orchestrator",
+    "target": "agent.precedent",
+    "message": "agent.run",
+    "status": "done"
+   },
+   {
+    "id": "orchestrator>agent.live_system_verifier:agent.run",
+    "source": "orchestrator",
+    "target": "agent.live_system_verifier",
+    "message": "agent.run",
+    "status": "done"
+   },
+   {
+    "id": "orchestrator>agent.external_research:agent.run",
+    "source": "orchestrator",
+    "target": "agent.external_research",
+    "message": "agent.run",
+    "status": "done"
+   },
+   {
+    "id": "agent.precedent>orchestrator:agent.completed",
+    "source": "agent.precedent",
+    "target": "orchestrator",
+    "message": "agent.completed",
+    "status": "done"
+   },
+   {
+    "id": "agent.live_system_verifier>orchestrator:agent.completed",
+    "source": "agent.live_system_verifier",
+    "target": "orchestrator",
+    "message": "agent.completed",
+    "status": "done"
+   },
+   {
+    "id": "agent.external_research>orchestrator:agent.completed",
+    "source": "agent.external_research",
+    "target": "orchestrator",
+    "message": "agent.completed",
+    "status": "done"
+   },
+   {
+    "id": "orchestrator>consolidation:consolidation.run",
+    "source": "orchestrator",
+    "target": "consolidation",
+    "message": "consolidation.run",
+    "status": "done"
+   },
+   {
+    "id": "consolidation>orchestrator:consolidation.held",
+    "source": "consolidation",
+    "target": "orchestrator",
+    "message": "consolidation.held",
+    "status": "waiting"
+   },
+   {
+    "id": "orchestrator>guardrail.owner:guardrail.review.request",
+    "source": "orchestrator",
+    "target": "guardrail.owner",
+    "message": "guardrail.review.request",
+    "status": "waiting"
+   },
+   {
+    "id": "guardrail.owner>orchestrator:guardrail.review.decided",
+    "source": "guardrail.owner",
+    "target": "orchestrator",
+    "message": "guardrail.review.decided",
+    "status": "waiting"
+   },
+   {
+    "id": "orchestrator>consolidation:consolidation.resume",
+    "source": "orchestrator",
+    "target": "consolidation",
+    "message": "consolidation.resume",
+    "status": "waiting"
+   },
+   {
+    "id": "consolidation>orchestrator:consolidation.completed",
+    "source": "consolidation",
+    "target": "orchestrator",
+    "message": "consolidation.completed",
+    "status": "done"
+   },
+   {
+    "id": "orchestrator>service.publisher:publish.request",
+    "source": "orchestrator",
+    "target": "service.publisher",
+    "message": "publish.request",
+    "status": "done"
+   },
+   {
+    "id": "service.publisher>orchestrator:publish.completed",
+    "source": "service.publisher",
+    "target": "orchestrator",
+    "message": "publish.completed",
+    "status": "done"
+   },
+   {
+    "id": "orchestrator>review.human:review.request",
+    "source": "orchestrator",
+    "target": "review.human",
+    "message": "review.request",
+    "status": "active"
+   },
+   {
+    "id": "review.human>orchestrator:review.decided",
+    "source": "review.human",
+    "target": "orchestrator",
+    "message": "review.decided",
+    "status": "waiting"
+   },
+   {
+    "id": "orchestrator>review.human:revision.plan",
+    "source": "orchestrator",
+    "target": "review.human",
+    "message": "revision.plan",
+    "status": "waiting"
+   },
+   {
+    "id": "orchestrator>context:context.revise",
+    "source": "orchestrator",
+    "target": "context",
+    "message": "context.revise",
+    "status": "waiting"
+   },
+   {
+    "id": "orchestrator>context:context.update",
+    "source": "orchestrator",
+    "target": "context",
+    "message": "context.update",
+    "status": "waiting"
+   },
+   {
+    "id": "context>orchestrator:context.updated",
+    "source": "context",
+    "target": "orchestrator",
+    "message": "context.updated",
+    "status": "waiting"
+   },
+   {
+    "id": "orchestrator>consolidation:consolidation.finalize",
+    "source": "orchestrator",
+    "target": "consolidation",
+    "message": "consolidation.finalize",
+    "status": "waiting"
+   },
+   {
+    "id": "orchestrator>store.case_archive:archive.write",
+    "source": "orchestrator",
+    "target": "store.case_archive",
+    "message": "archive.write",
+    "status": "waiting"
+   },
+   {
+    "id": "store.case_archive>orchestrator:archive.written",
+    "source": "store.case_archive",
+    "target": "orchestrator",
+    "message": "archive.written",
+    "status": "waiting"
+   }
+  ]
+ },
+ "/api/cases/RC-2026-0142/metrics": {
+  "case_id": "RC-2026-0142",
+  "trace_id": "tr-4f1c2a9e",
+  "runs": [
+   {
+    "run_id": "run-RC-2026-0142-01",
+    "round": 1,
+    "state": "tasks_closed",
+    "elapsed_s": 0.036432,
+    "working_s": 0.036432,
+    "waiting_s": 0.0,
+    "llm_calls": 10,
+    "tool_calls": 3,
+    "repairs": 0,
+    "tokens_in": 1200,
+    "tokens_out": 300,
+    "cost_usd": 0.0,
+    "list_cost_usd": 0.00111,
+    "failures": 1,
+    "steps": [
+     {
+      "step": "context.run",
+      "run_id": "run-RC-2026-0142-01",
+      "task_id": null,
+      "agent": null,
+      "kind": "work",
+      "status": "ok",
+      "started_at": "2026-11-29T13:28:48.536623Z",
+      "ended_at": "2026-11-29T13:28:48.538652Z",
+      "attempts": 1,
+      "retries": 0,
+      "duration_s": 0.002029,
+      "working_s": 0.002029,
+      "waiting_s": 0.0,
+      "llm_calls": 0,
+      "tool_calls": 0,
+      "repairs": 0,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "models": [],
+      "cost_usd": 0.0,
+      "list_cost_usd": 0.0,
+      "failures": []
+     },
+     {
+      "step": "agent.run",
+      "run_id": "run-RC-2026-0142-01",
+      "task_id": "task-RC-2026-0142-live-0001",
+      "agent": "live_system_verifier",
+      "kind": "work",
+      "status": "answered",
+      "started_at": "2026-11-29T13:28:48.542506Z",
+      "ended_at": "2026-11-29T13:28:48.551979Z",
+      "attempts": 1,
+      "retries": 0,
+      "duration_s": 0.009473,
+      "working_s": 0.009473,
+      "waiting_s": 0.0,
+      "llm_calls": 2,
+      "tool_calls": 1,
+      "repairs": 0,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "models": [],
+      "cost_usd": 0.0,
+      "list_cost_usd": 0.0,
+      "failures": []
+     },
+     {
+      "step": "agent.run",
+      "run_id": "run-RC-2026-0142-01",
+      "task_id": "task-RC-2026-0142-research-0001",
+      "agent": "external_research",
+      "kind": "work",
+      "status": "failed",
+      "started_at": "2026-11-29T13:28:48.546751Z",
+      "ended_at": "2026-11-29T13:28:48.556800Z",
+      "attempts": 1,
+      "retries": 0,
+      "duration_s": 0.010049,
+      "working_s": 0.010049,
+      "waiting_s": 0.0,
+      "llm_calls": 2,
+      "tool_calls": 1,
+      "repairs": 0,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "models": [],
+      "cost_usd": 0.0,
+      "list_cost_usd": 0.0,
+      "failures": [
+       "tool_unavailable"
+      ]
+     },
+     {
+      "step": "agent.run",
+      "run_id": "run-RC-2026-0142-01",
+      "task_id": "task-RC-2026-0142-past-0001",
+      "agent": "precedent",
+      "kind": "work",
+      "status": "answered",
+      "started_at": "2026-11-29T13:28:48.550194Z",
+      "ended_at": "2026-11-29T13:28:48.558393Z",
+      "attempts": 1,
+      "retries": 0,
+      "duration_s": 0.008199,
+      "working_s": 0.008199,
+      "waiting_s": 0.0,
+      "llm_calls": 2,
+      "tool_calls": 1,
+      "repairs": 0,
+      "tokens_in": 1200,
+      "tokens_out": 300,
+      "models": [
+       "gemini/gemini-3.5-flash-lite"
+      ],
+      "cost_usd": 0.0,
+      "list_cost_usd": 0.00111,
+      "failures": []
+     },
+     {
+      "step": "consolidation.run",
+      "run_id": "run-RC-2026-0142-01",
+      "task_id": null,
+      "agent": null,
+      "kind": "work",
+      "status": "ok",
+      "started_at": "2026-11-29T13:28:48.565994Z",
+      "ended_at": "2026-11-29T13:28:48.567185Z",
+      "attempts": 1,
+      "retries": 0,
+      "duration_s": 0.001191,
+      "working_s": 0.001191,
+      "waiting_s": 0.0,
+      "llm_calls": 4,
+      "tool_calls": 0,
+      "repairs": 0,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "models": [],
+      "cost_usd": 0.0,
+      "list_cost_usd": 0.0,
+      "failures": []
+     },
+     {
+      "step": "review.request",
+      "run_id": "run-RC-2026-0142-01",
+      "task_id": null,
+      "agent": null,
+      "kind": "people",
+      "status": "open",
+      "started_at": "2026-11-29T13:28:48.573055Z",
+      "ended_at": null,
+      "attempts": 1,
+      "retries": 0,
+      "duration_s": null,
+      "working_s": null,
+      "waiting_s": null,
+      "llm_calls": 0,
+      "tool_calls": 0,
+      "repairs": 0,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "models": [],
+      "cost_usd": 0.0,
+      "list_cost_usd": 0.0,
+      "failures": []
+     }
+    ]
+   },
+   {
+    "run_id": null,
+    "round": null,
+    "state": null,
+    "elapsed_s": 0.001273,
+    "working_s": 0.001273,
+    "waiting_s": 0.0,
+    "llm_calls": 0,
+    "tool_calls": 0,
+    "repairs": 0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "cost_usd": 0.0,
+    "list_cost_usd": 0.0,
+    "failures": 0,
+    "steps": [
+     {
+      "step": "publish.request",
+      "run_id": null,
+      "task_id": null,
+      "agent": null,
+      "kind": "work",
+      "status": "ok",
+      "started_at": "2026-11-29T13:28:48.569554Z",
+      "ended_at": "2026-11-29T13:28:48.570827Z",
+      "attempts": 1,
+      "retries": 0,
+      "duration_s": 0.001273,
+      "working_s": 0.001273,
+      "waiting_s": 0.0,
+      "llm_calls": 0,
+      "tool_calls": 0,
+      "repairs": 0,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "models": [],
+      "cost_usd": 0.0,
+      "list_cost_usd": 0.0,
+      "failures": []
+     }
+    ]
+   }
+  ],
+  "totals": {
+   "llm_calls": 10,
+   "tool_calls": 3,
+   "repairs": 0,
+   "tokens_in": 1200,
+   "tokens_out": 300,
+   "cost_usd": 0.0,
+   "list_cost_usd": 0.00111,
+   "failures": 1
+  }
+ },
+ "/api/cases/RC-2026-0142/documents": [
+  {
+   "kind": "brd",
+   "version": "1",
+   "status": "draft",
+   "formats": [
+    "json",
+    "md",
+    "pdf"
+   ],
+   "round": 1
+  },
+  {
+   "kind": "erd",
+   "version": "1",
+   "status": "draft",
+   "formats": [
+    "json",
+    "md",
+    "pdf"
+   ],
+   "round": 1
+  },
+  {
+   "kind": "review_pack",
+   "version": "1",
+   "status": null,
+   "formats": [
+    "json"
+   ],
+   "round": 1
+  },
+  {
+   "kind": "provenance",
+   "version": "1",
+   "status": null,
+   "formats": [
+    "json"
+   ],
+   "round": 1
+  }
+ ],
+ "/api/cases/RC-2026-0142/review": {
+  "review_id": "rev-RC-2026-0142-r1",
+  "round": 1,
+  "open": true,
+  "choices": [
+   "approved",
+   "rejected",
+   "closed"
+  ],
+  "rounds_left": 2,
+  "open_question_ids": [
+   "Q-1"
+  ],
+  "policy_flags": [],
+  "failed_tasks": [
+   {
+    "reason": "tool_unavailable",
+    "task_id": "task-RC-2026-0142-research-0001"
+   }
+  ],
+  "decided": null,
+  "pack_visible": true,
+  "pack": {
+   "open_questions": [
+    {
+     "question_id": "Q-1",
+     "text": "Acme wants SSO for 4,000 seats"
+    }
+   ]
+  },
+  "feedback_types": [
+   "answer",
+   "edit",
+   "remove",
+   "accept_flag",
+   "recheck",
+   "missing_or_wrong",
+   "add"
+  ]
+ },
+ "/api/cases/RC-2026-0142/trace": {
+  "trace_id": "tr-4f1c2a9e",
+  "jaeger_url": "http://localhost:16686/trace/c3075e9f2ce6a019df7e90691f4f338f",
+  "available": true,
+  "spans": [
+   {
+    "span_id": "s1",
+    "parent_id": null,
+    "name": "orchestrator.dispatch_check",
+    "start_ns": 1000000000,
+    "duration_ms": 250.0,
+    "attributes": {
+     "case_id": "RC-2026-0142",
+     "status": "ok"
+    }
+   },
+   {
+    "span_id": "s2",
+    "parent_id": "s1",
+    "name": "ingestion.gateway",
+    "start_ns": 1010000000,
+    "duration_ms": 40.0,
+    "attributes": {
+     "case_id": "RC-2026-0142",
+     "status": "ok"
+    }
+   },
+   {
+    "span_id": "s3",
+    "parent_id": "s1",
+    "name": "context.case_loader",
+    "start_ns": 1060000000,
+    "duration_ms": 80.0,
+    "attributes": {
+     "case_id": "RC-2026-0142",
+     "status": "ok",
+     "run_id": "run-RC-2026-0142-01"
+    }
+   },
+   {
+    "span_id": "s4",
+    "parent_id": "s1",
+    "name": "agent.precedent",
+    "start_ns": 1150000000,
+    "duration_ms": 60.0,
+    "attributes": {
+     "case_id": "RC-2026-0142",
+     "status": "ok",
+     "task_id": "task-RC-2026-0142-past-0001"
+    }
+   },
+   {
+    "span_id": "s6",
+    "parent_id": "s1",
+    "name": "agent.external_research",
+    "start_ns": 1150000000,
+    "duration_ms": 90.0,
+    "attributes": {
+     "case_id": "RC-2026-0142",
+     "status": "failed",
+     "reason_code": "tool_unavailable"
+    }
+   },
+   {
+    "span_id": "s5",
+    "parent_id": "s4",
+    "name": "service.model_gateway",
+    "start_ns": 1160000000,
+    "duration_ms": 30.0,
+    "attributes": {
+     "case_id": "RC-2026-0142",
+     "status": "ok",
+     "tokens_in": 1200,
+     "tokens_out": 300,
+     "model": "gemini/gemini-3.5-flash-lite"
+    }
+   }
+  ]
+ },
+ "/api/cases/RC-2026-0142/steps?component=ingestion.adapter.text": [
+  {
+   "step_io_id": 2,
+   "component": "ingestion.adapter.text",
+   "run_id": null,
+   "round": null,
+   "status": "ok",
+   "started_at": "2026-11-29T13:28:48.524559Z",
+   "ended_at": "2026-11-29T13:28:48.524559Z",
+   "content_visible": true,
+   "input": {},
+   "output": {
+    "text": "Acme wants SSO for 4,000 seats"
+   },
+   "checks": null,
+   "reasoning": null
+  }
+ ],
+ "/api/cases/RC-2026-0142/documents/brd/1/md": "# Business requirements: RC-2026-0142\n\n## Requirements\n\n| ID | Requirement |\n| --- | --- |\n| BR-1 | Acme wants SSO for 4,000 seats |\n",
+ "/api/cases/RC-2026-0142/documents/brd/1/json": {
+  "doc_id": "brd-RC-2026-0142",
+  "requirements": [
+   "Acme wants SSO for 4,000 seats"
+  ]
+ },
+ "me_submitter": {
+  "person_id": "u-sub-1",
+  "name": "Sam Submitter",
+  "roles": [
+   "submitter"
+  ]
+ },
+ "/api/people as submitter": [
+  {
+   "person_id": "u-sub-1",
+   "name": "Sam Submitter",
+   "roles": [
+    "submitter"
+   ]
+  },
+  {
+   "person_id": "u-rev-1",
+   "name": "Riya Reviewer",
+   "roles": [
+    "requirement_owner"
+   ]
+  },
+  {
+   "person_id": "u-1042",
+   "name": "Leo Martins",
+   "roles": [
+    "submitter"
+   ]
+  },
+  {
+   "person_id": "u-1007",
+   "name": "Daniel Ortiz",
+   "roles": [
+    "requirement_owner"
+   ]
+  },
+  {
+   "person_id": "u-priv-1",
+   "name": "Priya Privacy",
+   "roles": [
+    "privacy_owner"
+   ]
+  },
+  {
+   "person_id": "u-sec-1",
+   "name": "Sid Security",
+   "roles": [
+    "security_owner"
+   ]
+  },
+  {
+   "person_id": "u-agent-1",
+   "name": "Ana Agents",
+   "roles": [
+    "agent_owner"
+   ]
+  },
+  {
+   "person_id": "u-agent-2",
+   "name": "Ari Agents",
+   "roles": [
+    "agent_owner"
+   ]
+  },
+  {
+   "person_id": "u-maint-1",
+   "name": "Mo Maintainer",
+   "roles": [
+    "config_maintainer"
+   ]
+  },
+  {
+   "person_id": "u-maint-2",
+   "name": "Mia Maintainer",
+   "roles": [
+    "config_maintainer"
+   ]
+  },
+  {
+   "person_id": "u-pol-1",
+   "name": "Pat Policy",
+   "roles": [
+    "policy_owner"
+   ]
+  },
+  {
+   "person_id": "u-pol-2",
+   "name": "Paz Policy",
+   "roles": [
+    "policy_owner"
+   ]
+  },
+  {
+   "person_id": "u-access-1",
+   "name": "Ash Access",
+   "roles": [
+    "access_admin"
+   ]
+  },
+  {
+   "person_id": "u-eval-1",
+   "name": "Eve Eval",
+   "roles": [
+    "eval_annotator"
+   ]
+  },
+  {
+   "person_id": "u-eval-2",
+   "name": "Eli Eval",
+   "roles": [
+    "eval_annotator"
+   ]
+  },
+  {
+   "person_id": "u-admin-1",
+   "name": "Ada Admin",
+   "roles": [
+    "platform_admin"
+   ]
+  },
+  {
+   "person_id": "u-audit-1",
+   "name": "Aud Auditor",
+   "roles": [
+    "auditor"
+   ]
+  }
+ ],
+ "/api/cases as submitter": [
+  {
+   "case_id": "RC-2026-0142",
+   "state": "awaiting_review",
+   "round": 1,
+   "trace_id": "tr-4f1c2a9e",
+   "created_at": "2026-11-29T13:28:48.272880Z",
+   "updated_at": "2026-11-29T13:28:48.571604Z",
+   "review_open": true
+  }
+ ],
+ "/api/knowledge as submitter": [
+  {
+   "name": "case",
+   "description": "Each case's own parts (the case index).",
+   "owner_role": "requirement_owner",
+   "classification": "internal",
+   "documents": []
+  },
+  {
+   "name": "past_data",
+   "description": "Approved requirements, decisions and answers of earlier cases (the past data index).",
+   "owner_role": "requirement_owner",
+   "classification": "internal",
+   "documents": []
+  },
+  {
+   "name": "company",
+   "description": "Palo Alto Networks profile, financials, platforms, platformization strategy and acquisitions.",
+   "owner_role": "config_maintainer",
+   "classification": "public",
+   "documents": []
+  },
+  {
+   "name": "customers",
+   "description": "Customer segments and regions, industry profiles, buying drivers and objections, and published case studies.",
+   "owner_role": "config_maintainer",
+   "classification": "public",
+   "documents": []
+  },
+  {
+   "name": "products",
+   "description": "Enterprise DLP, AI Access Security, SaaS Security, Prisma Access and Browser, Prisma AIRS, deployment and licensing, and the GenAI DLP solution map.",
+   "owner_role": "config_maintainer",
+   "classification": "public",
+   "documents": []
+  },
+  {
+   "name": "compliance",
+   "description": "GDPR, HIPAA, PCI DSS, SOX, EU AI Act, NIST AI RMF, India DPDP Act, and how Palo Alto Networks positions against them.",
+   "owner_role": "privacy_owner",
+   "classification": "public",
+   "documents": []
+  },
+  {
+   "name": "market",
+   "description": "GenAI DLP market sizing, analyst positioning, competitor profiles and the competitive landscape.",
+   "owner_role": "config_maintainer",
+   "classification": "public",
+   "documents": []
+  }
+ ],
+ "/api/cases/RC-2026-0142 as submitter": {
+  "case": {
+   "case_id": "RC-2026-0142",
+   "state": "awaiting_review",
+   "round": 1,
+   "trace_id": "tr-4f1c2a9e",
+   "created_at": "2026-11-29T13:28:48.272880Z",
+   "updated_at": "2026-11-29T13:28:48.571604Z",
+   "review_open": true
+  },
+  "classification": "internal",
+  "runs": [
+   {
+    "run_id": "run-RC-2026-0142-01",
+    "round": 1,
+    "state": "tasks_closed",
+    "started_by": "package.ingested",
+    "package_id": "pkg-2026-10-15-0007",
+    "created_at": "2026-11-29T13:28:48.530571Z",
+    "updated_at": "2026-11-29T13:28:48.560574Z"
+   }
+  ],
+  "tasks": [
+   {
+    "task_id": "task-RC-2026-0142-live-0001",
+    "run_id": "run-RC-2026-0142-01",
+    "agent": "live_system_verifier",
+    "depends_on": [],
+    "state": "answered",
+    "attempts": 1,
+    "result_key": "case/RC-2026-0142/results/task-RC-2026-0142-live-0001.json",
+    "reason_code": null
+   },
+   {
+    "task_id": "task-RC-2026-0142-past-0001",
+    "run_id": "run-RC-2026-0142-01",
+    "agent": "precedent",
+    "depends_on": [],
+    "state": "answered",
+    "attempts": 1,
+    "result_key": "case/RC-2026-0142/results/task-RC-2026-0142-past-0001.json",
+    "reason_code": null
+   },
+   {
+    "task_id": "task-RC-2026-0142-research-0001",
+    "run_id": "run-RC-2026-0142-01",
+    "agent": "external_research",
+    "depends_on": [],
+    "state": "failed",
+    "attempts": 1,
+    "result_key": null,
+    "reason_code": "tool_unavailable"
+   }
+  ],
+  "failures": [
+   {
+    "failure_id": 1,
+    "run_id": "run-RC-2026-0142-01",
+    "task_id": "task-RC-2026-0142-research-0001",
+    "step": "agents",
+    "reason_code": "tool_unavailable",
+    "detail": "search down",
+    "at": "2026-11-29T13:28:48.553162Z"
+   }
+  ],
+  "review": {
+   "kind": "review",
+   "review_id": "rev-RC-2026-0142-r1",
+   "run_id": "run-RC-2026-0142-01",
+   "round": 1,
+   "reviewer_role": "requirement_owner",
+   "choices": [
+    "approved",
+    "rejected",
+    "closed"
+   ]
+  },
+  "hold": null
+ },
+ "/api/cases/RC-2026-0142/graph as submitter": {
+  "nodes": [
+   {
+    "id": "sources",
+    "label": "Requirement sources",
+    "parent": null,
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "ingestion",
+    "label": "Ingestion",
+    "parent": null,
+    "status": "done",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "orchestrator",
+    "label": "Orchestrator",
+    "parent": null,
+    "status": "running",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "context",
+    "label": "Context",
+    "parent": null,
+    "status": "done",
+    "calls": 1,
+    "retries": 0
+   },
+   {
+    "id": "agents",
+    "label": "Agents",
+    "parent": null,
+    "status": "partial",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "consolidation",
+    "label": "Consolidation",
+    "parent": null,
+    "status": "done",
+    "calls": 1,
+    "retries": 0
+   },
+   {
+    "id": "review_publishing",
+    "label": "Review and publishing",
+    "parent": null,
+    "status": "running",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "capabilities",
+    "label": "Capabilities",
+    "parent": null,
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "services",
+    "label": "Shared services",
+    "parent": null,
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "agent.precedent",
+    "label": "Precedent Agent",
+    "parent": "agents",
+    "status": "done",
+    "calls": 1,
+    "retries": 0
+   },
+   {
+    "id": "agent.live_system_verifier",
+    "label": "Live System Verifier",
+    "parent": "agents",
+    "status": "done",
+    "calls": 1,
+    "retries": 0
+   },
+   {
+    "id": "agent.external_research",
+    "label": "External Research Agent",
+    "parent": "agents",
+    "status": "failed",
+    "calls": 1,
+    "retries": 0
+   },
+   {
+    "id": "model_step",
+    "label": "Model step",
+    "parent": "capabilities",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "retrieval",
+    "label": "Retrieval",
+    "parent": "capabilities",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "live_system",
+    "label": "Live system call",
+    "parent": "capabilities",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "web_research",
+    "label": "Web research",
+    "parent": "capabilities",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "sources.upload",
+    "label": "Upload",
+    "parent": "sources",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "sources.folder",
+    "label": "Folder",
+    "parent": "sources",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "sources.email",
+    "label": "Email",
+    "parent": "sources",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "sources.crm",
+    "label": "CRM",
+    "parent": "sources",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "sources.drive",
+    "label": "Drive",
+    "parent": "sources",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "ingestion.gateway",
+    "label": "Gateway",
+    "parent": "ingestion",
+    "status": "done",
+    "calls": 1,
+    "retries": 0
+   },
+   {
+    "id": "ingestion.staging",
+    "label": "Staging",
+    "parent": "ingestion",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "ingestion.adapter.text",
+    "label": "Text adapter",
+    "parent": "ingestion",
+    "status": "done",
+    "calls": 1,
+    "retries": 0
+   },
+   {
+    "id": "ingestion.adapter.pdf",
+    "label": "PDF adapter",
+    "parent": "ingestion",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "ingestion.adapter.office",
+    "label": "Office adapter",
+    "parent": "ingestion",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "ingestion.adapter.email",
+    "label": "Email adapter",
+    "parent": "ingestion",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "ingestion.adapter.chat",
+    "label": "Chat adapter",
+    "parent": "ingestion",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "ingestion.adapter.audio",
+    "label": "Audio adapter",
+    "parent": "ingestion",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "ingestion.adapter.video",
+    "label": "Video adapter",
+    "parent": "ingestion",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "ingestion.adapter.image",
+    "label": "Image adapter",
+    "parent": "ingestion",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "ingestion.adapter.zip",
+    "label": "ZIP adapter",
+    "parent": "ingestion",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "ingestion.to_buffer",
+    "label": "To-buffer",
+    "parent": "ingestion",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "ingestion.guardrails",
+    "label": "Guardrails",
+    "parent": "ingestion",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "ingestion.quarantine",
+    "label": "Quarantine",
+    "parent": "ingestion",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "ingestion.security_store",
+    "label": "Security store",
+    "parent": "ingestion",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "ingestion.token_vault",
+    "label": "Token vault",
+    "parent": "ingestion",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "ingestion.package_store",
+    "label": "Package store",
+    "parent": "ingestion",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "ingestion.reject",
+    "label": "Reject",
+    "parent": "ingestion",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "orchestrator.run_record",
+    "label": "Run record",
+    "parent": "orchestrator",
+    "status": "done",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "orchestrator.case_record",
+    "label": "Case record",
+    "parent": "orchestrator",
+    "status": "done",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "orchestrator.limits",
+    "label": "Limits",
+    "parent": "orchestrator",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "orchestrator.revision_plan",
+    "label": "Revision plan",
+    "parent": "orchestrator",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "orchestrator.organise_lock",
+    "label": "Organise lock",
+    "parent": "orchestrator",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "context.case_loader",
+    "label": "Case loader",
+    "parent": "context",
+    "status": "done",
+    "calls": 1,
+    "retries": 0
+   },
+   {
+    "id": "context.warm_up",
+    "label": "Warm up",
+    "parent": "context",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "context.prepare",
+    "label": "Prepare",
+    "parent": "context",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "context.extract_items",
+    "label": "Extract items",
+    "parent": "context",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "context.organise_topics",
+    "label": "Organise topics",
+    "parent": "context",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "context.task_builder",
+    "label": "Task builder",
+    "parent": "context",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "memory.working",
+    "label": "Working memory",
+    "parent": "context",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "memory.case",
+    "label": "Case memory",
+    "parent": "context",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "memory.configuration",
+    "label": "Configuration",
+    "parent": "context",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "memory.past_data",
+    "label": "Past data",
+    "parent": "context",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "memory.policy_registry",
+    "label": "Policy registry",
+    "parent": "context",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "consolidation.intake",
+    "label": "Intake",
+    "parent": "consolidation",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "consolidation.requirement_drafter",
+    "label": "Requirement drafter",
+    "parent": "consolidation",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "consolidation.rationale_checks",
+    "label": "Rationale checks",
+    "parent": "consolidation",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "consolidation.feedback_accounting",
+    "label": "Feedback accounting",
+    "parent": "consolidation",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "consolidation.critics",
+    "label": "Critics",
+    "parent": "consolidation",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "consolidation.policy_check",
+    "label": "Policy check",
+    "parent": "consolidation",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "consolidation.guardrails_check",
+    "label": "Guardrails check",
+    "parent": "consolidation",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "consolidation.hold",
+    "label": "Hold",
+    "parent": "consolidation",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "consolidation.document_builder",
+    "label": "Document builder",
+    "parent": "consolidation",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "consolidation.provenance",
+    "label": "Provenance",
+    "parent": "consolidation",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "consolidation.completion",
+    "label": "Completion",
+    "parent": "consolidation",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "agent.policy",
+    "label": "Policy Agent",
+    "parent": "consolidation",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "review.channel",
+    "label": "Channel",
+    "parent": "review_publishing",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "review.human",
+    "label": "Human review",
+    "parent": "review_publishing",
+    "status": "running",
+    "calls": 1,
+    "retries": 0
+   },
+   {
+    "id": "guardrail.owner",
+    "label": "Class owner",
+    "parent": "review_publishing",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "service.publisher",
+    "label": "Publisher",
+    "parent": "review_publishing",
+    "status": "done",
+    "calls": 1,
+    "retries": 0
+   },
+   {
+    "id": "store.document_repository",
+    "label": "Document repository",
+    "parent": "review_publishing",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "store.case_archive",
+    "label": "Case archive",
+    "parent": "review_publishing",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "case_source_viewer",
+    "label": "Case source viewer",
+    "parent": "review_publishing",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "policy_registry_read",
+    "label": "Policy registry read",
+    "parent": "capabilities",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "rules",
+    "label": "Rules",
+    "parent": "capabilities",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "service.model_gateway",
+    "label": "Model gateway",
+    "parent": "services",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "service.tool_gateway",
+    "label": "Tool gateway",
+    "parent": "services",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "service.identity",
+    "label": "Identity",
+    "parent": "services",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "service.guardrails",
+    "label": "Guardrails Service",
+    "parent": "services",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "service.secrets",
+    "label": "Secrets",
+    "parent": "services",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "external.ticket_system",
+    "label": "Ticket system",
+    "parent": "services",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "external.public_web",
+    "label": "Public web",
+    "parent": "services",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "agent.precedent.task_intake",
+    "label": "Task intake",
+    "parent": "agent.precedent",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "agent.precedent.working_context",
+    "label": "Working context",
+    "parent": "agent.precedent",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "agent.precedent.step_runner",
+    "label": "Step runner",
+    "parent": "agent.precedent",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "agent.precedent.budget_meter",
+    "label": "Budget meter",
+    "parent": "agent.precedent",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "agent.precedent.checkpoint_store",
+    "label": "Checkpoint store",
+    "parent": "agent.precedent",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "agent.precedent.reply_builder",
+    "label": "Reply builder",
+    "parent": "agent.precedent",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "agent.precedent.reply_check",
+    "label": "Reply check",
+    "parent": "agent.precedent",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "agent.precedent.result_writer",
+    "label": "Result writer",
+    "parent": "agent.precedent",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "agent.precedent.trace_emitter",
+    "label": "Trace emitter",
+    "parent": "agent.precedent",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "agent.live_system_verifier.task_intake",
+    "label": "Task intake",
+    "parent": "agent.live_system_verifier",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "agent.live_system_verifier.working_context",
+    "label": "Working context",
+    "parent": "agent.live_system_verifier",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "agent.live_system_verifier.step_runner",
+    "label": "Step runner",
+    "parent": "agent.live_system_verifier",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "agent.live_system_verifier.budget_meter",
+    "label": "Budget meter",
+    "parent": "agent.live_system_verifier",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "agent.live_system_verifier.checkpoint_store",
+    "label": "Checkpoint store",
+    "parent": "agent.live_system_verifier",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "agent.live_system_verifier.reply_builder",
+    "label": "Reply builder",
+    "parent": "agent.live_system_verifier",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "agent.live_system_verifier.reply_check",
+    "label": "Reply check",
+    "parent": "agent.live_system_verifier",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "agent.live_system_verifier.result_writer",
+    "label": "Result writer",
+    "parent": "agent.live_system_verifier",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "agent.live_system_verifier.trace_emitter",
+    "label": "Trace emitter",
+    "parent": "agent.live_system_verifier",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "agent.external_research.task_intake",
+    "label": "Task intake",
+    "parent": "agent.external_research",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "agent.external_research.working_context",
+    "label": "Working context",
+    "parent": "agent.external_research",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "agent.external_research.step_runner",
+    "label": "Step runner",
+    "parent": "agent.external_research",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "agent.external_research.budget_meter",
+    "label": "Budget meter",
+    "parent": "agent.external_research",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "agent.external_research.checkpoint_store",
+    "label": "Checkpoint store",
+    "parent": "agent.external_research",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "agent.external_research.reply_builder",
+    "label": "Reply builder",
+    "parent": "agent.external_research",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "agent.external_research.reply_check",
+    "label": "Reply check",
+    "parent": "agent.external_research",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "agent.external_research.result_writer",
+    "label": "Result writer",
+    "parent": "agent.external_research",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "agent.external_research.trace_emitter",
+    "label": "Trace emitter",
+    "parent": "agent.external_research",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "model_step.prompt_builder",
+    "label": "Prompt builder",
+    "parent": "model_step",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "model_step.model_call",
+    "label": "Model call",
+    "parent": "model_step",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "model_step.output_parser",
+    "label": "Output parser",
+    "parent": "model_step",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "model_step.output_validator",
+    "label": "Output validator",
+    "parent": "model_step",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "model_step.repair",
+    "label": "Repair",
+    "parent": "model_step",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "retrieval.query_builder",
+    "label": "Query builder",
+    "parent": "retrieval",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "retrieval.keyword_search",
+    "label": "Keyword search",
+    "parent": "retrieval",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "retrieval.vector_search",
+    "label": "Vector search",
+    "parent": "retrieval",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "retrieval.merge",
+    "label": "Merge",
+    "parent": "retrieval",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "retrieval.filter",
+    "label": "Filter",
+    "parent": "retrieval",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "retrieval.rerank",
+    "label": "Rerank",
+    "parent": "retrieval",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "retrieval.pack",
+    "label": "Pack",
+    "parent": "retrieval",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "index.case",
+    "label": "Case index",
+    "parent": "retrieval",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "index.past_data",
+    "label": "Past data index",
+    "parent": "retrieval",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "live_system.tool_resolver",
+    "label": "Tool resolver",
+    "parent": "live_system",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "live_system.argument_builder",
+    "label": "Argument builder",
+    "parent": "live_system",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "live_system.tool_gateway_call",
+    "label": "Tool gateway call",
+    "parent": "live_system",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "live_system.connector",
+    "label": "Connector",
+    "parent": "live_system",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "live_system.normaliser",
+    "label": "Normaliser",
+    "parent": "live_system",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "live_system.content_check",
+    "label": "Content check",
+    "parent": "live_system",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "live_system.snapshot",
+    "label": "Snapshot",
+    "parent": "live_system",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "web_research.search_request",
+    "label": "Search request",
+    "parent": "web_research",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "web_research.search",
+    "label": "Search",
+    "parent": "web_research",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "web_research.allow_list_filter",
+    "label": "Allow list filter",
+    "parent": "web_research",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "web_research.fetcher",
+    "label": "Fetcher",
+    "parent": "web_research",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "web_research.content_extractor",
+    "label": "Content extractor",
+    "parent": "web_research",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "web_research.page_check",
+    "label": "Page check",
+    "parent": "web_research",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   },
+   {
+    "id": "web_research.page_store",
+    "label": "Page store",
+    "parent": "web_research",
+    "status": "waiting",
+    "calls": 0,
+    "retries": 0
+   }
+  ],
+  "edges": [
+   {
+    "id": "sources>ingestion.gateway:package_submission",
+    "source": "sources",
+    "target": "ingestion.gateway",
+    "message": "package_submission",
+    "status": "done"
+   },
+   {
+    "id": "ingestion.package_store>orchestrator:package.ingested",
+    "source": "ingestion.package_store",
+    "target": "orchestrator",
+    "message": "package.ingested",
+    "status": "done"
+   },
+   {
+    "id": "orchestrator>context:context.run",
+    "source": "orchestrator",
+    "target": "context",
+    "message": "context.run",
+    "status": "done"
+   },
+   {
+    "id": "context>orchestrator:context.completed",
+    "source": "context",
+    "target": "orchestrator",
+    "message": "context.completed",
+    "status": "done"
+   },
+   {
+    "id": "orchestrator>agent.precedent:agent.run",
+    "source": "orchestrator",
+    "target": "agent.precedent",
+    "message": "agent.run",
+    "status": "done"
+   },
+   {
+    "id": "orchestrator>agent.live_system_verifier:agent.run",
+    "source": "orchestrator",
+    "target": "agent.live_system_verifier",
+    "message": "agent.run",
+    "status": "done"
+   },
+   {
+    "id": "orchestrator>agent.external_research:agent.run",
+    "source": "orchestrator",
+    "target": "agent.external_research",
+    "message": "agent.run",
+    "status": "done"
+   },
+   {
+    "id": "agent.precedent>orchestrator:agent.completed",
+    "source": "agent.precedent",
+    "target": "orchestrator",
+    "message": "agent.completed",
+    "status": "done"
+   },
+   {
+    "id": "agent.live_system_verifier>orchestrator:agent.completed",
+    "source": "agent.live_system_verifier",
+    "target": "orchestrator",
+    "message": "agent.completed",
+    "status": "done"
+   },
+   {
+    "id": "agent.external_research>orchestrator:agent.completed",
+    "source": "agent.external_research",
+    "target": "orchestrator",
+    "message": "agent.completed",
+    "status": "done"
+   },
+   {
+    "id": "orchestrator>consolidation:consolidation.run",
+    "source": "orchestrator",
+    "target": "consolidation",
+    "message": "consolidation.run",
+    "status": "done"
+   },
+   {
+    "id": "consolidation>orchestrator:consolidation.held",
+    "source": "consolidation",
+    "target": "orchestrator",
+    "message": "consolidation.held",
+    "status": "waiting"
+   },
+   {
+    "id": "orchestrator>guardrail.owner:guardrail.review.request",
+    "source": "orchestrator",
+    "target": "guardrail.owner",
+    "message": "guardrail.review.request",
+    "status": "waiting"
+   },
+   {
+    "id": "guardrail.owner>orchestrator:guardrail.review.decided",
+    "source": "guardrail.owner",
+    "target": "orchestrator",
+    "message": "guardrail.review.decided",
+    "status": "waiting"
+   },
+   {
+    "id": "orchestrator>consolidation:consolidation.resume",
+    "source": "orchestrator",
+    "target": "consolidation",
+    "message": "consolidation.resume",
+    "status": "waiting"
+   },
+   {
+    "id": "consolidation>orchestrator:consolidation.completed",
+    "source": "consolidation",
+    "target": "orchestrator",
+    "message": "consolidation.completed",
+    "status": "done"
+   },
+   {
+    "id": "orchestrator>service.publisher:publish.request",
+    "source": "orchestrator",
+    "target": "service.publisher",
+    "message": "publish.request",
+    "status": "done"
+   },
+   {
+    "id": "service.publisher>orchestrator:publish.completed",
+    "source": "service.publisher",
+    "target": "orchestrator",
+    "message": "publish.completed",
+    "status": "done"
+   },
+   {
+    "id": "orchestrator>review.human:review.request",
+    "source": "orchestrator",
+    "target": "review.human",
+    "message": "review.request",
+    "status": "active"
+   },
+   {
+    "id": "review.human>orchestrator:review.decided",
+    "source": "review.human",
+    "target": "orchestrator",
+    "message": "review.decided",
+    "status": "waiting"
+   },
+   {
+    "id": "orchestrator>review.human:revision.plan",
+    "source": "orchestrator",
+    "target": "review.human",
+    "message": "revision.plan",
+    "status": "waiting"
+   },
+   {
+    "id": "orchestrator>context:context.revise",
+    "source": "orchestrator",
+    "target": "context",
+    "message": "context.revise",
+    "status": "waiting"
+   },
+   {
+    "id": "orchestrator>context:context.update",
+    "source": "orchestrator",
+    "target": "context",
+    "message": "context.update",
+    "status": "waiting"
+   },
+   {
+    "id": "context>orchestrator:context.updated",
+    "source": "context",
+    "target": "orchestrator",
+    "message": "context.updated",
+    "status": "waiting"
+   },
+   {
+    "id": "orchestrator>consolidation:consolidation.finalize",
+    "source": "orchestrator",
+    "target": "consolidation",
+    "message": "consolidation.finalize",
+    "status": "waiting"
+   },
+   {
+    "id": "orchestrator>store.case_archive:archive.write",
+    "source": "orchestrator",
+    "target": "store.case_archive",
+    "message": "archive.write",
+    "status": "waiting"
+   },
+   {
+    "id": "store.case_archive>orchestrator:archive.written",
+    "source": "store.case_archive",
+    "target": "orchestrator",
+    "message": "archive.written",
+    "status": "waiting"
+   }
+  ]
+ },
+ "/api/cases/RC-2026-0142/metrics as submitter": {
+  "case_id": "RC-2026-0142",
+  "trace_id": "tr-4f1c2a9e",
+  "runs": [
+   {
+    "run_id": "run-RC-2026-0142-01",
+    "round": 1,
+    "state": "tasks_closed",
+    "elapsed_s": 0.036432,
+    "working_s": 0.036432,
+    "waiting_s": 0.0,
+    "llm_calls": 10,
+    "tool_calls": 3,
+    "repairs": 0,
+    "tokens_in": 1200,
+    "tokens_out": 300,
+    "cost_usd": 0.0,
+    "list_cost_usd": 0.00111,
+    "failures": 1,
+    "steps": [
+     {
+      "step": "context.run",
+      "run_id": "run-RC-2026-0142-01",
+      "task_id": null,
+      "agent": null,
+      "kind": "work",
+      "status": "ok",
+      "started_at": "2026-11-29T13:28:48.536623Z",
+      "ended_at": "2026-11-29T13:28:48.538652Z",
+      "attempts": 1,
+      "retries": 0,
+      "duration_s": 0.002029,
+      "working_s": 0.002029,
+      "waiting_s": 0.0,
+      "llm_calls": 0,
+      "tool_calls": 0,
+      "repairs": 0,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "models": [],
+      "cost_usd": 0.0,
+      "list_cost_usd": 0.0,
+      "failures": []
+     },
+     {
+      "step": "agent.run",
+      "run_id": "run-RC-2026-0142-01",
+      "task_id": "task-RC-2026-0142-live-0001",
+      "agent": "live_system_verifier",
+      "kind": "work",
+      "status": "answered",
+      "started_at": "2026-11-29T13:28:48.542506Z",
+      "ended_at": "2026-11-29T13:28:48.551979Z",
+      "attempts": 1,
+      "retries": 0,
+      "duration_s": 0.009473,
+      "working_s": 0.009473,
+      "waiting_s": 0.0,
+      "llm_calls": 2,
+      "tool_calls": 1,
+      "repairs": 0,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "models": [],
+      "cost_usd": 0.0,
+      "list_cost_usd": 0.0,
+      "failures": []
+     },
+     {
+      "step": "agent.run",
+      "run_id": "run-RC-2026-0142-01",
+      "task_id": "task-RC-2026-0142-research-0001",
+      "agent": "external_research",
+      "kind": "work",
+      "status": "failed",
+      "started_at": "2026-11-29T13:28:48.546751Z",
+      "ended_at": "2026-11-29T13:28:48.556800Z",
+      "attempts": 1,
+      "retries": 0,
+      "duration_s": 0.010049,
+      "working_s": 0.010049,
+      "waiting_s": 0.0,
+      "llm_calls": 2,
+      "tool_calls": 1,
+      "repairs": 0,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "models": [],
+      "cost_usd": 0.0,
+      "list_cost_usd": 0.0,
+      "failures": [
+       "tool_unavailable"
+      ]
+     },
+     {
+      "step": "agent.run",
+      "run_id": "run-RC-2026-0142-01",
+      "task_id": "task-RC-2026-0142-past-0001",
+      "agent": "precedent",
+      "kind": "work",
+      "status": "answered",
+      "started_at": "2026-11-29T13:28:48.550194Z",
+      "ended_at": "2026-11-29T13:28:48.558393Z",
+      "attempts": 1,
+      "retries": 0,
+      "duration_s": 0.008199,
+      "working_s": 0.008199,
+      "waiting_s": 0.0,
+      "llm_calls": 2,
+      "tool_calls": 1,
+      "repairs": 0,
+      "tokens_in": 1200,
+      "tokens_out": 300,
+      "models": [
+       "gemini/gemini-3.5-flash-lite"
+      ],
+      "cost_usd": 0.0,
+      "list_cost_usd": 0.00111,
+      "failures": []
+     },
+     {
+      "step": "consolidation.run",
+      "run_id": "run-RC-2026-0142-01",
+      "task_id": null,
+      "agent": null,
+      "kind": "work",
+      "status": "ok",
+      "started_at": "2026-11-29T13:28:48.565994Z",
+      "ended_at": "2026-11-29T13:28:48.567185Z",
+      "attempts": 1,
+      "retries": 0,
+      "duration_s": 0.001191,
+      "working_s": 0.001191,
+      "waiting_s": 0.0,
+      "llm_calls": 4,
+      "tool_calls": 0,
+      "repairs": 0,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "models": [],
+      "cost_usd": 0.0,
+      "list_cost_usd": 0.0,
+      "failures": []
+     },
+     {
+      "step": "review.request",
+      "run_id": "run-RC-2026-0142-01",
+      "task_id": null,
+      "agent": null,
+      "kind": "people",
+      "status": "open",
+      "started_at": "2026-11-29T13:28:48.573055Z",
+      "ended_at": null,
+      "attempts": 1,
+      "retries": 0,
+      "duration_s": null,
+      "working_s": null,
+      "waiting_s": null,
+      "llm_calls": 0,
+      "tool_calls": 0,
+      "repairs": 0,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "models": [],
+      "cost_usd": 0.0,
+      "list_cost_usd": 0.0,
+      "failures": []
+     }
+    ]
+   },
+   {
+    "run_id": null,
+    "round": null,
+    "state": null,
+    "elapsed_s": 0.001273,
+    "working_s": 0.001273,
+    "waiting_s": 0.0,
+    "llm_calls": 0,
+    "tool_calls": 0,
+    "repairs": 0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "cost_usd": 0.0,
+    "list_cost_usd": 0.0,
+    "failures": 0,
+    "steps": [
+     {
+      "step": "publish.request",
+      "run_id": null,
+      "task_id": null,
+      "agent": null,
+      "kind": "work",
+      "status": "ok",
+      "started_at": "2026-11-29T13:28:48.569554Z",
+      "ended_at": "2026-11-29T13:28:48.570827Z",
+      "attempts": 1,
+      "retries": 0,
+      "duration_s": 0.001273,
+      "working_s": 0.001273,
+      "waiting_s": 0.0,
+      "llm_calls": 0,
+      "tool_calls": 0,
+      "repairs": 0,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "models": [],
+      "cost_usd": 0.0,
+      "list_cost_usd": 0.0,
+      "failures": []
+     }
+    ]
+   }
+  ],
+  "totals": {
+   "llm_calls": 10,
+   "tool_calls": 3,
+   "repairs": 0,
+   "tokens_in": 1200,
+   "tokens_out": 300,
+   "cost_usd": 0.0,
+   "list_cost_usd": 0.00111,
+   "failures": 1
+  }
+ },
+ "/api/cases/RC-2026-0142/documents as submitter": [
+  {
+   "kind": "brd",
+   "version": "1",
+   "status": "draft",
+   "formats": [
+    "json",
+    "md",
+    "pdf"
+   ],
+   "round": 1
+  },
+  {
+   "kind": "erd",
+   "version": "1",
+   "status": "draft",
+   "formats": [
+    "json",
+    "md",
+    "pdf"
+   ],
+   "round": 1
+  },
+  {
+   "kind": "review_pack",
+   "version": "1",
+   "status": null,
+   "formats": [
+    "json"
+   ],
+   "round": 1
+  },
+  {
+   "kind": "provenance",
+   "version": "1",
+   "status": null,
+   "formats": [
+    "json"
+   ],
+   "round": 1
+  }
+ ],
+ "/api/cases/RC-2026-0142/review as submitter": {
+  "review_id": "rev-RC-2026-0142-r1",
+  "round": 1,
+  "open": true,
+  "choices": [
+   "approved",
+   "rejected",
+   "closed"
+  ],
+  "rounds_left": 2,
+  "open_question_ids": [
+   "Q-1"
+  ],
+  "policy_flags": [],
+  "failed_tasks": [
+   {
+    "reason": "tool_unavailable",
+    "task_id": "task-RC-2026-0142-research-0001"
+   }
+  ],
+  "decided": null,
+  "pack_visible": true,
+  "pack": {
+   "open_questions": [
+    {
+     "question_id": "Q-1",
+     "text": "Acme wants SSO for 4,000 seats"
+    }
+   ]
+  },
+  "feedback_types": [
+   "answer",
+   "edit",
+   "remove",
+   "accept_flag",
+   "recheck",
+   "missing_or_wrong",
+   "add"
+  ]
+ },
+ "/api/cases/RC-2026-0142/trace as submitter": {
+  "trace_id": "tr-4f1c2a9e",
+  "jaeger_url": "http://localhost:16686/trace/c3075e9f2ce6a019df7e90691f4f338f",
+  "available": true,
+  "spans": [
+   {
+    "span_id": "s1",
+    "parent_id": null,
+    "name": "orchestrator.dispatch_check",
+    "start_ns": 1000000000,
+    "duration_ms": 250.0,
+    "attributes": {
+     "case_id": "RC-2026-0142",
+     "status": "ok"
+    }
+   },
+   {
+    "span_id": "s2",
+    "parent_id": "s1",
+    "name": "ingestion.gateway",
+    "start_ns": 1010000000,
+    "duration_ms": 40.0,
+    "attributes": {
+     "case_id": "RC-2026-0142",
+     "status": "ok"
+    }
+   },
+   {
+    "span_id": "s3",
+    "parent_id": "s1",
+    "name": "context.case_loader",
+    "start_ns": 1060000000,
+    "duration_ms": 80.0,
+    "attributes": {
+     "case_id": "RC-2026-0142",
+     "status": "ok",
+     "run_id": "run-RC-2026-0142-01"
+    }
+   },
+   {
+    "span_id": "s4",
+    "parent_id": "s1",
+    "name": "agent.precedent",
+    "start_ns": 1150000000,
+    "duration_ms": 60.0,
+    "attributes": {
+     "case_id": "RC-2026-0142",
+     "status": "ok",
+     "task_id": "task-RC-2026-0142-past-0001"
+    }
+   },
+   {
+    "span_id": "s6",
+    "parent_id": "s1",
+    "name": "agent.external_research",
+    "start_ns": 1150000000,
+    "duration_ms": 90.0,
+    "attributes": {
+     "case_id": "RC-2026-0142",
+     "status": "failed",
+     "reason_code": "tool_unavailable"
+    }
+   },
+   {
+    "span_id": "s5",
+    "parent_id": "s4",
+    "name": "service.model_gateway",
+    "start_ns": 1160000000,
+    "duration_ms": 30.0,
+    "attributes": {
+     "case_id": "RC-2026-0142",
+     "status": "ok",
+     "tokens_in": 1200,
+     "tokens_out": 300,
+     "model": "gemini/gemini-3.5-flash-lite"
+    }
+   }
+  ]
+ },
+ "/api/cases/RC-2026-0142/steps?component=ingestion.adapter.text as submitter": [
+  {
+   "step_io_id": 2,
+   "component": "ingestion.adapter.text",
+   "run_id": null,
+   "round": null,
+   "status": "ok",
+   "started_at": "2026-11-29T13:28:48.524559Z",
+   "ended_at": "2026-11-29T13:28:48.524559Z",
+   "content_visible": false,
+   "input": null,
+   "output": null,
+   "checks": null,
+   "reasoning": null
+  }
+ ],
+ "/api/cases/RC-2026-0142/documents/brd/1/md as submitter": "# Business requirements: RC-2026-0142\n\n## Requirements\n\n| ID | Requirement |\n| --- | --- |\n| BR-1 | Acme wants SSO for 4,000 seats |\n",
+ "/api/cases/RC-2026-0142/documents/brd/1/json as submitter": {
+  "doc_id": "brd-RC-2026-0142",
+  "requirements": [
+   "Acme wants SSO for 4,000 seats"
+  ]
+ }
+}

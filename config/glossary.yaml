@@ -1,0 +1,10 @@
+glossaries:
+  - glossary: genai_dlp@1.0.0
+    product_area: GenAI DLP
+    terms:
+      - {term: DLP, meaning: "Data loss prevention: stopping sensitive data from leaving the company"}
+      - {term: GenAI tool, meaning: "A generative AI service that employees use, such as a chat assistant"}
+      - {term: source code upload, meaning: "Sending a file or snippet of source code to an outside service"}
+      - {term: block, meaning: "Stop the action and tell the user"}
+      - {term: warn, meaning: "Allow the action after showing a warning"}
+      - {term: Jira, meaning: "The internal ticket system; keys look like DLP-482"}

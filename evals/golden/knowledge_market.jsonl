@@ -1,0 +1,10 @@
+{"query": "CrowdStrike all-stock acquisition of Zscaler valued at about $43.9 billion", "relevant": ["market-competitor-zscaler", "market-competitor-crowdstrike"]}
+{"query": "Gartner SASE Magic Quadrant and Forrester Wave placements", "relevant": ["market-analyst-positioning"]}
+{"query": "Endpoint DLP and Edge browser inline DLP for ChatGPT from Microsoft", "relevant": ["market-competitor-microsoft-purview"]}
+{"query": "Netskope Nasdaq listing and Netskope One AI Security", "relevant": ["market-competitor-netskope"]}
+{"query": "FortiDLP built on the Next DLP acquisition", "relevant": ["market-competitor-fortinet"]}
+{"query": "Cisco AI Defense and the Robust Intelligence acquisition", "relevant": ["market-competitor-cisco"]}
+{"query": "How much sensitive data do employees send to public GenAI tools, and how big is the DLP market?", "relevant": ["market-overview"]}
+{"query": "Compare vendors at each GenAI DLP control point: discovery, inline prompt inspection, browser, endpoint", "relevant": ["market-competitive-landscape-genai-dlp"]}
+{"query": "Engineers pasted confidential source code into ChatGPT and the company then banned generative AI on its devices", "relevant": ["market-samsung-chatgpt-incident-2023"]}
+{"query": "Real-world example of internal meeting notes uploaded to a public chatbot to write minutes", "relevant": ["market-samsung-chatgpt-incident-2023"]}

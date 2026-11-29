@@ -1,0 +1,3 @@
+web_domains: [docs.vendor.example, blog.vendor.example, localhost]   # the spec's sources; localhost serves test pages
+file_types: [md, txt, pdf, docx, pptx, xlsx, xlsm, eml, msg, json, mp3, wav, m4a, mp4, mov, png, jpg, jpeg, zip]
+known_link_domains: [globex.example, northwind.example]

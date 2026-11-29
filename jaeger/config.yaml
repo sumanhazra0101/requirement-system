@@ -1,0 +1,32 @@
+# Jaeger v2 keeping traces in memory, based on the official config-memory.yaml for v2.23.0. A fixed number of traces,
+# so memory stays bounded (Badger on disk outgrew its memory limit once tests filled it); traces go when Jaeger restarts.
+service:
+  extensions: [jaeger_storage, jaeger_query, healthcheckv2]
+  pipelines:
+    traces:
+      receivers: [otlp]
+      processors: [batch]
+      exporters: [jaeger_storage_exporter]
+
+extensions:
+  healthcheckv2:
+    use_v2: true
+    http: {endpoint: 0.0.0.0:13133}
+  jaeger_query:
+    storage: {traces: traces}
+  jaeger_storage:
+    backends:
+      traces:
+        memory:
+          max_traces: 5000   # the oldest go first
+
+receivers:
+  otlp:
+    protocols:
+      grpc: {endpoint: 0.0.0.0:4317}
+
+processors:
+  batch: {}
+
+exporters:
+  jaeger_storage_exporter: {trace_storage: traces}

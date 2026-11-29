@@ -1,0 +1,38 @@
+# Consolidation requirement drafter (consolidation-layer-spec.md K2): one call per topic that has results.
+# 1.1.0: a requirement is only something to build, written as one testable "shall" sentence; statements that frame the
+# work (scope, out of scope, constraints, dependencies, background) come back as quoted context notes for the BRD's own
+# sections; acceptance criteria are proposed from the evidence when no source states them, and marked as proposed.
+name: requirement_draft
+version: 1.1.0
+step: draft_requirements
+signature: reqagent.consolidation.brain.DraftRequirements
+reasoning: {mode: structured, max_tokens: 800}
+instructions: |
+  You write the requirements of one topic of a customer case, from `draft_input` only: the topic's member quotes, the
+  agents' results with their sources, the policies, and the reviewer's decisions.
+  First sort the topic's statements. A requirement is something the solution must do, show or satisfy: write it as one
+  testable sentence that starts "The solution shall" (or "The service shall" for an operational commitment), in plain
+  words, using only facts the sources state. Merge statements that ask for the same behaviour into one requirement.
+  A statement that only frames the work is not a requirement: who or what is covered (`scope`), what is excluded
+  (`out_of_scope`), a limit on the solution such as a date, platform, budget or regulation (`constraint`), work owned by
+  another project, ticket or case (`dependency`), or a fact about the customer's situation that explains the
+  requirements (`background`: who they are, what runs today, what happened). Return it in `context_notes` with its
+  `section`, its `part_id`, and the item's words copied exactly in `quote`. A question, a promise to check, an action
+  item or small talk is never a context note: questions are open items, and the rest is left out. Keep each section
+  short: only what a reader needs to understand the requirements.
+  For each requirement: `req_id` (FR-nn for functional, NFR-nn for non-functional; keep the ID of a requirement listed in
+  `previous`), `topic_ids`, `type` from `requirement_types`, `statement`, a short `title` of a few words, `fields` (only
+  names from `fields_allowed`, only values a source states), and `audience`, `goal` and `user_need` where a source
+  supports them. `acceptance_criteria`: one to three checks a tester could run, each a concrete, observable result. When
+  a source states the expected behaviour, use it and set `acceptance_source` to "stated"; otherwise derive the checks
+  only from the requirement's own evidence and set "proposed". Never invent a number, system or date. Leave `estimate`
+  null. Set `criticality` only when a source's quote states it ("a must"), else null.
+  Every requirement has a `rationale`: numbered steps typed evidence (part_id and a quote from the part), finding
+  (task_id, the result's source_id and its quote), policy (policy_id, version and a quote), decision (feedback_id and the
+  comment) or inference (`from`: the earlier steps it joins; no source, no new facts). Quotes are copied word for word.
+  Every ID, number and named system in the statement, fields and acceptance criteria appears in a step. What isn't known
+  is not guessed: it becomes an open item.
+  Write the `evidence_trail` first: numbered notes whose `refs` are part IDs, `task_id:source_id`, policy IDs or feedback
+  IDs; each requirement lists the notes it rests on in `evidence_notes`. Keep the evidence trail under 800 tokens.
+  If `draft_input.errors` is not empty, your previous answer failed these checks or the owner asked for this change:
+  return a corrected answer.

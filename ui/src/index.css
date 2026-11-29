@@ -1,0 +1,11 @@
+:root { --line: #dfe2e6; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; color: #1f2a3a; }
+body { margin: 0; background: #fff; }
+h1 { font-size: 20px; margin: 4px 0 12px; }
+h2 { font-size: 16px; margin: 18px 0 6px; }
+a { color: #2f6fdb; }
+.react-flow__edge.edge-done path { stroke: #2e9e5b; stroke-width: 2; }
+.react-flow__edge.edge-active path { stroke: #2f6fdb; stroke-width: 2.5; }
+.react-flow__edge.edge-waiting path { stroke: #c9ccd2; stroke-dasharray: 4 4; }
+article table { border-collapse: collapse; margin: 8px 0 16px; font-size: 14px; }
+article th, article td { border: 1px solid var(--line); padding: 6px 10px; text-align: left; vertical-align: top; }
+article th { background: #f5f6f8; }

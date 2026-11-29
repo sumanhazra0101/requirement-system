@@ -1,0 +1,12 @@
+{"query": "Discover shadow AI apps and block sensitive data in prompts and file uploads", "relevant": ["products-ai-access-security"]}
+{"query": "Exact data matching, indexed document matching and OCR detection methods", "relevant": ["products-data-classification", "products-enterprise-dlp"]}
+{"query": "Clipboard, screenshot, print and typing guard controls on unmanaged devices", "relevant": ["products-prisma-access-browser"]}
+{"query": "Activation prerequisites: Customer Support Portal account, tenant service group, Strata Logging Service and Cloud Identity Engine", "relevant": ["products-deployment-licensing-integration"]}
+{"query": "Securing AI applications, models and agents the enterprise builds, API versus network intercept", "relevant": ["products-prisma-airs"]}
+{"query": "CASB discovered apps, API scanning of sanctioned SaaS apps and SSPM misconfigurations", "relevant": ["products-saas-security"]}
+{"query": "Managing firewalls with Strata Cloud Manager or Panorama, and file versus non-file inspection", "relevant": ["products-strata-cloud-manager-ngfw"]}
+{"query": "Map each GenAI DLP sub-requirement to a Palo Alto Networks component, with documented gaps", "relevant": ["products-genai-dlp-solution-map"]}
+{"query": "SWG, ZTNA and FWaaS for mobile users and branches, license editions and add-ons", "relevant": ["products-prisma-access-sase"]}
+{"query": "How Enterprise DLP incidents are handled and its documented limits", "relevant": ["products-enterprise-dlp"]}
+{"query": "Which Prisma Access locations support explicit proxy for users in a given country?", "relevant": ["products-prisma-access-sase"]}
+{"query": "PAC file hosting limits and chaining to an upstream third-party proxy", "relevant": ["products-prisma-access-sase"]}

@@ -1,0 +1,4 @@
+# Customer accounts: a stand-in for the CRM lookup on the upload form (the dataset's two customers).
+# Which ticket projects each account may read is in connectors.yaml (projects_by_account).
+- {account_id: crm-acc-00731, company: Globex, industry: Financial services, region: EMEA}
+- {account_id: crm-acc-01187, company: Halden Logistics, industry: Transport and logistics, region: EMEA}

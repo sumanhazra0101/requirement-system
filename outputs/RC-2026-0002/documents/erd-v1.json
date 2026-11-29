@@ -1,0 +1,133 @@
+{
+  "doc": "erd",
+  "doc_id": "erd-RC-2026-0002",
+  "case_id": "RC-2026-0002",
+  "title": "ai and security for Globex",
+  "version": 1,
+  "round": 1,
+  "status": "draft",
+  "generated_at": "2026-11-29T22:36:41.737109Z",
+  "content_sha256": "efe60f554d9eb189ce07571a77a9d2a39b330808c9d30f93067a214d024f7f21",
+  "approval": null,
+  "summary": {
+    "requirements": 2,
+    "by_criticality": {
+      "unset": 2
+    },
+    "open_questions": 3,
+    "marks": 3,
+    "pending_estimates": 2,
+    "sources": [
+      "internal_note_2026-11-25.md"
+    ]
+  },
+  "requirements": [
+    {
+      "req_id": "FR-01",
+      "title": "Paste control with data profiles",
+      "summary": "The solution shall provide paste control with data profiles, tracked as ticket DLP-544.",
+      "details": "Tracked in DLP-544",
+      "type": "FR",
+      "acceptance_criteria": [
+        "Paste control with data profiles is available as a DLP control in the solution.",
+        "The delivered work for paste control with data profiles can be traced to ticket DLP-544."
+      ],
+      "acceptance_source": "proposed",
+      "estimate": null,
+      "criticality": null,
+      "tracked_in": "DLP-544",
+      "why": [
+        {
+          "n": 1,
+          "text": "The customer's note names paste control with data profiles as a piece of work tracked under ticket DLP-544.",
+          "cite": "E1"
+        }
+      ],
+      "conclusion": "The topic is about DLP controls, and the ticket names paste control with data profiles as a control to deliver. So the solution is expected to provide it, with DLP-544 as its tracking reference.",
+      "checks": {
+        "verified_against": [],
+        "policies": []
+      },
+      "marks": [
+        {
+          "mark": "Unconfirmed basis",
+          "detail": "FR-01 'shall provide paste control with data profiles' rests on 'the solution is expected to provide it', inferred from 'Paste control with data profiles is ticket DLP-544.'"
+        }
+      ],
+      "unverified": false
+    },
+    {
+      "req_id": "FR-02",
+      "title": "Weekly summary ranking users",
+      "summary": "The solution shall provide a weekly summary that ranks users.",
+      "details": "",
+      "type": "FR",
+      "acceptance_criteria": [
+        "The weekly summary lists users in ranked order.",
+        "A summary is produced once for each week."
+      ],
+      "acceptance_source": "proposed",
+      "estimate": null,
+      "criticality": null,
+      "tracked_in": null,
+      "why": [
+        {
+          "n": 1,
+          "text": "The customer says the weekly summary ranks users.",
+          "cite": "E1"
+        }
+      ],
+      "conclusion": "A summary that ranks users must be produced every week, so the solution shall provide it. The past-case lookup found no record, so nothing more about the ranking is assumed.",
+      "checks": {
+        "verified_against": [],
+        "policies": []
+      },
+      "marks": [
+        {
+          "mark": "Ambiguous",
+          "detail": "FR-02 'ranks users' gives no ranking basis, and the acceptance criterion 'lists users in ranked order' gives no sort key or direction."
+        },
+        {
+          "mark": "Ambiguous",
+          "detail": "FR-02 'A summary is produced once for each week' does not define a week boundary or time zone."
+        }
+      ],
+      "unverified": false
+    }
+  ],
+  "open_questions": [
+    {
+      "id": "Q1",
+      "question_id": "T1-n4",
+      "question": "Someone needs to say which one applies to DevAssist in Pune.",
+      "cite": "E1"
+    },
+    {
+      "id": "Q2",
+      "question_id": "T3-n2",
+      "question": "Globex would have to sanction it on their side first.",
+      "cite": "E1"
+    },
+    {
+      "id": "Q3",
+      "question_id": "T6-n1",
+      "question": "Teams desktop is new in the email of 26 November.",
+      "cite": "E1"
+    }
+  ],
+  "review_notes": [
+    {
+      "note": "Topic T5 has neither a requirement nor an open question.",
+      "req_ids": []
+    }
+  ],
+  "decisions_in_review": [],
+  "evidence": {
+    "E1": {
+      "kind": "document",
+      "where": "internal_note_2026-11-25.md, Internal note: Globex follow-up (Northwind Cyber only), line 8",
+      "part_id": "part_1ee86ece_e1_0003",
+      "quote": "Paste control with data profiles is ticket DLP-544."
+    }
+  }
+}

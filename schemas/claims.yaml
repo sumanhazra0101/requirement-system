@@ -1,0 +1,180 @@
+# Which schema accepts each worked JSON example in the spec files.
+# Key: "<spec file>#<heading>#<n>" (n = position under the heading). Value: a schema name, or {skip: <reason>}.
+# Filled by each schema task; checked with `uv run reqagent schemas --check <spec file>`.
+'architecture-overview.md#3.1 Reasoning: from evidence to requirement#1': reqagent.requirement/1.0
+architecture-overview.md#4.2 Messages, step by step (case RC-2026-0142, first run)#1: reqagent.ingest.package_ingested/1.0
+architecture-overview.md#4.2 Messages, step by step (case RC-2026-0142, first run)#2: reqagent.orch.context_run/1.0
+architecture-overview.md#4.2 Messages, step by step (case RC-2026-0142, first run)#3: reqagent.context.context_completed/1.0
+architecture-overview.md#4.2 Messages, step by step (case RC-2026-0142, first run)#4: reqagent.orch.agent_run/1.0
+architecture-overview.md#4.2 Messages, step by step (case RC-2026-0142, first run)#5: reqagent.agent.agent_completed/1.0
+architecture-overview.md#4.2 Messages, step by step (case RC-2026-0142, first run)#6: reqagent.orch.agent_run/1.0
+architecture-overview.md#4.2 Messages, step by step (case RC-2026-0142, first run)#7: reqagent.orch.consolidation_run/1.0
+architecture-overview.md#4.2 Messages, step by step (case RC-2026-0142, first run)#8: reqagent.consolidation.consolidation_completed/1.0
+architecture-overview.md#4.2 Messages, step by step (case RC-2026-0142, first run)#9: reqagent.orch.review_request/1.0
+architecture-overview.md#4.2 Messages, step by step (case RC-2026-0142, first run)#10: reqagent.review.review_decided/1.0
+architecture-overview.md#4.2 Messages, step by step (case RC-2026-0142, first run)#11: reqagent.orch.context_update/1.0
+architecture-overview.md#4.2 Messages, step by step (case RC-2026-0142, first run)#12: reqagent.context.context_updated/1.0
+architecture-overview.md#4.3 The run record and the case record#1: reqagent.orch.run_record/1.0
+architecture-overview.md#4.3 The run record and the case record#2: reqagent.orch.case_record/1.0
+architecture-overview.md#4.5 Failures#1: reqagent.orch.failure_record/1.0
+architecture-overview.md#4.8 Review feedback and the revision plan#1: reqagent.orch.revision_plan/1.0
+architecture-overview.md#4.8 Review feedback and the revision plan#2: reqagent.orch.consolidation_run/1.0
+architecture-overview.md#4.9 Closing a case and the case archive#1: reqagent.orch.consolidation_finalize/1.0
+architecture-overview.md#4.9 Closing a case and the case archive#2: reqagent.orch.archive_write/1.0
+architecture-overview.md#4.10 Guardrails hold during consolidation#1: reqagent.consolidation.consolidation_held/1.0
+architecture-overview.md#4.11 Publishing and versions#1: reqagent.orch.publish_request/1.0
+architecture-overview.md#4.11 Publishing and versions#2: reqagent.publisher.publish_completed/1.0
+architecture-overview.md#4.11 Publishing and versions#3: reqagent.repository.document_record/1.0
+'architecture-overview.md#5.1 Where policies live: the policy registry#1': reqagent.policy/1.0
+'ingestion-layer-spec.md#Hop 0: upload form (submitter → Requirement Sources)#1': reqagent.ingest.upload_form/1.0
+'ingestion-layer-spec.md#Hop 1: `package_submission` (Requirement Sources → Gateway)#1': reqagent.ingest.package_submission/1.0
+'ingestion-layer-spec.md#Hop 2: `registered_package` and `work_item` (Gateway → each adapter)#1': reqagent.ingest.registered_package/1.0
+'ingestion-layer-spec.md#Hop 2: `registered_package` and `work_item` (Gateway → each adapter)#2': reqagent.ingest.work_item/1.0
+'ingestion-layer-spec.md#Hop 3a: `adapter_result` (adapter → To-buffer)#1': reqagent.ingest.adapter_result/1.0
+'ingestion-layer-spec.md#Hop 3a: `adapter_result` (adapter → To-buffer)#2': reqagent.ingest.adapter_result/1.0
+'ingestion-layer-spec.md#Hop 3a: `adapter_result` (adapter → To-buffer)#3': reqagent.ingest.block/1.0
+'ingestion-layer-spec.md#Hop 3b: `file_rejection` (Office adapter → Reject package)#1': reqagent.ingest.file_rejection/1.0
+'ingestion-layer-spec.md#Hop 4: `file_record`, not yet guarded (To-buffer → Guardrails Service)#1': reqagent.ingest.file_record/1.0
+'ingestion-layer-spec.md#Hop 5: `file_record`, guarded (Guardrails Service → Upload to S3)#1': reqagent.ingest.file_record/1.0
+'ingestion-layer-spec.md#Hop 5: `file_record`, guarded (Guardrails Service → Upload to S3)#2': reqagent.ingest.buffer_check/1.0
+'ingestion-layer-spec.md#Hop 5: `file_record`, guarded (Guardrails Service → Upload to S3)#3': reqagent.ingest.buffer_check/1.0
+'ingestion-layer-spec.md#Hop 5: `file_record`, guarded (Guardrails Service → Upload to S3)#4': reqagent.ingest.vault_entry/1.0
+'ingestion-layer-spec.md#Hop 6: stored objects and `manifest.json` (Upload to S3 → S3)#1': reqagent.ingest.manifest/1.0
+'ingestion-layer-spec.md#Hop 7: `package.ingested` (Upload to S3 → Orchestrator)#1': reqagent.ingest.package_ingested/1.0
+'ingestion-layer-spec.md#Hop 8: `rejection_report` and audit entry (Reject package → submitter)#1': reqagent.ingest.rejection_report/1.0
+'ingestion-layer-spec.md#Hop 8: `rejection_report` and audit entry (Reject package → submitter)#2': reqagent.ingest.audit_entry/1.0
+# context-layer-spec.md (plan Task 7.0)
+'context-layer-spec.md#C1 Case loader#1': reqagent.ingest.package_ingested/1.0
+'context-layer-spec.md#C1 Case loader#2': reqagent.context.case_loaded/1.0
+'context-layer-spec.md#C2 Warm-up#1': reqagent.context.case_brief/1.0
+'context-layer-spec.md#C2 Warm-up#2': reqagent.context.case_warmed/1.0
+'context-layer-spec.md#C3 Prepare#1': reqagent.context.window_plan/1.0
+'context-layer-spec.md#C4 Brain pass 1: extract#1': reqagent.context.extract_input/1.0
+'context-layer-spec.md#C4 Brain pass 1: extract#2': reqagent.context.extract_output/1.0
+'context-layer-spec.md#C4 Brain pass 1: extract#3': reqagent.context.items/1.0
+'context-layer-spec.md#C5 Brain pass 2: organise#1': reqagent.context.organise_input/1.0
+'context-layer-spec.md#C5 Brain pass 2: organise#2': reqagent.context.organise_output/1.0
+'context-layer-spec.md#C6 Task builder#1': reqagent.context.dispatch/1.0
+'context-layer-spec.md#C6 Task builder#2': reqagent.context.agent_task/1.0
+'context-layer-spec.md#L1 case#1': reqagent.context.get_parts/1.0
+'context-layer-spec.md#L1 case#2': reqagent.context.parts/1.0
+'context-layer-spec.md#L0 working memory#1': reqagent.context.working_progress/1.0
+'context-layer-spec.md#L6 procedural#1': reqagent.config.directory_entry/1.0
+'context-layer-spec.md#L6 procedural#2': reqagent.config.glossary/1.0
+'context-layer-spec.md#Past data (L2), read only#1': reqagent.context.past_data_query/1.0
+'context-layer-spec.md#Past data (L2), read only#2': reqagent.context.past_data_result/1.0
+'context-layer-spec.md#6.1 Input to the context layer on the first run#1': reqagent.orch.context_run/1.0
+'context-layer-spec.md#6.1 Input to the context layer on the first run#2': reqagent.ingest.manifest/1.0
+'context-layer-spec.md#6.1 Input to the context layer on the first run#3': {skip: "an abridged reqagent.ingest.file_record/1.0 (no extraction, guardrails, visibility, derived, media or llm_content); the case loader reads the full record, checked against the ingestion spec's hop 5 example"}
+'context-layer-spec.md#6.1 Input to the context layer on the first run#4': {skip: "a summary of the configuration release (config/VERSION and the files it versions), which reqagent.config.loader.Configuration validates"}
+'context-layer-spec.md#6.1 Input to the context layer on the first run#5': reqagent.context.past_data_query/1.0
+'context-layer-spec.md#6.1 Input to the context layer on the first run#6': reqagent.context.past_data_result/1.0
+'context-layer-spec.md#6.1 Input to the context layer on the first run#7': reqagent.context.get_case/1.0
+'context-layer-spec.md#6.1 Input to the context layer on the first run#8': reqagent.context.case_found/1.0
+'context-layer-spec.md#6.2 Output to the orchestrator on the first run#1': reqagent.context.dispatch/1.0
+'context-layer-spec.md#6.2 Output to the orchestrator on the first run#2': reqagent.context.agent_task/1.0
+'context-layer-spec.md#6.2 Output to the orchestrator on the first run#3': reqagent.context.agent_task/1.0
+'context-layer-spec.md#6.2 Output to the orchestrator on the first run#4': reqagent.context.agent_task/1.0
+'context-layer-spec.md#6.2 Output to the orchestrator on the first run#5': reqagent.context.agent_task/1.0
+'context-layer-spec.md#7.1 Input#1': reqagent.orch.context_revise/1.0
+'context-layer-spec.md#7.4 Output#1': reqagent.context.revision_completed/1.0
+# multi-agent-layer-spec.md (plan Task A.1)
+multi-agent-layer-spec.md#2.1 A1 Task intake#1: reqagent.agent.agent_run/1.0
+multi-agent-layer-spec.md#2.1 A1 Task intake#2: reqagent.agent.intake_record/1.0
+multi-agent-layer-spec.md#2.2 A2 Working context builder#1: reqagent.agent.working_context/1.0
+multi-agent-layer-spec.md#2.3 A3 Step runner#1: reqagent.agent.step_result/1.0
+multi-agent-layer-spec.md#2.4 A4 Budget meter#1: reqagent.agent.spend_request/1.0
+multi-agent-layer-spec.md#2.4 A4 Budget meter#2: reqagent.agent.spend_decision/1.0
+multi-agent-layer-spec.md#2.5 A5 Checkpoint store#1: reqagent.agent.checkpoint/1.0
+multi-agent-layer-spec.md#2.7 A7 Reply check#1: reqagent.agent.reply_check/1.0
+multi-agent-layer-spec.md#2.8 A8 Result writer#1: reqagent.agent.agent_completed/1.1
+multi-agent-layer-spec.md#2.9 A9 Trace emitter#1: reqagent.agent.trace_span/1.0
+multi-agent-layer-spec.md#2.11.4 The access grant, with roles and bindings#1: reqagent.agent.access_grant/1.0
+multi-agent-layer-spec.md#2.11.4 The access grant, with roles and bindings#2: reqagent.agent.audit_entry/1.0
+multi-agent-layer-spec.md#2.12 Evaluation#1: reqagent.agent.golden_item/1.0
+multi-agent-layer-spec.md#2.12 Evaluation#2: reqagent.agent.eval_report/1.0
+multi-agent-layer-spec.md#3. Defining an agent#1: reqagent.agent.definition/1.0
+multi-agent-layer-spec.md#4.2 How a step calls a capability#1: reqagent.cap.request/1.0
+multi-agent-layer-spec.md#4.2 How a step calls a capability#2: reqagent.cap.response/1.0
+multi-agent-layer-spec.md#4.3 Model step#1: reqagent.cap.model.prompt_input/1.0
+multi-agent-layer-spec.md#4.3 Model step#2: reqagent.cap.model.prompt/1.0
+multi-agent-layer-spec.md#4.3 Model step#3: reqagent.cap.model.request/1.0
+multi-agent-layer-spec.md#4.3 Model step#4: reqagent.cap.model.response/1.0
+multi-agent-layer-spec.md#4.3 Model step#5: reqagent.cap.model.parsed/1.0
+multi-agent-layer-spec.md#4.3 Model step#6: reqagent.cap.model.validation/1.0
+multi-agent-layer-spec.md#4.3 Model step#7: reqagent.step.live_statement_check.output/1.1
+'multi-agent-layer-spec.md#4.4 Retrieval pipeline: RAG over past data and case search#1': reqagent.cap.retrieval.index_record/1.0
+'multi-agent-layer-spec.md#4.4 Retrieval pipeline: RAG over past data and case search#2': reqagent.cap.retrieval.index_record/1.0
+'multi-agent-layer-spec.md#4.4 Retrieval pipeline: RAG over past data and case search#3': reqagent.cap.retrieval.request/1.0
+'multi-agent-layer-spec.md#4.4 Retrieval pipeline: RAG over past data and case search#4': reqagent.cap.retrieval.queries/1.0
+'multi-agent-layer-spec.md#4.4 Retrieval pipeline: RAG over past data and case search#5': reqagent.cap.retrieval.candidates/1.0
+'multi-agent-layer-spec.md#4.4 Retrieval pipeline: RAG over past data and case search#6': reqagent.cap.retrieval.candidates/1.0
+'multi-agent-layer-spec.md#4.4 Retrieval pipeline: RAG over past data and case search#7': reqagent.cap.retrieval.merged/1.0
+'multi-agent-layer-spec.md#4.4 Retrieval pipeline: RAG over past data and case search#8': reqagent.cap.retrieval.filtered/1.0
+'multi-agent-layer-spec.md#4.4 Retrieval pipeline: RAG over past data and case search#9': reqagent.cap.retrieval.ranked/1.0
+'multi-agent-layer-spec.md#4.4 Retrieval pipeline: RAG over past data and case search#10': reqagent.cap.retrieval.packed/1.0
+multi-agent-layer-spec.md#4.5 Live system call#1: reqagent.cap.live.tool_resolution/1.0
+multi-agent-layer-spec.md#4.5 Live system call#2: reqagent.cap.live.tool_args/1.0
+multi-agent-layer-spec.md#4.5 Live system call#3: reqagent.cap.live.connector_exchange/1.0
+multi-agent-layer-spec.md#4.5 Live system call#4: reqagent.cap.live.normalised/1.0
+multi-agent-layer-spec.md#4.5 Live system call#5: reqagent.cap.live.content_check/1.0
+multi-agent-layer-spec.md#4.5 Live system call#6: reqagent.cap.live.read_output/1.0
+multi-agent-layer-spec.md#4.6 Web research#1: reqagent.cap.web.search_results/1.0
+multi-agent-layer-spec.md#4.6 Web research#2: reqagent.cap.web.allowed/1.0
+multi-agent-layer-spec.md#4.6 Web research#3: reqagent.cap.web.extracted/1.0
+multi-agent-layer-spec.md#4.6 Web research#4: reqagent.cap.web.fetch_output/1.0
+multi-agent-layer-spec.md#4.7 Policy registry read#1: reqagent.cap.policy_read.request/1.0
+multi-agent-layer-spec.md#4.7 Policy registry read#2: reqagent.cap.policy_read.output/1.0
+multi-agent-layer-spec.md#4.8 Rule engine#1: reqagent.cap.rules.policy_rules_input/1.0
+multi-agent-layer-spec.md#4.8 Rule engine#2: reqagent.cap.rules.policy_rules_output/1.0
+multi-agent-layer-spec.md#6.1 Precedent Agent (`precedent`)#1: reqagent.agent.definition/1.0
+multi-agent-layer-spec.md#6.1 Precedent Agent (`precedent`)#2: reqagent.agent.working_context/1.0
+multi-agent-layer-spec.md#6.1 Precedent Agent (`precedent`)#3: reqagent.cap.retrieval.request/1.0
+multi-agent-layer-spec.md#6.1 Precedent Agent (`precedent`)#4: reqagent.step.precedent_match.input/1.0
+multi-agent-layer-spec.md#6.1 Precedent Agent (`precedent`)#5: reqagent.step.precedent_match/1.0
+multi-agent-layer-spec.md#6.1 Precedent Agent (`precedent`)#6: reqagent.step.precedent_match.input/1.0
+multi-agent-layer-spec.md#6.1 Precedent Agent (`precedent`)#7: reqagent.step.precedent_match/1.0
+multi-agent-layer-spec.md#6.1 Precedent Agent (`precedent`)#8: reqagent.agent.verdicts/1.0
+multi-agent-layer-spec.md#6.2 Live System Verifier (`live_system_verifier`)#1: reqagent.agent.verdicts/1.0
+multi-agent-layer-spec.md#6.3 External Research Agent (`external_research`)#1: reqagent.agent.definition/1.0
+multi-agent-layer-spec.md#6.3 External Research Agent (`external_research`)#2: reqagent.agent.working_context/1.0
+multi-agent-layer-spec.md#6.3 External Research Agent (`external_research`)#3: reqagent.cap.retrieval.packed/1.0
+multi-agent-layer-spec.md#6.3 External Research Agent (`external_research`)#4: reqagent.step.research_query_plan/1.0
+multi-agent-layer-spec.md#6.3 External Research Agent (`external_research`)#5: reqagent.cap.web.search_output/1.0
+multi-agent-layer-spec.md#6.3 External Research Agent (`external_research`)#6: reqagent.step.research_draft/1.0
+multi-agent-layer-spec.md#6.3 External Research Agent (`external_research`)#7: reqagent.agent.term_meaning/1.0
+multi-agent-layer-spec.md#7. Policy Agent (`policy`), in the consolidation layer#1: reqagent.agent.definition/1.0
+multi-agent-layer-spec.md#7. Policy Agent (`policy`), in the consolidation layer#2: reqagent.agent.policy_input/1.0
+multi-agent-layer-spec.md#7. Policy Agent (`policy`), in the consolidation layer#3: reqagent.cap.rules.policy_scope_output/1.0
+multi-agent-layer-spec.md#7. Policy Agent (`policy`), in the consolidation layer#4: reqagent.step.policy_judge.input/1.0
+multi-agent-layer-spec.md#7. Policy Agent (`policy`), in the consolidation layer#5: reqagent.step.policy_judge/1.0
+multi-agent-layer-spec.md#7. Policy Agent (`policy`), in the consolidation layer#6: reqagent.step.policy_judge/1.0
+multi-agent-layer-spec.md#7. Policy Agent (`policy`), in the consolidation layer#7: reqagent.agent.policy_results/1.0
+# consolidation-layer-spec.md (plan Task 10.0)
+'consolidation-layer-spec.md#K1 Intake#1': reqagent.orch.consolidation_run/1.0
+'consolidation-layer-spec.md#K1 Intake#2': reqagent.consolidation.intake/1.0
+'consolidation-layer-spec.md#K2 Requirement drafter#1': reqagent.consolidation.draft_input/1.0
+'consolidation-layer-spec.md#K2 Requirement drafter#2': reqagent.consolidation.draft_output/1.0
+'consolidation-layer-spec.md#K2 Requirement drafter#3': reqagent.consolidation.drafts/1.0
+'consolidation-layer-spec.md#K3 Rationale and value checks#1': reqagent.consolidation.rationale_checks/1.0
+'consolidation-layer-spec.md#K5 Critics#1': reqagent.consolidation.critic_findings/1.0
+'consolidation-layer-spec.md#K5 Critics#2': reqagent.consolidation.critic_fixes/1.0
+'consolidation-layer-spec.md#K6 Policy Agent#1': reqagent.consolidation.policy_check/1.0
+'consolidation-layer-spec.md#K7 Guardrails check#1': reqagent.consolidation.guardrails_input/1.0
+'consolidation-layer-spec.md#K7 Guardrails check#2': reqagent.consolidation.guardrails_result/1.0
+'consolidation-layer-spec.md#Canonical JSON#1': reqagent.brd/1.0
+'consolidation-layer-spec.md#PDF#1': reqagent.consolidation.outputs/1.0
+'consolidation-layer-spec.md#K10 Provenance and review pack#1': reqagent.provenance/1.0
+'consolidation-layer-spec.md#K10 Provenance and review pack#2': reqagent.consolidation.review_pack/1.0
+'consolidation-layer-spec.md#K11 Completion#1': reqagent.consolidation.consolidation_completed/1.1
+'consolidation-layer-spec.md#4. Guardrails hold (K8)#1': reqagent.consolidation.guardrails_result/1.0
+'consolidation-layer-spec.md#4. Guardrails hold (K8)#2': reqagent.consolidation.consolidation_held/1.1
+'consolidation-layer-spec.md#4. Guardrails hold (K8)#3': reqagent.consolidation.consolidation_resume/1.1
+'consolidation-layer-spec.md#5. Revision rounds#1': reqagent.orch.consolidation_run/1.0
+'consolidation-layer-spec.md#5.2 K2 in round 2#1': reqagent.consolidation.draft_input/1.0
+'consolidation-layer-spec.md#5.2 K2 in round 2#2': reqagent.consolidation.draft_output/1.0
+'consolidation-layer-spec.md#5.3 K4 Feedback accounting#1': reqagent.consolidation.feedback_accounting/1.0
+'consolidation-layer-spec.md#5.4 K5–K7 and K9–K10 in round 2#1': reqagent.consolidation.review_pack_changes/1.0
+'consolidation-layer-spec.md#6. Closing a case: `consolidation.finalize`#1': reqagent.orch.consolidation_finalize/1.0
+'consolidation-layer-spec.md#6. Closing a case: `consolidation.finalize`#2': reqagent.consolidation.final_header/1.0
+'consolidation-layer-spec.md#6. Closing a case: `consolidation.finalize`#3': reqagent.consolidation.consolidation_completed/1.1

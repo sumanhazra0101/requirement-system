@@ -1,0 +1,116 @@
+# Golden set for the decision_lookup DefinitionAgent
+- item_id: gs-lookup-0001
+  agent: decision_lookup
+  source: case RC-2026-0142 after the earlier decision was seeded
+  labelled_by:
+  - u-eval-1
+  - u-eval-2
+  agent_task:
+    task_id: task-RC-2026-0142-past-0001
+    dispatch_id: dsp-RC-2026-0142-01
+    topic_id: T9
+    depends_on: []
+    need: decision_lookup
+    agent: decision_lookup
+    inputs:
+      reference: last quarter
+      question: Find the earlier decision this statement refers to, and say whether it matches the evidence statements.
+    evidence:
+    - part_id: part_4be1c09d_e1_0063
+      role: evidence
+      llm_content:
+      - type: text
+        text: '<part id="part_4be1c09d_e1_0063" kind="audio_clip" source="call_globex_2026-10-14.mp3" at="00:25:31.000-00:25:35.600" speaker="SPEAKER_1 (proposed: pt_2b81d4, Northwind Cyber, internal, Director
+          of Product)">
+
+          As we agreed last quarter, logging is fine for internal tools.
+
+          </part>'
+    more_evidence:
+      count: 0
+      part_ids: []
+    tools:
+    - past_data.search
+    budget:
+      max_evidence_parts: 3
+    reply_schema: reqagent.agent.verdicts/1.0
+    policies:
+    - policy_id: POL-SEC-017
+      version: '4'
+      kind: security
+      title: Restricted data and unapproved AI services
+      statement: Restricted data must be blocked from reaching unapproved AI services. Logging alone is not sufficient.
+      check:
+        type: text
+  recorded_calls:
+  - call: case_facts
+    input: {}
+    output:
+      account_id: crm-acc-00731
+      product_area: GenAI DLP
+      region: EMEA
+      case_date: '2026-10-15'
+  - call: past_data.search
+    input:
+      k: 5
+    output:
+      results:
+      - doc_id: pd-RC-2026-0098-DEC-03
+        source_kind: decision
+        text: Logging only is accepted for internal developer tools until Q1 2027.
+        ref: past_data:RC-2026-0098/decisions/DEC-03
+        relevance: 0.91
+        fields:
+          case_id: RC-2026-0098
+          decided_at: '2026-08-20'
+      search_record:
+        tool: past_data.search
+        query: As we agreed last quarter, logging is fine for internal tools.
+        filters:
+          account_id: crm-acc-00731
+          product_area: GenAI DLP
+          decided_from: '2026-07-01'
+          decided_to: '2026-09-30'
+        results: 1
+  - call: model.run
+    input:
+      prompt: precedent_match@1.0.0
+    output:
+      reasoning:
+        steps:
+        - n: 1
+          thought: The statement says logging is fine for internal tools, by an earlier agreement.
+          refs:
+          - part_4be1c09d_e1_0063
+        - n: 2
+          thought: The decision says "Logging only is accepted for internal developer tools until Q1 2027."
+          refs:
+          - pd-RC-2026-0098-DEC-03
+        - n: 3
+          thought: 'Both accept logging only for internal tools, but the decision is narrower: developer tools only, and only until Q1 2027.'
+          refs:
+          - part_4be1c09d_e1_0063
+          - pd-RC-2026-0098-DEC-03
+        conclusion: part_4be1c09d_e1_0063 supports, with a partial match.
+      matches:
+      - doc_id: pd-RC-2026-0098-DEC-03
+        match: partial
+        quote: Logging only is accepted for internal developer tools until Q1 2027.
+      verdicts:
+      - part_id: part_4be1c09d_e1_0063
+        verdict: supports
+        reason: An approved decision accepts logging only, but for internal developer tools and only until Q1 2027.
+        source_ids:
+        - pd-RC-2026-0098-DEC-03
+        reasoning_steps:
+        - 2
+        - 3
+      summary_verdict: confirmed
+      values: {}
+  expected:
+    status: answered
+    summary_verdict: confirmed
+    verdicts:
+      part_4be1c09d_e1_0063: supports
+  tags:
+  - partial_match

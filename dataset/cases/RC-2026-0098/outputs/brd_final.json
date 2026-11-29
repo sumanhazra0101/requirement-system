@@ -1,0 +1,21 @@
+{
+  "case_id": "RC-2026-0098",
+  "kind": "brd",
+  "version": 3,
+  "status": "approved",
+  "approved_at": "2026-08-20T14:05:00Z",
+  "requirements": [
+    { "req_id": "FR-01", "statement": "Discover GenAI apps used from the Pune network in monitor mode, with a monthly report to the site leader.",
+      "rationale": [ { "n": 1, "type": "evidence", "text": "Pune asked for visibility before enforcement.", "source": { "file": "call_notes_2026-07-14.md", "quote": "Discovery of GenAI apps in use, in monitor mode only, on the Pune firewalls." } } ] },
+    { "req_id": "FR-02", "statement": "Block card numbers (PAN) and Aadhaar numbers in outbound Exchange Online email.",
+      "rationale": [ { "n": 1, "type": "evidence", "text": "Pune asked for an email baseline.", "source": { "file": "call_notes_2026-07-14.md", "quote": "Email DLP on outbound Exchange Online mail: block card numbers (PAN) and Aadhaar numbers." } } ] },
+    { "req_id": "FR-03", "statement": "Block copying to USB storage on developer laptops; allow encrypted company USB drives.",
+      "rationale": [ { "n": 1, "type": "evidence", "text": "Pune asked for USB control.", "source": { "file": "call_notes_2026-07-14.md", "quote": "USB control on developer laptops through endpoint DLP." } } ] },
+    { "req_id": "FR-04", "statement": "Log, and do not block, prompts to internal developer tools until the end of Q1 2027.",
+      "rationale": [
+        { "n": 1, "type": "evidence", "text": "Pune asked to keep DevAssist usable during the evaluation.", "source": { "file": "call_notes_2026-07-14.md", "quote": "DevAssist must stay usable while the group evaluates coding-assistant controls." } },
+        { "n": 2, "type": "decision", "text": "The security owner time-boxed the exception.", "source": { "decision_id": "DEC-03", "quote": "Logging only is accepted for internal developer tools until Q1 2027." } } ] }
+  ],
+  "decisions": ["DEC-01", "DEC-02", "DEC-03", "DEC-04"],
+  "open_questions": [ { "question_id": "OQ-01", "text": "Do coding-assistant plugins need blocking?", "status": "carried_over" } ]
+}

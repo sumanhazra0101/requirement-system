@@ -1,0 +1,90 @@
+{
+  "package_id": "pkg-2026-10-15-0007",
+  "case_id": "RC-2026-0142",
+  "source": "upload",
+  "submitted_by": "u-1042",
+  "submitted_at": "2026-10-15T09:12:44Z",
+  "consent": {
+    "recording_consent": true,
+    "external_model_allowed": true
+  },
+  "classification": "internal",
+  "metadata": {
+    "account": {
+      "account_id": "crm-acc-00731",
+      "company": "Globex",
+      "industry": "Financial services",
+      "region": "EMEA"
+    },
+    "case_type": "customer_requirements",
+    "product_area": "GenAI DLP",
+    "participants": [
+      {
+        "name": "Priya Nair",
+        "email": "priya.n@globex.example",
+        "org": "Globex",
+        "side": "customer",
+        "role": "CISO",
+        "source": "calendar"
+      },
+      {
+        "name": "Daniel Ortiz",
+        "email": "daniel.ortiz@northwind.example",
+        "org": "Northwind Cyber",
+        "side": "internal",
+        "role": "Director of Product",
+        "source": "calendar"
+      }
+    ]
+  },
+  "files": [
+    {
+      "file_name": "prd_v0.3.md",
+      "declared_type": "text/markdown",
+      "source_uri": "drive://GenAI-DLP/prd_v0.3.md",
+      "author": "u-1042",
+      "created_at": "2026-10-02T11:00:00Z",
+      "size_bytes": 8401
+    },
+    {
+      "file_name": "CP-17_v4.pdf",
+      "declared_type": "application/pdf",
+      "source_uri": "drive://GRC/policies/CP-17_v4.pdf",
+      "size_bytes": 11165
+    },
+    {
+      "file_name": "call_globex_2026-10-14.mp3",
+      "declared_type": "audio/mpeg",
+      "created_at": "2026-10-14T16:00:00Z",
+      "meeting": {
+        "meeting_id": "mtg-2026-10-14-globex",
+        "series_id": "series-globex-genai-dlp",
+        "sequence": 1,
+        "title": "Globex x Northwind: GenAI DLP requirements",
+        "scheduled_at": "2026-10-14T16:00:00Z",
+        "platform": "zoom",
+        "participants": [
+          "priya.n@globex.example",
+          "daniel.ortiz@northwind.example"
+        ]
+      },
+      "size_bytes": 9536624
+    },
+    {
+      "file_name": "mockup_policy_editor.png",
+      "declared_type": "image/png",
+      "size_bytes": 32697
+    },
+    {
+      "file_name": "slack_proj-genai-dlp.json",
+      "declared_type": "application/json",
+      "source_uri": "slack://C04PROJGENAI",
+      "size_bytes": 60872
+    },
+    {
+      "file_name": "pricing_calc.xlsm",
+      "declared_type": "application/vnd.ms-excel.sheet.macroEnabled.12",
+      "size_bytes": 7073
+    }
+  ]
+}

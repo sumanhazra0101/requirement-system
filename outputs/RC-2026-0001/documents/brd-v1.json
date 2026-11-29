@@ -1,0 +1,371 @@
+{
+  "doc": "brd",
+  "doc_id": "brd-RC-2026-0001",
+  "case_id": "RC-2026-0001",
+  "title": "AI and security for Globex",
+  "version": 1,
+  "round": 1,
+  "status": "draft",
+  "generated_at": "2026-11-29T20:39:12.402598Z",
+  "content_sha256": "dcc1677704aa9a6f426dd3bb6ee88a052065e7eedc54bee715a5b424c2effab3",
+  "approval": null,
+  "summary": {
+    "requirements": 7,
+    "by_criticality": {
+      "unset": 7
+    },
+    "open_questions": 4,
+    "marks": 2,
+    "pending_estimates": 7,
+    "sources": [
+      "call_notes_globex_2026-11-24.md",
+      "internal_note_2026-11-25.md",
+      "email_globex_2026-11-26.md"
+    ]
+  },
+  "requirements": [
+    {
+      "req_id": "FR-01",
+      "title": "Block card-number pastes",
+      "statement": "The solution shall block pastes of card numbers into public GenAI chat tools for all users.",
+      "type": "functional",
+      "audience": null,
+      "goal": null,
+      "user_need": null,
+      "criticality": null,
+      "tracked_in": null,
+      "why": [
+        {
+          "n": 1,
+          "text": "The requester asks for card-number pastes into public GenAI chat tools to be blocked for everyone.",
+          "cite": "E1"
+        }
+      ],
+      "conclusion": null,
+      "checks": {
+        "verified_against": [],
+        "policies": []
+      },
+      "marks": [],
+      "unverified": false
+    },
+    {
+      "req_id": "FR-02",
+      "title": "Cover Teams desktop app",
+      "statement": "The solution shall apply paste blocking in the Microsoft Teams desktop app as well as in browsers.",
+      "type": "functional",
+      "audience": null,
+      "goal": null,
+      "user_need": null,
+      "criticality": null,
+      "tracked_in": null,
+      "why": [
+        {
+          "n": 1,
+          "text": "The customer says the control must reach the Teams desktop app, not only browsers.",
+          "cite": "E2"
+        }
+      ],
+      "conclusion": null,
+      "checks": {
+        "verified_against": [],
+        "policies": []
+      },
+      "marks": [],
+      "unverified": false
+    },
+    {
+      "req_id": "FR-03",
+      "title": "HR warning period then block",
+      "statement": "The solution shall, for the HR team only, show a warning instead of a block for the first month and then switch to blocking.",
+      "type": "functional",
+      "audience": "HR team",
+      "goal": null,
+      "user_need": null,
+      "criticality": null,
+      "tracked_in": null,
+      "why": [
+        {
+          "n": 1,
+          "text": "The customer asks for a one-month warning period for the HR team only, then blocking.",
+          "cite": "E3"
+        }
+      ],
+      "conclusion": null,
+      "checks": {
+        "verified_against": [],
+        "policies": []
+      },
+      "marks": [],
+      "unverified": false
+    },
+    {
+      "req_id": "FR-04",
+      "title": "DevAssist Pune logging only",
+      "statement": "The solution shall keep DevAssist in Pune on logging only until the end of March, the year of which the source does not state.",
+      "type": "functional",
+      "audience": null,
+      "goal": null,
+      "user_need": null,
+      "criticality": null,
+      "tracked_in": null,
+      "why": [
+        {
+          "n": 1,
+          "text": "The customer states the Pune setting and its end date.",
+          "cite": "E4"
+        }
+      ],
+      "conclusion": "The source names no year for the end of March, so the requirement repeats the source wording and the year is left as an open item and not guessed.",
+      "checks": {
+        "verified_against": [],
+        "policies": []
+      },
+      "marks": [
+        {
+          "mark": "Unconfirmed basis",
+          "detail": "FR-04 'keep DevAssist in Pune on logging only' rests on the Pune exception from RC-2026-0098, but group case RC-2026-0142 blocks Restricted data and nobody has said which applies (T4-n6)."
+        }
+      ],
+      "unverified": false
+    },
+    {
+      "req_id": "FR-05",
+      "title": "Allow plugin for one team",
+      "statement": "The solution shall allow the Codeloom Workspace plugin for one team and keep it blocked for everyone else.",
+      "type": "functional",
+      "audience": null,
+      "goal": null,
+      "user_need": null,
+      "criticality": null,
+      "tracked_in": null,
+      "why": [
+        {
+          "n": 1,
+          "text": "The customer asks for the plugin to be allowed for one team and kept blocked for everyone else.",
+          "cite": "E5"
+        },
+        {
+          "n": 2,
+          "text": "The plugin is currently blocked, which is the state the customer wants changed for one team only.",
+          "cite": "E5"
+        }
+      ],
+      "conclusion": "The request is for a team-scoped exception to an existing block, so the plugin must be usable by that team and remain blocked for all other users.",
+      "checks": {
+        "verified_against": [],
+        "policies": []
+      },
+      "marks": [
+        {
+          "mark": "Ambiguous",
+          "detail": "FR-05 'allow the Codeloom Workspace plugin for one team' does not say which team, and the Globex sanctioning prerequisite (T5-n3) is not captured."
+        }
+      ],
+      "unverified": false
+    },
+    {
+      "req_id": "FR-06",
+      "title": "Weekly GenAI summary content",
+      "statement": "The solution shall produce a weekly summary report showing which GenAI tools people use, how many blocks occurred, and the top ten users by blocks in each department.",
+      "type": "functional",
+      "audience": null,
+      "goal": null,
+      "user_need": null,
+      "criticality": null,
+      "tracked_in": null,
+      "why": [
+        {
+          "n": 1,
+          "text": "The requester asks for a weekly summary with tool usage, block counts and the top ten users by blocks per department.",
+          "cite": "E6"
+        }
+      ],
+      "conclusion": null,
+      "checks": {
+        "verified_against": [],
+        "policies": []
+      },
+      "marks": [],
+      "unverified": false
+    },
+    {
+      "req_id": "FR-07",
+      "title": "Weekly summary recipients",
+      "statement": "The solution shall send the weekly summary to the requester and to the DPO, Katrin Vogel.",
+      "type": "functional",
+      "audience": "The requester and the DPO, Katrin Vogel",
+      "goal": null,
+      "user_need": null,
+      "criticality": null,
+      "tracked_in": null,
+      "why": [
+        {
+          "n": 1,
+          "text": "The requester asks for the weekly summary for themselves.",
+          "cite": "E6"
+        },
+        {
+          "n": 2,
+          "text": "The summary is to go to the requester and to the DPO, Katrin Vogel.",
+          "cite": "E7"
+        }
+      ],
+      "conclusion": "The two statements together give the recipients of the weekly summary: the requester and Katrin Vogel.",
+      "checks": {
+        "verified_against": [],
+        "policies": []
+      },
+      "marks": [],
+      "unverified": false
+    }
+  ],
+  "context": {
+    "constraint": [
+      {
+        "quote": "The board review is on 31 March 2027.",
+        "cite": "E9"
+      },
+      {
+        "quote": "Paste blocking has to be live before that.",
+        "cite": "E9"
+      }
+    ],
+    "background": [
+      {
+        "quote": "Teams desktop is new in the email of 26 November.",
+        "cite": "E8"
+      },
+      {
+        "quote": "RC-2026-0142 was approved on 29 October 2026 and set the group scope.",
+        "cite": "E8"
+      },
+      {
+        "quote": "The earlier case, RC-2026-0098, set the scope for the Pune entity only.",
+        "cite": "E8"
+      },
+      {
+        "quote": "The approved group requirement for internal tools says Restricted data is blocked.",
+        "cite": "E8"
+      },
+      {
+        "quote": "The Codeloom Workspace plugin has been blocked since October",
+        "cite": "E5"
+      },
+      {
+        "quote": "The weekly summary Priya asked for ranks users.",
+        "cite": "E8"
+      }
+    ],
+    "dependency": [
+      {
+        "quote": "Globex would have to sanction it on their side first.",
+        "cite": "E8"
+      }
+    ]
+  },
+  "open_questions": [
+    {
+      "id": "Q1",
+      "question_id": "T3-n2",
+      "question": "For the HR team only, please start with a warning instead of a block for the first month, then switch to blocking.",
+      "cite": "E3"
+    },
+    {
+      "id": "Q2",
+      "question_id": "T4-n6",
+      "question": "Someone needs to say which one applies to DevAssist in Pune.",
+      "cite": "E8"
+    },
+    {
+      "id": "Q3",
+      "question_id": "T5-n2",
+      "question": "Can you allow it for that one team and keep it blocked for everyone else?",
+      "cite": "E5"
+    },
+    {
+      "id": "Q4",
+      "question_id": "T5-n3",
+      "question": "Globex would have to sanction it on their side first.",
+      "cite": "E8"
+    }
+  ],
+  "review_notes": [
+    {
+      "note": "Topic T1 has neither a requirement nor an open question.",
+      "req_ids": []
+    },
+    {
+      "note": "Topic T2 has neither a requirement nor an open question.",
+      "req_ids": []
+    },
+    {
+      "note": "Topic T6 has neither a requirement nor an open question.",
+      "req_ids": []
+    },
+    {
+      "note": "FR-01 'block ... for all users' conflicts with FR-03 'show a warning instead of a block' for the HR team in the first month.",
+      "req_ids": [
+        "FR-01",
+        "FR-03"
+      ]
+    }
+  ],
+  "decisions_in_review": [],
+  "evidence": {
+    "E1": {
+      "kind": "document",
+      "where": "call_notes_globex_2026-11-24.md, Globex follow-up call: GenAI data protection after the pilot start > What Globex wants next, line 20",
+      "part_id": "part_b7ad6dd7_e1_0006",
+      "quote": "I want pastes of card numbers into public GenAI chat tools blocked for everyone"
+    },
+    "E2": {
+      "kind": "document",
+      "where": "email_globex_2026-11-26.md, line 10",
+      "part_id": "part_5ba4fe0c_e1_0004",
+      "quote": "Paste blocking must also cover the Microsoft Teams desktop app, not only browsers."
+    },
+    "E3": {
+      "kind": "document",
+      "where": "email_globex_2026-11-26.md, line 12",
+      "part_id": "part_5ba4fe0c_e1_0005",
+      "quote": "For the HR team only, please start with a warning instead of a block for the first month, then switch to blocking."
+    },
+    "E4": {
+      "kind": "document",
+      "where": "call_notes_globex_2026-11-24.md, Globex follow-up call: GenAI data protection after the pilot start > What Globex wants next, line 24",
+      "part_id": "part_b7ad6dd7_e1_0007",
+      "quote": "For Pune, DevAssist stays on logging only until the end of March."
+    },
+    "E5": {
+      "kind": "document",
+      "where": "call_notes_globex_2026-11-24.md, Globex follow-up call: GenAI data protection after the pilot start > What Globex wants next, line 28",
+      "part_id": "part_b7ad6dd7_e1_0009",
+      "quote": "Can you allow it for that one team and keep it blocked for everyone else?"
+    },
+    "E6": {
+      "kind": "document",
+      "where": "call_notes_globex_2026-11-24.md, Globex follow-up call: GenAI data protection after the pilot start > Reporting, line 36",
+      "part_id": "part_b7ad6dd7_e1_0012",
+      "quote": "I want a weekly summary for me: which GenAI tools people use, how many blocks, and the top ten users by blocks in each department."
+    },
+    "E7": {
+      "kind": "document",
+      "where": "email_globex_2026-11-26.md, line 16",
+      "part_id": "part_5ba4fe0c_e1_0007",
+      "quote": "the weekly summary should go to me and to our DPO, Katrin Vogel."
+    },
+    "E8": {
+      "kind": "document",
+      "where": "internal_note_2026-11-25.md, Internal note: Globex follow-up (Northwind Cyber only), line 8",
+      "part_id": "part_1ee86ece_e1_0003",
+      "quote": "Someone needs to say which one applies to DevAssist in Pune."
+    },
+    "E9": {
+      "kind": "document",
+      "where": "call_notes_globex_2026-11-24.md, Globex follow-up call: GenAI data protection after the pilot start > Dates, line 38",
+      "part_id": "part_b7ad6dd7_e1_0013",
+      "quote": "The board review is on 31 March 2027."
+    }
+  }
+}

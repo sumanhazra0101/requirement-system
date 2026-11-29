@@ -1,0 +1,24 @@
+{
+  "event": "review.decided",
+  "run_id": "run-RC-2026-0142-02",
+  "case_id": "RC-2026-0142",
+  "review_id": "rev-RC-2026-0142-r2",
+  "round": 2,
+  "decision": "rejected",
+  "decided_by": "u-1007",
+  "role": "requirement_owner",
+  "channel": "slack",
+  "feedback": [
+    {
+      "feedback_id": "fb-r2-01",
+      "type": "missing_or_wrong",
+      "about": {
+        "req_id": "FR-04"
+      },
+      "about_quote": "DLP-482",
+      "comment": "FR-04 only covers the browser. The customer said the desktop app too. Check whether DLP-482 includes it."
+    }
+  ],
+  "feedback_key": "case/RC-2026-0142/reviews/rev-RC-2026-0142-r2.json",
+  "decided_at": "2026-10-27T16:10:00Z"
+}

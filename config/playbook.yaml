@@ -1,0 +1,7 @@
+# How a case is read and written up (context-layer-spec.md; consolidation-layer-spec.md, requirement drafter)
+id: calls_to_brd_erd@1.0.0
+reading_order: [audio_clip, video_clip, text, table, image]
+kinds: [need, constraint, decision, commitment, question, context, noise]
+requirement_types: [business_need, functional, non_functional, constraint]
+fields_allowed: [enforcement_mode, channel, user_group, tracked_in, discount_percent]
+settings: {brief_max_items: 40, window_max_parts: 50, window_context_parts: 5, confidence_threshold: 0.6}

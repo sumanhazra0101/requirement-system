@@ -1,0 +1,1498 @@
+{
+  "doc": "brd",
+  "doc_id": "brd-test15",
+  "case_id": "test15",
+  "title": "security and prduct",
+  "version": 2,
+  "round": 1,
+  "status": "approved",
+  "generated_at": "2026-11-29T17:41:33.713969Z",
+  "content_sha256": "d0be28e73e78484caedeb67c07019d109ba16bca45c91252f7924731c1baa7de",
+  "approval": {
+    "approved_by_role": "requirement_owner",
+    "approved_at": "2026-11-29T17:45:14.419303Z",
+    "round": 1
+  },
+  "summary": {
+    "requirements": 37,
+    "by_criticality": {
+      "unset": 35,
+      "must": 2
+    },
+    "open_questions": 6,
+    "marks": 31,
+    "pending_estimates": 37,
+    "sources": [
+      "PRD v0.3"
+    ]
+  },
+  "requirements": [
+    {
+      "req_id": "FR-01",
+      "title": "Service scope: users and access paths",
+      "statement": "The service covers employees and contractors of Globex Bank AG and its Pune and Mumbai units who reach GenAI tools from Globex devices or through Prisma Browser.",
+      "type": "functional",
+      "audience": null,
+      "goal": null,
+      "user_need": null,
+      "criticality": null,
+      "tracked_in": null,
+      "why": [
+        {
+          "n": 1,
+          "text": "The scope statement names the covered users and access paths.",
+          "cite": "E1"
+        }
+      ],
+      "conclusion": null,
+      "checks": {
+        "verified_against": [],
+        "policies": []
+      },
+      "marks": [
+        {
+          "mark": "No acceptance criteria",
+          "detail": "No source states the expected behaviour."
+        }
+      ],
+      "unverified": false
+    },
+    {
+      "req_id": "FR-02",
+      "title": "Contractor laptops via Prisma Browser",
+      "statement": "Contractors on vendor-owned laptops (about 2,800) are covered through Prisma Browser.",
+      "type": "functional",
+      "audience": null,
+      "goal": null,
+      "user_need": null,
+      "criticality": null,
+      "tracked_in": null,
+      "why": [
+        {
+          "n": 1,
+          "text": "Contractors on vendor-owned laptops are reached through Prisma Browser.",
+          "cite": "E2"
+        }
+      ],
+      "conclusion": null,
+      "checks": {
+        "verified_against": [],
+        "policies": []
+      },
+      "marks": [
+        {
+          "mark": "No acceptance criteria",
+          "detail": "No source states the expected behaviour."
+        }
+      ],
+      "unverified": false
+    },
+    {
+      "req_id": "FR-03",
+      "title": "Linux developer workstations via Prisma Browser",
+      "statement": "Linux developer workstations (about 600) are covered through Prisma Browser.",
+      "type": "functional",
+      "audience": null,
+      "goal": null,
+      "user_need": null,
+      "criticality": null,
+      "tracked_in": null,
+      "why": [
+        {
+          "n": 1,
+          "text": "Linux developer workstations are reached through Prisma Browser.",
+          "cite": "E3"
+        }
+      ],
+      "conclusion": null,
+      "checks": {
+        "verified_against": [],
+        "policies": []
+      },
+      "marks": [
+        {
+          "mark": "No acceptance criteria",
+          "detail": "No source states the expected behaviour."
+        }
+      ],
+      "unverified": false
+    },
+    {
+      "req_id": "FR-04",
+      "title": "Mobile devices to be assessed",
+      "statement": "Corporate iPhones (about 16,500) and personal phones with Outlook and Teams (about 7,000) are to be assessed.",
+      "type": "functional",
+      "audience": null,
+      "goal": null,
+      "user_need": null,
+      "criticality": null,
+      "tracked_in": null,
+      "why": [
+        {
+          "n": 1,
+          "text": "Mobile devices are listed as to be assessed.",
+          "cite": "E4"
+        }
+      ],
+      "conclusion": null,
+      "checks": {
+        "verified_against": [],
+        "policies": []
+      },
+      "marks": [
+        {
+          "mark": "No acceptance criteria",
+          "detail": "No source states the expected behaviour."
+        }
+      ],
+      "unverified": false
+    },
+    {
+      "req_id": "FR-05",
+      "title": "Native desktop apps out of v0.3",
+      "statement": "Native desktop apps (ChatGPT for macOS and Windows) are not assessed in v0.3.",
+      "type": "constraint",
+      "audience": null,
+      "goal": null,
+      "user_need": null,
+      "criticality": null,
+      "tracked_in": null,
+      "why": [
+        {
+          "n": 1,
+          "text": "The member quote excludes native desktop apps from v0.3.",
+          "cite": "E5"
+        }
+      ],
+      "conclusion": null,
+      "checks": {
+        "verified_against": [],
+        "policies": []
+      },
+      "marks": [],
+      "unverified": false
+    },
+    {
+      "req_id": "FR-06",
+      "title": "Coverage of all GenAI apps",
+      "statement": "Coverage extends to all GenAI apps.",
+      "type": "functional",
+      "audience": null,
+      "goal": null,
+      "user_need": null,
+      "criticality": null,
+      "tracked_in": null,
+      "why": [
+        {
+          "n": 1,
+          "text": "Coverage is stated as all GenAI apps.",
+          "cite": "E6"
+        }
+      ],
+      "conclusion": null,
+      "checks": {
+        "verified_against": [],
+        "policies": []
+      },
+      "marks": [
+        {
+          "mark": "No acceptance criteria",
+          "detail": "No source states the expected behaviour."
+        }
+      ],
+      "unverified": false
+    },
+    {
+      "req_id": "FR-07",
+      "title": "Coding-assistant plugin evaluation tracking",
+      "statement": "The coding-assistant plugin evaluation is tracked as DLP-517.",
+      "type": "functional",
+      "audience": null,
+      "goal": null,
+      "user_need": null,
+      "criticality": null,
+      "tracked_in": "DLP-517",
+      "why": [
+        {
+          "n": 1,
+          "text": "The plugin evaluation carries the tracking ID DLP-517.",
+          "cite": "E7"
+        }
+      ],
+      "conclusion": null,
+      "checks": {
+        "verified_against": [],
+        "policies": []
+      },
+      "marks": [
+        {
+          "mark": "No acceptance criteria",
+          "detail": "No source states the expected behaviour."
+        }
+      ],
+      "unverified": false
+    },
+    {
+      "req_id": "FR-08",
+      "title": "Detect credentials and keys",
+      "statement": "The system shall detect credentials and keys (API keys, passwords, private keys) in uploads and prompts.",
+      "type": "functional",
+      "audience": null,
+      "goal": null,
+      "user_need": null,
+      "criticality": null,
+      "tracked_in": null,
+      "why": [
+        {
+          "n": 1,
+          "text": "The member asks for detection of credentials and keys in uploads and prompts.",
+          "cite": "E8"
+        },
+        {
+          "n": 2,
+          "text": "The confirmed result lists credentials as Restricted data.",
+          "cite": "F1"
+        }
+      ],
+      "conclusion": "Detection of credentials and keys in uploads and prompts is required.",
+      "checks": {
+        "verified_against": [],
+        "policies": []
+      },
+      "marks": [
+        {
+          "mark": "No acceptance criteria",
+          "detail": "No source states the expected behaviour."
+        }
+      ],
+      "unverified": false
+    },
+    {
+      "req_id": "FR-09",
+      "title": "Block source code uploads to GenAI tools",
+      "statement": "The system shall block uploads of source code to GenAI tools, including through Prisma Browser extension upload blocking (DLP-482).",
+      "type": "functional",
+      "audience": null,
+      "goal": null,
+      "user_need": null,
+      "criticality": null,
+      "tracked_in": "DLP-482",
+      "why": [
+        {
+          "n": 1,
+          "text": "The member asks to block source code uploads to GenAI tools and names the tracking item.",
+          "cite": "E9"
+        },
+        {
+          "n": 2,
+          "text": "A second member names the Prisma Browser extension upload blocking under the same item.",
+          "cite": "E7"
+        },
+        {
+          "n": 3,
+          "text": "The confirmed result lists payment-service source code as Restricted data.",
+          "cite": "F1"
+        }
+      ],
+      "conclusion": "Source code uploads are blocked, with DLP-482 as the tracking item and Prisma Browser extension upload blocking as the mechanism.",
+      "checks": {
+        "verified_against": [],
+        "policies": []
+      },
+      "marks": [
+        {
+          "mark": "No acceptance criteria",
+          "detail": "No source states the expected behaviour."
+        }
+      ],
+      "unverified": false
+    },
+    {
+      "req_id": "FR-10",
+      "title": "Detect customer records by exact data match",
+      "statement": "The system shall detect customer records by exact data match against a hashed copy of the customer master (9.4 million rows, 14 columns).",
+      "type": "functional",
+      "audience": null,
+      "goal": null,
+      "user_need": null,
+      "criticality": null,
+      "tracked_in": null,
+      "why": [
+        {
+          "n": 1,
+          "text": "The member specifies exact data match against a hashed copy of the customer master, with its size.",
+          "cite": "E10"
+        },
+        {
+          "n": 2,
+          "text": "A second member confirms the hashed form of the customer master.",
+          "cite": "E11"
+        }
+      ],
+      "conclusion": "Exact data match runs against a hashed copy of the customer master.",
+      "checks": {
+        "verified_against": [],
+        "policies": []
+      },
+      "marks": [
+        {
+          "mark": "No acceptance criteria",
+          "detail": "No source states the expected behaviour."
+        }
+      ],
+      "unverified": false
+    },
+    {
+      "req_id": "FR-11",
+      "title": "Detect card numbers",
+      "statement": "The system shall detect card numbers (PAN) in uploads and prompts.",
+      "type": "functional",
+      "audience": null,
+      "goal": null,
+      "user_need": null,
+      "criticality": null,
+      "tracked_in": null,
+      "why": [
+        {
+          "n": 1,
+          "text": "The member asks for detection of card numbers (PAN) in uploads and prompts.",
+          "cite": "E12"
+        },
+        {
+          "n": 2,
+          "text": "The confirmed result lists card numbers as Restricted data.",
+          "cite": "F1"
+        }
+      ],
+      "conclusion": "Card number (PAN) detection in uploads and prompts is required.",
+      "checks": {
+        "verified_against": [],
+        "policies": []
+      },
+      "marks": [
+        {
+          "mark": "No acceptance criteria",
+          "detail": "No source states the expected behaviour."
+        }
+      ],
+      "unverified": false
+    },
+    {
+      "req_id": "FR-12",
+      "title": "Detect term sheets and credit-memo templates",
+      "statement": "The system shall detect term sheets and credit-memo templates by document fingerprint.",
+      "type": "functional",
+      "audience": null,
+      "goal": null,
+      "user_need": null,
+      "criticality": null,
+      "tracked_in": null,
+      "why": [
+        {
+          "n": 1,
+          "text": "The member asks for fingerprint-based detection of these documents.",
+          "cite": "E13"
+        }
+      ],
+      "conclusion": null,
+      "checks": {
+        "verified_against": [],
+        "policies": []
+      },
+      "marks": [
+        {
+          "mark": "No acceptance criteria",
+          "detail": "No source states the expected behaviour."
+        }
+      ],
+      "unverified": false
+    },
+    {
+      "req_id": "FR-13",
+      "title": "Inspect all uploads including images",
+      "statement": "The system shall inspect all uploads, including images inside documents, and shall inspect screenshots in German like any other upload.",
+      "type": "functional",
+      "audience": null,
+      "goal": null,
+      "user_need": null,
+      "criticality": null,
+      "tracked_in": null,
+      "why": [
+        {
+          "n": 1,
+          "text": "All uploads are inspected, including images inside documents.",
+          "cite": "E14"
+        },
+        {
+          "n": 2,
+          "text": "German screenshots get the same inspection.",
+          "cite": "E15"
+        }
+      ],
+      "conclusion": "Upload inspection covers images in documents and German screenshots.",
+      "checks": {
+        "verified_against": [],
+        "policies": []
+      },
+      "marks": [
+        {
+          "mark": "No acceptance criteria",
+          "detail": "No source states the expected behaviour."
+        }
+      ],
+      "unverified": false
+    },
+    {
+      "req_id": "FR-14",
+      "title": "Detect sensitive data in prompts and answers",
+      "statement": "The system shall detect sensitive data in prompts and answers.",
+      "type": "functional",
+      "audience": null,
+      "goal": null,
+      "user_need": null,
+      "criticality": null,
+      "tracked_in": null,
+      "why": [
+        {
+          "n": 1,
+          "text": "The member asks for detection in both prompts and answers.",
+          "cite": "E16"
+        }
+      ],
+      "conclusion": null,
+      "checks": {
+        "verified_against": [],
+        "policies": []
+      },
+      "marks": [
+        {
+          "mark": "No acceptance criteria",
+          "detail": "No source states the expected behaviour."
+        }
+      ],
+      "unverified": false
+    },
+    {
+      "req_id": "FR-15",
+      "title": "Warning page with justification for Confidential data",
+      "statement": "When Confidential data is sent to a tolerated tool, the system shows a warning page on which the user enters a justification.",
+      "type": "functional",
+      "audience": null,
+      "goal": null,
+      "user_need": null,
+      "criticality": null,
+      "tracked_in": null,
+      "why": [
+        {
+          "n": 1,
+          "text": "The customer describes the warning page and the justification.",
+          "cite": "E17"
+        }
+      ],
+      "conclusion": null,
+      "checks": {
+        "verified_against": [],
+        "policies": []
+      },
+      "marks": [
+        {
+          "mark": "Ambiguous",
+          "detail": "FR-15 'sent to a tolerated tool': 'tolerated' is not defined and is not tied to sanctioned or unsanctioned."
+        },
+        {
+          "mark": "No acceptance criteria",
+          "detail": "No source states the expected behaviour."
+        }
+      ],
+      "unverified": false
+    },
+    {
+      "req_id": "FR-16",
+      "title": "Action set by Purview label",
+      "statement": "The action taken on data sent out is set by its Microsoft Purview label (Public, Internal, Confidential, Restricted), following the per-label action table under CP-17 Data Egress Control v4.",
+      "type": "functional",
+      "audience": null,
+      "goal": null,
+      "user_need": null,
+      "criticality": null,
+      "tracked_in": null,
+      "why": [
+        {
+          "n": 1,
+          "text": "CP-17 and the four Purview labels apply.",
+          "cite": "E18"
+        },
+        {
+          "n": 2,
+          "text": "Table row for Restricted.",
+          "cite": "E19"
+        },
+        {
+          "n": 3,
+          "text": "Table row for Confidential.",
+          "cite": "E19"
+        },
+        {
+          "n": 4,
+          "text": "Table row for Internal.",
+          "cite": "E19"
+        },
+        {
+          "n": 5,
+          "text": "Table row for Public.",
+          "cite": "E19"
+        }
+      ],
+      "conclusion": "The action for each label is taken from the table rows, under the CP-17 control.",
+      "checks": {
+        "verified_against": [],
+        "policies": []
+      },
+      "marks": [
+        {
+          "mark": "Ambiguous",
+          "detail": "FR-16 'following the per-label action table': the table's three action columns are never defined in the sources, so which column applies to which tool or channel is unclear."
+        },
+        {
+          "mark": "No acceptance criteria",
+          "detail": "No source states the expected behaviour."
+        }
+      ],
+      "unverified": false
+    },
+    {
+      "req_id": "FR-17",
+      "title": "Log-only default in phase 1",
+      "statement": "In phase 1 the default action is log only. Blocking is switched on per rule once the pilot teams have reviewed the hits.",
+      "type": "functional",
+      "audience": null,
+      "goal": null,
+      "user_need": null,
+      "criticality": null,
+      "tracked_in": null,
+      "why": [
+        {
+          "n": 1,
+          "text": "The customer sets the phase 1 default and how blocking is switched on.",
+          "cite": "E20"
+        }
+      ],
+      "conclusion": null,
+      "checks": {
+        "verified_against": [],
+        "policies": []
+      },
+      "marks": [
+        {
+          "mark": "No acceptance criteria",
+          "detail": "No source states the expected behaviour."
+        }
+      ],
+      "unverified": false
+    },
+    {
+      "req_id": "FR-18",
+      "title": "Mask sensitive data and pass the rest of the prompt",
+      "statement": "The business asks to mask sensitive data and let the rest of the prompt through.",
+      "type": "business_need",
+      "audience": null,
+      "goal": null,
+      "user_need": "Users keep their prompt working while the sensitive data in it is masked.",
+      "criticality": null,
+      "tracked_in": null,
+      "why": [
+        {
+          "n": 1,
+          "text": "The business states this ask.",
+          "cite": "E21"
+        }
+      ],
+      "conclusion": null,
+      "checks": {
+        "verified_against": [],
+        "policies": []
+      },
+      "marks": [],
+      "unverified": false
+    },
+    {
+      "req_id": "FR-19",
+      "title": "Rules apply to unsanctioned GenAI tools",
+      "statement": "The rules apply to every GenAI tool that Globex has not sanctioned, unless a rule says otherwise.",
+      "type": "functional",
+      "audience": null,
+      "goal": null,
+      "user_need": null,
+      "criticality": null,
+      "tracked_in": null,
+      "why": [
+        {
+          "n": 1,
+          "text": "The requester states the scope of the rules.",
+          "cite": "E22"
+        }
+      ],
+      "conclusion": null,
+      "checks": {
+        "verified_against": [],
+        "policies": []
+      },
+      "marks": [
+        {
+          "mark": "No acceptance criteria",
+          "detail": "No source states the expected behaviour."
+        }
+      ],
+      "unverified": false
+    },
+    {
+      "req_id": "FR-20",
+      "title": "Personal accounts of sanctioned apps count as unsanctioned",
+      "statement": "Personal accounts of sanctioned apps are treated as unsanctioned.",
+      "type": "functional",
+      "audience": null,
+      "goal": null,
+      "user_need": null,
+      "criticality": null,
+      "tracked_in": null,
+      "why": [
+        {
+          "n": 1,
+          "text": "The requester states how personal accounts of sanctioned apps are classified.",
+          "cite": "E23"
+        }
+      ],
+      "conclusion": null,
+      "checks": {
+        "verified_against": [],
+        "policies": []
+      },
+      "marks": [
+        {
+          "mark": "No acceptance criteria",
+          "detail": "No source states the expected behaviour."
+        }
+      ],
+      "unverified": false
+    },
+    {
+      "req_id": "FR-21",
+      "title": "Allow ChatGPT Enterprise tenant, block personal ChatGPT accounts",
+      "statement": "The ChatGPT Enterprise tenant is allowed and personal ChatGPT accounts are blocked.",
+      "type": "functional",
+      "audience": null,
+      "goal": null,
+      "user_need": null,
+      "criticality": null,
+      "tracked_in": null,
+      "why": [
+        {
+          "n": 1,
+          "text": "The requester asks to allow the ChatGPT Enterprise tenant and block personal ChatGPT accounts.",
+          "cite": "E24"
+        }
+      ],
+      "conclusion": null,
+      "checks": {
+        "verified_against": [],
+        "policies": []
+      },
+      "marks": [
+        {
+          "mark": "No acceptance criteria",
+          "detail": "No source states the expected behaviour."
+        }
+      ],
+      "unverified": false
+    },
+    {
+      "req_id": "FR-22",
+      "title": "Same tenant/personal split for other GenAI apps",
+      "statement": "The same treatment as for ChatGPT, allowing the corporate tenant and blocking personal accounts, applies to Microsoft Copilot, Gemini and Claude, and to other similar apps.",
+      "type": "functional",
+      "audience": null,
+      "goal": null,
+      "user_need": null,
+      "criticality": null,
+      "tracked_in": null,
+      "why": [
+        {
+          "n": 1,
+          "text": "The requirement extends the ChatGPT treatment to other named apps.",
+          "cite": "E25"
+        },
+        {
+          "n": 2,
+          "text": "The ChatGPT treatment it refers to.",
+          "cite": "E24"
+        }
+      ],
+      "conclusion": "Joining the two steps: the allow-tenant, block-personal treatment applies to Microsoft Copilot, Gemini, Claude and similar apps.",
+      "checks": {
+        "verified_against": [],
+        "policies": []
+      },
+      "marks": [
+        {
+          "mark": "Unconfirmed basis",
+          "detail": "FR-22 'applies to Microsoft Copilot, Gemini and Claude, and to other similar apps': no finding confirms these apps can allow the corporate tenant while blocking personal accounts."
+        },
+        {
+          "mark": "No acceptance criteria",
+          "detail": "The re-drafted requirement failed the checks: no_new_facts_in_inference."
+        }
+      ],
+      "unverified": false
+    },
+    {
+      "req_id": "FR-23",
+      "title": "Enforcement platform",
+      "statement": "Enforcement uses Enterprise DLP data profiles behind AI Access Security, Prisma Access and Prisma Browser, managed by Northwind.",
+      "type": "functional",
+      "audience": null,
+      "goal": null,
+      "user_need": null,
+      "criticality": null,
+      "tracked_in": null,
+      "why": [
+        {
+          "n": 1,
+          "text": "The part states the enforcement platform and who manages it.",
+          "cite": "E26"
+        }
+      ],
+      "conclusion": null,
+      "checks": {
+        "verified_against": [],
+        "policies": []
+      },
+      "marks": [
+        {
+          "mark": "No acceptance criteria",
+          "detail": "No source states the expected behaviour."
+        }
+      ],
+      "unverified": false
+    },
+    {
+      "req_id": "FR-24",
+      "title": "Inline inspection of managed endpoints",
+      "statement": "Managed Windows laptops (Edge) and macOS are inspected inline through Prisma Access, chained behind the existing Blue Coat proxy during the transition.",
+      "type": "functional",
+      "audience": null,
+      "goal": null,
+      "user_need": null,
+      "criticality": null,
+      "tracked_in": null,
+      "why": [
+        {
+          "n": 1,
+          "text": "The part states the inline inspection path for managed endpoints.",
+          "cite": "E27"
+        },
+        {
+          "n": 2,
+          "text": "The research result confirms the same source.",
+          "cite": "F2"
+        }
+      ],
+      "conclusion": null,
+      "checks": {
+        "verified_against": [],
+        "policies": []
+      },
+      "marks": [
+        {
+          "mark": "No acceptance criteria",
+          "detail": "No source states the expected behaviour."
+        }
+      ],
+      "unverified": false
+    },
+    {
+      "req_id": "FR-25",
+      "title": "Data-centre firewall estate",
+      "statement": "The data-centre firewalls are PA-5400 pairs in Frankfurt and Pune, running PAN-OS 11.1 and managed by Panorama.",
+      "type": "constraint",
+      "audience": null,
+      "goal": null,
+      "user_need": null,
+      "criticality": null,
+      "tracked_in": null,
+      "why": [
+        {
+          "n": 1,
+          "text": "The source describes the existing firewall estate.",
+          "cite": "E28"
+        }
+      ],
+      "conclusion": null,
+      "checks": {
+        "verified_against": [],
+        "policies": []
+      },
+      "marks": [],
+      "unverified": false
+    },
+    {
+      "req_id": "FR-26",
+      "title": "GenAI decryption policy",
+      "statement": "A decryption policy for GenAI traffic is configured with non-file inspection enabled.",
+      "type": "functional",
+      "audience": null,
+      "goal": null,
+      "user_need": null,
+      "criticality": null,
+      "tracked_in": null,
+      "why": [
+        {
+          "n": 1,
+          "text": "The part lists this decryption policy.",
+          "cite": "E11"
+        }
+      ],
+      "conclusion": null,
+      "checks": {
+        "verified_against": [],
+        "policies": []
+      },
+      "marks": [
+        {
+          "mark": "No acceptance criteria",
+          "detail": "No source states the expected behaviour."
+        }
+      ],
+      "unverified": false
+    },
+    {
+      "req_id": "FR-27",
+      "title": "Directory groups for contractors",
+      "statement": "Directory groups are provided for contractors.",
+      "type": "functional",
+      "audience": null,
+      "goal": null,
+      "user_need": null,
+      "criticality": null,
+      "tracked_in": null,
+      "why": [
+        {
+          "n": 1,
+          "text": "The part lists directory groups for contractors.",
+          "cite": "E11"
+        }
+      ],
+      "conclusion": null,
+      "checks": {
+        "verified_against": [],
+        "policies": []
+      },
+      "marks": [
+        {
+          "mark": "No acceptance criteria",
+          "detail": "No source states the expected behaviour."
+        }
+      ],
+      "unverified": false
+    },
+    {
+      "req_id": "FR-28",
+      "title": "PAN-OS upgrade for ChatGPT file inspection",
+      "statement": "PAN-OS is upgraded to 11.2.4 or later to support ChatGPT file inspection. The current version is 11.1.",
+      "type": "constraint",
+      "audience": null,
+      "goal": null,
+      "user_need": null,
+      "criticality": null,
+      "tracked_in": null,
+      "why": [
+        {
+          "n": 1,
+          "text": "The source names the required upgrade and its purpose.",
+          "cite": "E29"
+        },
+        {
+          "n": 2,
+          "text": "The source gives the current version.",
+          "cite": "E28"
+        }
+      ],
+      "conclusion": "The firewalls run 11.1 today, so reaching 11.2.4 or later requires an upgrade.",
+      "checks": {
+        "verified_against": [],
+        "policies": []
+      },
+      "marks": [],
+      "unverified": false
+    },
+    {
+      "req_id": "FR-29",
+      "title": "Internal tool prompts and uploads: logged, not blocked",
+      "statement": "Prompts and uploads to internal tools are logged and not blocked.",
+      "type": "constraint",
+      "audience": null,
+      "goal": null,
+      "user_need": null,
+      "criticality": null,
+      "tracked_in": null,
+      "why": [
+        {
+          "n": 1,
+          "text": "The customer states how prompts and uploads to internal tools are handled.",
+          "cite": "E30"
+        }
+      ],
+      "conclusion": null,
+      "checks": {
+        "verified_against": [],
+        "policies": []
+      },
+      "marks": [],
+      "unverified": false
+    },
+    {
+      "req_id": "FR-30",
+      "title": "Email DLP covered by RC-2026-0098",
+      "statement": "Email DLP is out of scope for this case because it is covered by case RC-2026-0098 (Exchange Online outbound inspection).",
+      "type": "constraint",
+      "audience": null,
+      "goal": null,
+      "user_need": null,
+      "criticality": null,
+      "tracked_in": "RC-2026-0098",
+      "why": [
+        {
+          "n": 1,
+          "text": "The customer states that email DLP is covered by another case.",
+          "cite": "E31"
+        }
+      ],
+      "conclusion": null,
+      "checks": {
+        "verified_against": [],
+        "policies": []
+      },
+      "marks": [],
+      "unverified": false
+    },
+    {
+      "req_id": "FR-31",
+      "title": "USB and printing covered by the endpoint DLP project",
+      "statement": "USB and printing are out of scope for this case because they are covered by the endpoint DLP project.",
+      "type": "constraint",
+      "audience": null,
+      "goal": null,
+      "user_need": null,
+      "criticality": null,
+      "tracked_in": "endpoint DLP project",
+      "why": [
+        {
+          "n": 1,
+          "text": "The customer states that USB and printing are covered by another project.",
+          "cite": "E32"
+        }
+      ],
+      "conclusion": null,
+      "checks": {
+        "verified_against": [],
+        "policies": []
+      },
+      "marks": [],
+      "unverified": false
+    },
+    {
+      "req_id": "FR-32",
+      "title": "Pilot with 200 developers",
+      "statement": "The solution shall be piloted with about 200 developers, half in Frankfurt and half in Pune, from the second half of November 2026.",
+      "type": "functional",
+      "audience": null,
+      "goal": null,
+      "user_need": null,
+      "criticality": null,
+      "tracked_in": null,
+      "why": [
+        {
+          "n": 1,
+          "text": "The pilot size, locations and start are stated in the source.",
+          "cite": "E33"
+        }
+      ],
+      "conclusion": null,
+      "checks": {
+        "verified_against": [],
+        "policies": []
+      },
+      "marks": [
+        {
+          "mark": "No acceptance criteria",
+          "detail": "No source states the expected behaviour."
+        }
+      ],
+      "unverified": false
+    },
+    {
+      "req_id": "FR-33",
+      "title": "Group-wide rollout window in 2027",
+      "statement": "The solution shall be rolled out group-wide in 2027, after the PAN-OS upgrade and before DPDP Phase III (May 2027).",
+      "type": "constraint",
+      "audience": null,
+      "goal": null,
+      "user_need": null,
+      "criticality": null,
+      "tracked_in": null,
+      "why": [
+        {
+          "n": 1,
+          "text": "The source states the rollout year and its two sequencing constraints.",
+          "cite": "E34"
+        }
+      ],
+      "conclusion": null,
+      "checks": {
+        "verified_against": [],
+        "policies": []
+      },
+      "marks": [],
+      "unverified": false
+    },
+    {
+      "req_id": "FR-34",
+      "title": "AI literacy training",
+      "statement": "An AI literacy module shall be provided to every user of a sanctioned tool (EU AI Act Article 4).",
+      "type": "functional",
+      "audience": null,
+      "goal": null,
+      "user_need": null,
+      "criticality": null,
+      "tracked_in": null,
+      "why": [
+        {
+          "n": 1,
+          "text": "The training scope and the EU AI Act Article 4 basis are stated in the source.",
+          "cite": "E35"
+        }
+      ],
+      "conclusion": null,
+      "checks": {
+        "verified_against": [],
+        "policies": []
+      },
+      "marks": [
+        {
+          "mark": "No acceptance criteria",
+          "detail": "No source states the expected behaviour."
+        }
+      ],
+      "unverified": false
+    },
+    {
+      "req_id": "NFR-01",
+      "title": "Real-time inspection",
+      "statement": "The system shall inspect prompts and uploads in real time.",
+      "type": "non_functional",
+      "audience": null,
+      "goal": null,
+      "user_need": null,
+      "criticality": null,
+      "tracked_in": null,
+      "why": [
+        {
+          "n": 1,
+          "text": "The member requires real-time inspection of prompts and uploads. No latency figure is stated.",
+          "cite": "E36"
+        }
+      ],
+      "conclusion": null,
+      "checks": {
+        "verified_against": [],
+        "policies": []
+      },
+      "marks": [],
+      "unverified": false
+    },
+    {
+      "req_id": "NFR-04",
+      "title": "Fast inspection",
+      "statement": "Inspection must be fast.",
+      "type": "non_functional",
+      "audience": null,
+      "goal": null,
+      "user_need": null,
+      "criticality": "must",
+      "tracked_in": null,
+      "why": [
+        {
+          "n": 1,
+          "text": "The source states speed as a must. No target value is given.",
+          "cite": "E37"
+        }
+      ],
+      "conclusion": null,
+      "checks": {
+        "verified_against": [],
+        "policies": []
+      },
+      "marks": [
+        {
+          "mark": "Vague terms",
+          "detail": "NFR-04 uses vague terms: \"fast\""
+        }
+      ],
+      "unverified": false
+    },
+    {
+      "req_id": "NFR-05",
+      "title": "User-friendly block page",
+      "statement": "The block page must be user-friendly.",
+      "type": "non_functional",
+      "audience": null,
+      "goal": null,
+      "user_need": null,
+      "criticality": "must",
+      "tracked_in": null,
+      "why": [
+        {
+          "n": 1,
+          "text": "The source states a user-friendly block page as a must. No measure of 'user-friendly' is given.",
+          "cite": "E37"
+        }
+      ],
+      "conclusion": null,
+      "checks": {
+        "verified_against": [],
+        "policies": []
+      },
+      "marks": [
+        {
+          "mark": "Vague terms",
+          "detail": "NFR-05 uses vague terms: \"user-friendly\""
+        }
+      ],
+      "unverified": false
+    }
+  ],
+  "open_questions": [
+    {
+      "id": "Q1",
+      "question_id": "T2-n1",
+      "question": "Corporate iPhones (about 16,500) and personal phones with Outlook and Teams (about 7,000): to be assessed.",
+      "cite": "E4"
+    },
+    {
+      "id": "Q2",
+      "question_id": "T2-n2",
+      "question": "Contractors on vendor laptops: block or warn?",
+      "cite": "E38"
+    },
+    {
+      "id": "Q3",
+      "question_id": "T2-n3",
+      "question": "Coding-assistant plugins in the IDE: in scope?",
+      "cite": "E39"
+    },
+    {
+      "id": "Q4",
+      "question_id": "T3-n3",
+      "question": "Prompts longer than the inspection limit are handled as needed.",
+      "cite": "E40"
+    },
+    {
+      "id": "Q5",
+      "question_id": "T7-n1",
+      "question": "Works council: is a works agreement needed before the pilot?",
+      "cite": "E41"
+    },
+    {
+      "id": "Q6",
+      "question_id": "T7-n2",
+      "question": "Retention of logs and snippets: DPO and Legal to agree.",
+      "cite": "E42"
+    }
+  ],
+  "review_notes": [
+    {
+      "note": "Topic T1 has neither a requirement nor an open question.",
+      "req_ids": []
+    },
+    {
+      "note": "FR-06 'Coverage extends to all GenAI apps' vs FR-05 'Native desktop apps (ChatGPT for macOS and Windows) are not assessed in v0.3'.",
+      "req_ids": [
+        "FR-05",
+        "FR-06"
+      ]
+    },
+    {
+      "note": "FR-09 'shall block uploads of source code' (and FR-21 'personal ChatGPT accounts are blocked') vs FR-17 'In phase 1 the default action is log only'. FR-09 and FR-21 do not say they apply only after blocking is switched on.",
+      "req_ids": [
+        "FR-09",
+        "FR-17"
+      ]
+    }
+  ],
+  "decisions_in_review": [],
+  "evidence": {
+    "E1": {
+      "kind": "document",
+      "where": "PRD v0.3, Scope, line 32",
+      "part_id": "part_760be1dd_e1_0009",
+      "quote": "The service covers employees and contractors of Globex Bank AG and its Pune and Mumbai units who reach GenAI tools from Globex devices or through Prisma Browser."
+    },
+    "E2": {
+      "kind": "document",
+      "where": "PRD v0.3, Scope > Channels and devices, line 71",
+      "part_id": "part_760be1dd_e1_0023",
+      "quote": "Contractors on vendor-owned laptops (about 2,800): Prisma Browser."
+    },
+    "E3": {
+      "kind": "document",
+      "where": "PRD v0.3, Scope > Channels and devices, line 73",
+      "part_id": "part_760be1dd_e1_0024",
+      "quote": "Linux developer workstations (about 600): Prisma Browser."
+    },
+    "E4": {
+      "kind": "document",
+      "where": "PRD v0.3, Scope > Channels and devices, line 75",
+      "part_id": "part_760be1dd_e1_0025",
+      "quote": "Corporate iPhones (about 16,500) and personal phones with Outlook and Teams (about 7,000): to be assessed."
+    },
+    "E5": {
+      "kind": "document",
+      "where": "PRD v0.3, Scope > Exclusions and references, line 89",
+      "part_id": "part_760be1dd_e1_0030",
+      "quote": "Native desktop apps (ChatGPT for macOS and Windows) are not assessed in v0.3."
+    },
+    "E6": {
+      "kind": "document",
+      "where": "PRD v0.3, Non-functional requirements, line 105",
+      "part_id": "part_760be1dd_e1_0036",
+      "quote": "Coverage: all GenAI apps."
+    },
+    "E7": {
+      "kind": "document",
+      "where": "PRD v0.3, Dependencies, line 155",
+      "part_id": "part_760be1dd_e1_0057",
+      "quote": "coding-assistant plugin evaluation (DLP-517)"
+    },
+    "E8": {
+      "kind": "document",
+      "where": "PRD v0.3, Scope > Enforcement, line 44",
+      "part_id": "part_760be1dd_e1_0013",
+      "quote": "Detect credentials and keys (API keys, passwords, private keys) in uploads and prompts."
+    },
+    "E9": {
+      "kind": "document",
+      "where": "PRD v0.3, Scope > Enforcement, line 46",
+      "part_id": "part_760be1dd_e1_0014",
+      "quote": "Block uploads of source code to GenAI tools (tracked in DLP-482)."
+    },
+    "E10": {
+      "kind": "document",
+      "where": "PRD v0.3, Scope > Enforcement, line 48",
+      "part_id": "part_760be1dd_e1_0015",
+      "quote": "Detect customer records by exact data match against a hashed copy of the customer master (9.4 million rows, 14 columns)."
+    },
+    "E11": {
+      "kind": "document",
+      "where": "PRD v0.3, Dependencies, line 147",
+      "part_id": "part_760be1dd_e1_0054",
+      "quote": "hashed customer master"
+    },
+    "E12": {
+      "kind": "document",
+      "where": "PRD v0.3, Scope > Enforcement, line 50",
+      "part_id": "part_760be1dd_e1_0016",
+      "quote": "Detect card numbers (PAN) in uploads and prompts."
+    },
+    "E13": {
+      "kind": "document",
+      "where": "PRD v0.3, Scope > Enforcement, line 52",
+      "part_id": "part_760be1dd_e1_0017",
+      "quote": "Detect term sheets and credit-memo templates by document fingerprint."
+    },
+    "E14": {
+      "kind": "document",
+      "where": "PRD v0.3, Scope > Enforcement, line 54",
+      "part_id": "part_760be1dd_e1_0018",
+      "quote": "Inspect all uploads, including images inside documents."
+    },
+    "E15": {
+      "kind": "document",
+      "where": "PRD v0.3, Scope > Exclusions and references, line 85",
+      "part_id": "part_760be1dd_e1_0029",
+      "quote": "Screenshots in German are inspected like any other upload."
+    },
+    "E16": {
+      "kind": "document",
+      "where": "PRD v0.3, Non-functional requirements, line 111",
+      "part_id": "part_760be1dd_e1_0039",
+      "quote": "Detect sensitive data in prompts and answers."
+    },
+    "E17": {
+      "kind": "document",
+      "where": "PRD v0.3, Scope > Enforcement, line 56",
+      "part_id": "part_760be1dd_e1_0019",
+      "quote": "Confidential data sent to a tolerated tool shows a warning page; the user enters a justification."
+    },
+    "E18": {
+      "kind": "document",
+      "where": "PRD v0.3, Goals, line 28",
+      "part_id": "part_760be1dd_e1_0007",
+      "quote": "CP-17 Data Egress Control v4 and the Microsoft Purview labels (Public, Internal, Confidential, Restricted) apply."
+    },
+    "E19": {
+      "kind": "document",
+      "where": "PRD v0.3, Scope > Enforcement, line 58",
+      "part_id": "part_760be1dd_e1_0020",
+      "quote": "Restricted | Allow and log | Block | Block"
+    },
+    "E20": {
+      "kind": "document",
+      "where": "PRD v0.3, Rollout, line 127",
+      "part_id": "part_760be1dd_e1_0045",
+      "quote": "Default action in phase 1: log only. Blocking is switched on per rule once the pilot teams have reviewed the hits."
+    },
+    "E21": {
+      "kind": "document",
+      "where": "PRD v0.3, Open questions, line 145",
+      "part_id": "part_760be1dd_e1_0053",
+      "quote": "the business asks to mask sensitive data and let the rest of the prompt through"
+    },
+    "E22": {
+      "kind": "document",
+      "where": "PRD v0.3, Scope > Enforcement, line 40",
+      "part_id": "part_760be1dd_e1_0011",
+      "quote": "Rules apply to every GenAI tool that Globex has not sanctioned, unless a rule says otherwise."
+    },
+    "E23": {
+      "kind": "document",
+      "where": "PRD v0.3, Scope > Enforcement, line 42",
+      "part_id": "part_760be1dd_e1_0012",
+      "quote": "Personal accounts of sanctioned apps count as unsanctioned."
+    },
+    "E24": {
+      "kind": "document",
+      "where": "PRD v0.3, Scope > Accounts and tenants, line 79",
+      "part_id": "part_760be1dd_e1_0027",
+      "quote": "Allow the ChatGPT Enterprise tenant and block personal ChatGPT accounts."
+    },
+    "E25": {
+      "kind": "document",
+      "where": "PRD v0.3, Scope > Accounts and tenants, line 83",
+      "part_id": "part_760be1dd_e1_0028",
+      "quote": "The same for Microsoft Copilot, Gemini, Claude, etc."
+    },
+    "E26": {
+      "kind": "document",
+      "where": "PRD v0.3, Scope > Enforcement, line 36",
+      "part_id": "part_760be1dd_e1_0010",
+      "quote": "Enforcement uses Enterprise DLP data profiles behind AI Access Security, Prisma Access and Prisma Browser, managed by Northwind."
+    },
+    "E27": {
+      "kind": "document",
+      "where": "PRD v0.3, Scope > Channels and devices, line 65",
+      "part_id": "part_760be1dd_e1_0021",
+      "quote": "Managed Windows laptops (Edge) and macOS: inline inspection through Prisma Access, chained behind the existing Blue Coat proxy during the transition."
+    },
+    "E28": {
+      "kind": "document",
+      "where": "PRD v0.3, Scope > Channels and devices, line 69",
+      "part_id": "part_760be1dd_e1_0022",
+      "quote": "Data-centre firewalls: PA-5400 pairs in Frankfurt and Pune, PAN-OS 11.1, Panorama-managed."
+    },
+    "E29": {
+      "kind": "document",
+      "where": "PRD v0.3, Dependencies, line 153",
+      "part_id": "part_760be1dd_e1_0056",
+      "quote": "PAN-OS upgrade to 11.2.4 or later (ChatGPT file inspection)"
+    },
+    "E30": {
+      "kind": "document",
+      "where": "PRD v0.3, Internal tools, line 97",
+      "part_id": "part_760be1dd_e1_0033",
+      "quote": "Prompts and uploads to internal tools are logged and not blocked."
+    },
+    "E31": {
+      "kind": "document",
+      "where": "PRD v0.3, Out of scope, line 117",
+      "part_id": "part_760be1dd_e1_0042",
+      "quote": "Email DLP: covered by case RC-2026-0098 (Exchange Online outbound inspection)."
+    },
+    "E32": {
+      "kind": "document",
+      "where": "PRD v0.3, Out of scope, line 121",
+      "part_id": "part_760be1dd_e1_0043",
+      "quote": "USB and printing: covered by the endpoint DLP project."
+    },
+    "E33": {
+      "kind": "document",
+      "where": "PRD v0.3, Rollout, line 123",
+      "part_id": "part_760be1dd_e1_0044",
+      "quote": "Pilot: about 200 developers, half in Frankfurt and half in Pune, from the second half of November 2026."
+    },
+    "E34": {
+      "kind": "document",
+      "where": "PRD v0.3, Rollout, line 129",
+      "part_id": "part_760be1dd_e1_0046",
+      "quote": "Group-wide rollout in 2027, after the PAN-OS upgrade and before DPDP Phase III (May 2027)."
+    },
+    "E35": {
+      "kind": "document",
+      "where": "PRD v0.3, Rollout, line 131",
+      "part_id": "part_760be1dd_e1_0047",
+      "quote": "Training: an AI literacy module for every user of a sanctioned tool (EU AI Act Article 4)."
+    },
+    "E36": {
+      "kind": "document",
+      "where": "PRD v0.3, Non-functional requirements, line 101",
+      "part_id": "part_760be1dd_e1_0035",
+      "quote": "Real-time inspection of prompts and uploads."
+    },
+    "E37": {
+      "kind": "document",
+      "where": "PRD v0.3, Non-functional requirements, line 113",
+      "part_id": "part_760be1dd_e1_0040",
+      "quote": "Inspection must be fast, and the block page must be user-friendly."
+    },
+    "E38": {
+      "kind": "document",
+      "where": "PRD v0.3, Open questions, line 133",
+      "part_id": "part_760be1dd_e1_0048",
+      "quote": "Contractors on vendor laptops: block or warn?"
+    },
+    "E39": {
+      "kind": "document",
+      "where": "PRD v0.3, Open questions, line 143",
+      "part_id": "part_760be1dd_e1_0052",
+      "quote": "Coding-assistant plugins in the IDE: in scope?"
+    },
+    "E40": {
+      "kind": "document",
+      "where": "PRD v0.3, Scope > Channels and devices, line 77",
+      "part_id": "part_760be1dd_e1_0026",
+      "quote": "Prompts longer than the inspection limit are handled as needed."
+    },
+    "E41": {
+      "kind": "document",
+      "where": "PRD v0.3, Open questions, line 137",
+      "part_id": "part_760be1dd_e1_0049",
+      "quote": "Works council: is a works agreement needed before the pilot?"
+    },
+    "E42": {
+      "kind": "document",
+      "where": "PRD v0.3, Open questions, line 139",
+      "part_id": "part_760be1dd_e1_0050",
+      "quote": "Retention of logs and snippets: DPO and Legal to agree."
+    },
+    "F1": {
+      "kind": "evidence_part",
+      "where": "PRD v0.3, Goals, line 22, read 29 Nov 2026 17:34 UTC",
+      "task_id": "task-test15-past-0001",
+      "quote": "Stop Restricted data (bulk customer data, card numbers, credentials, payment-service source code, inside information) reaching GenAI tools that Globex has not sanctioned."
+    },
+    "F2": {
+      "kind": "evidence_part",
+      "where": "PRD v0.3, Scope > Channels and devices, line 65",
+      "task_id": "task-test15-research-0002",
+      "quote": "Managed Windows laptops (Edge) and macOS: inline inspection through Prisma Access, chained behind the existing Blue Coat proxy during the transition."
+    }
+  }
+}

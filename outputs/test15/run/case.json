@@ -1,0 +1,182 @@
+{
+  "case": {
+    "case_id": "test15",
+    "trace_id": "tr-8a80c8ca",
+    "state": "done",
+    "round": 1,
+    "organise_lock": null,
+    "created_at": "2026-11-29 17:32:03.684035+00:00",
+    "updated_at": "2026-11-29 17:45:15.324643+00:00"
+  },
+  "runs": [
+    {
+      "run_id": "run-test15-01",
+      "case_id": "test15",
+      "round": 1,
+      "started_by": "package.ingested",
+      "package_id": "pkg-2026-11-29-0001",
+      "state": "tasks_closed",
+      "created_at": "2026-11-29 17:32:03.693811+00:00",
+      "updated_at": "2026-11-29 17:35:27.221741+00:00"
+    }
+  ],
+  "tasks": [
+    {
+      "task_id": "task-test15-live-0001",
+      "run_id": "run-test15-01",
+      "agent": "live_system_verifier",
+      "depends_on": [],
+      "state": "answered",
+      "attempts": 1,
+      "result_key": "case/test15/results/task-test15-live-0001.json",
+      "reason_code": null
+    },
+    {
+      "task_id": "task-test15-live-0002",
+      "run_id": "run-test15-01",
+      "agent": "live_system_verifier",
+      "depends_on": [
+        "task-test15-past-0001"
+      ],
+      "state": "answered",
+      "attempts": 1,
+      "result_key": "case/test15/results/task-test15-live-0002.json",
+      "reason_code": null
+    },
+    {
+      "task_id": "task-test15-live-0003",
+      "run_id": "run-test15-01",
+      "agent": "live_system_verifier",
+      "depends_on": [],
+      "state": "answered",
+      "attempts": 1,
+      "result_key": "case/test15/results/task-test15-live-0003.json",
+      "reason_code": null
+    },
+    {
+      "task_id": "task-test15-live-0004",
+      "run_id": "run-test15-01",
+      "agent": "live_system_verifier",
+      "depends_on": [],
+      "state": "answered",
+      "attempts": 1,
+      "result_key": "case/test15/results/task-test15-live-0004.json",
+      "reason_code": null
+    },
+    {
+      "task_id": "task-test15-past-0001",
+      "run_id": "run-test15-01",
+      "agent": "precedent",
+      "depends_on": [],
+      "state": "answered",
+      "attempts": 1,
+      "result_key": "case/test15/results/task-test15-past-0001.json",
+      "reason_code": null
+    },
+    {
+      "task_id": "task-test15-past-0002",
+      "run_id": "run-test15-01",
+      "agent": "precedent",
+      "depends_on": [],
+      "state": "not_found",
+      "attempts": 1,
+      "result_key": "case/test15/results/task-test15-past-0002.json",
+      "reason_code": null
+    },
+    {
+      "task_id": "task-test15-past-0003",
+      "run_id": "run-test15-01",
+      "agent": "precedent",
+      "depends_on": [],
+      "state": "not_found",
+      "attempts": 1,
+      "result_key": "case/test15/results/task-test15-past-0003.json",
+      "reason_code": null
+    },
+    {
+      "task_id": "task-test15-past-0004",
+      "run_id": "run-test15-01",
+      "agent": "precedent",
+      "depends_on": [],
+      "state": "not_found",
+      "attempts": 1,
+      "result_key": "case/test15/results/task-test15-past-0004.json",
+      "reason_code": null
+    },
+    {
+      "task_id": "task-test15-research-0001",
+      "run_id": "run-test15-01",
+      "agent": "external_research",
+      "depends_on": [],
+      "state": "answered",
+      "attempts": 1,
+      "result_key": "case/test15/results/task-test15-research-0001.json",
+      "reason_code": null
+    },
+    {
+      "task_id": "task-test15-research-0002",
+      "run_id": "run-test15-01",
+      "agent": "external_research",
+      "depends_on": [],
+      "state": "answered",
+      "attempts": 1,
+      "result_key": "case/test15/results/task-test15-research-0002.json",
+      "reason_code": null
+    },
+    {
+      "task_id": "task-test15-research-0003",
+      "run_id": "run-test15-01",
+      "agent": "external_research",
+      "depends_on": [],
+      "state": "not_found",
+      "attempts": 1,
+      "result_key": "case/test15/results/task-test15-research-0003.json",
+      "reason_code": null
+    },
+    {
+      "task_id": "task-test15-research-0004",
+      "run_id": "run-test15-01",
+      "agent": "external_research",
+      "depends_on": [],
+      "state": "answered",
+      "attempts": 1,
+      "result_key": "case/test15/results/task-test15-research-0004.json",
+      "reason_code": null
+    }
+  ],
+  "failures": [],
+  "transitions": [
+    [
+      null,
+      "collecting"
+    ],
+    [
+      "collecting",
+      "consolidating"
+    ],
+    [
+      "consolidating",
+      "publishing_draft"
+    ],
+    [
+      "publishing_draft",
+      "awaiting_review"
+    ],
+    [
+      "awaiting_review",
+      "updating_context"
+    ],
+    [
+      "updating_context",
+      "publishing_final"
+    ],
+    [
+      "publishing_final",
+      "archiving"
+    ],
+    [
+      "archiving",
+      "done"
+    ]
+  ]
+}

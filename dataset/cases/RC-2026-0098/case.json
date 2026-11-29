@@ -1,0 +1,15 @@
+{
+  "case_id": "RC-2026-0098",
+  "title": "GenAI DLP phase 1: visibility and Email DLP baseline for Globex Technology & Operations India Pvt Ltd (Pune)",
+  "status": "done",
+  "classification": "internal",
+  "metadata": {
+    "account": { "account_id": "crm-acc-00412", "company": "Globex Technology & Operations India Pvt Ltd", "industry": "Financial services", "region": "APAC" },
+    "case_type": "customer_requirements",
+    "product_area": "GenAI DLP"
+  },
+  "packages": ["pkg-2026-07-22-0002"],
+  "approved": { "review_id": "rev-RC-2026-0098-r2", "decided_by_role": "security_owner", "decided_at": "2026-08-20T14:05:00Z" },
+  "outputs": ["outputs/brd_final.json"],
+  "past_data": "past_data.json"
+}

@@ -1,0 +1,27 @@
+# Settings of the shared capabilities (multi-agent-layer-spec.md §4.4-§4.6). Systems, their tools and the project
+# allow-list are in config/connectors.yaml; the web domain allow-list is in config/allow_lists.yaml.
+live_systems:
+  ticket_system:
+    patterns: ["^[A-Z]+-[0-9]+$"]        # tool resolver: an entity ID like DLP-482 is a ticket key
+    read_tool: get_issue
+    fields_allowed: [title, status, description, components, assignee_role, links, updated]
+    field_map:                            # response normaliser: the system's field -> the record's field
+      summary: title
+      status.name: status
+      description: description
+      components[].name: components
+      assignee_role: assignee_role
+      links: links
+      updated: last_changed_at
+# The pinned definitions of the gateway's tools (sha256 of name, description, input schema and annotations).
+# A tool whose definition changes is refused until a platform_admin pins the new one.
+tool_pins:
+  ticket_system.get_issue: 5228aeeaba8f30be15910257112a999b969f7870a58abef7d268309020d8c19f
+  ticket_system.search_issues: 1e66c01ed22bea6329433551f6cb8b7a6c9f7476a3b2a7b31759c2c4d5ac250f
+retrieval:
+  rerank: false                           # the bge cross-encoder is about 1.2 GB: off on an 8 GB machine
+web:
+  max_results: 5                          # per query (W1)
+  max_page_bytes: 2000000                 # W4: HTML and PDF only, 2 MB per page
+  content_types: [text/html, application/pdf]
+  top_urls: 3

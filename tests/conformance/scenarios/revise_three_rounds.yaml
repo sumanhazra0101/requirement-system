@@ -1,0 +1,36 @@
+# The master's three rounds (architecture-overview.md §4.8): round 1 rejected (an answer, an edit, a recheck),
+# round 2 re-runs live-0002 as live-0003 and is rejected (missing_or_wrong on FR-04), round 3 revises topic T4 and is approved.
+case_id: RC-2026-0142
+trace_id: tr-4f1c2a9e
+packages: [pkg-2026-10-15-0007]
+rounds:
+  - context:
+      tasks:
+        - {task_id: task-RC-2026-0142-live-0001, topic_id: T4, need_id: T4-n1, agent: live_system_verifier, depends_on: []}
+        - {task_id: task-RC-2026-0142-research-0001, topic_id: T7, need_id: T7-n1, agent: external_research, depends_on: []}
+        - {task_id: task-RC-2026-0142-live-0002, topic_id: T7, need_id: T7-n2, agent: live_system_verifier, depends_on: [task-RC-2026-0142-research-0001]}
+        - {task_id: task-RC-2026-0142-past-0001, topic_id: T9, need_id: T9-n1, agent: precedent, depends_on: []}
+      open_question_ids: [T11-n1]
+    agents:
+      task-RC-2026-0142-live-0001: answered
+      task-RC-2026-0142-research-0001: answered
+      task-RC-2026-0142-live-0002: answered
+      task-RC-2026-0142-past-0001: not_found
+    review:
+      decision: rejected
+      feedback:
+        - {feedback_id: fb-r1-01, type: answer, about: {question_id: T11-n1}, comment: "Block for contractors too. They are covered like employees."}
+        - {feedback_id: fb-r1-02, type: edit, about: {req_id: FR-07}, comment: "Internal tools must block restricted data as well. Logging only is not acceptable."}
+        - {feedback_id: fb-r1-03, type: recheck, about: {req_id: FR-09}, comment: "Check DLP-517 again. I think it was closed last week."}
+  - agents:
+      task-RC-2026-0142-live-0003: answered
+    review:
+      decision: rejected
+      feedback:
+        - {feedback_id: fb-r2-01, type: missing_or_wrong, about: {req_id: FR-04}, comment: "FR-04 only covers the browser. The customer said the desktop app too. Check whether DLP-482 includes it."}
+  - context:
+      tasks:
+        - {task_id: task-RC-2026-0142-live-0004, topic_id: T4, need_id: T4-n2, agent: live_system_verifier, depends_on: []}
+    agents:
+      task-RC-2026-0142-live-0004: answered
+    review: {decision: approved}

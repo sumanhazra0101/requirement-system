@@ -1,0 +1,11 @@
+flowchart LR
+    R["Draft published<br/>review requested"] --> D{"Reviewer decides"}
+    D -->|"approve"| A["Remember · publish approved version ·<br/>tell Slack · archive"]
+    D -->|"close"| C["Finalise as it stands ·<br/>publish closed version · archive"]
+    D -->|"send back with feedback"| P["Revision plan<br/>shown before it runs"]
+    P -->|"wording change"| W["Redraft that requirement"]
+    P -->|"please recheck"| K["Agents behind it run again"]
+    P -->|"recheck with nothing behind it"| X["Re-read that topic"]
+    P -->|"missing or wrong · add"| M["Re-read only the topics concerned"]
+    W & K & X & M --> N["New round<br/>new draft · new review"]
+    N --> R

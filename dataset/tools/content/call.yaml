@@ -1,0 +1,186 @@
+# Discovery call, Globex x Northwind Cyber, 14 Oct 2026 16:00 UTC (case RC-2026-0142), following
+# dataset/research/scenario-brief.md section 7.1. Source of call_globex_2026-10-14.mp3 and its script. One line is
+# one speaker turn, so line N is part N (part_4be1c09d_e1_00NN in the specs). Lines with `at`/`end` are fixed by the
+# specs and land exactly there; the generator spreads the others between them. Globex, its people and its numbers
+# are fictional; product facts and public incidents are real (dataset/research/sources.csv).
+speakers:
+  d: {name: Daniel Ortiz, org: Northwind Cyber, role: Director of Product, voice: Daniel}
+  p: {name: Priya Nair, org: Globex, role: CISO, voice: Samantha}
+duration: "00:39:44.000"
+silences: [["00:31:10.000", "00:31:33.000"]]
+lines:
+# 1-12: introductions
+- d: Hi everyone, this is Daniel Ortiz, Director of Product at Northwind Cyber. Thanks for making time today. I can see Priya has joined, so let's give it one more minute in case anyone else from Globex is coming.
+- p: Hi Daniel. Yes, I'm Priya Nair, group CISO at Globex Bank. It's just me from our side today. Tomasz from network security wanted to join, but he's in a change board for the firewalls in Frankfurt.
+- d: No problem, we'll send him the notes. Before we start, are you happy for us to record this call? We use the recording to write up the requirements, and it stays inside our requirements workspace.
+- p: Yes, that's fine, please record it. Our legal team agreed to recording when we signed the evaluation agreement, as long as the recording is only used for this project.
+- d: Thank you. A quick word on who we are, for the notes. Northwind is a Palo Alto Networks partner. We design and run managed data loss prevention for banks and insurers, built on Palo Alto's AI Access Security, Enterprise DLP, Prisma Access and Prisma Browser. So when I say our engine today, I mean that stack as we deploy and operate it.
+- p: Understood. That's also why we're talking to you rather than buying licences directly. We don't have the people to run this ourselves, and our security operations team is already stretched. We have one shift in Frankfurt and one in Pune, and they're busy with fraud alerts most nights. Whatever we buy has to come with people who know how to tune it.
+- d: That's the usual reason. So the plan for today. About ten minutes on what is driving this at Globex, then a short recap of the demo Leo showed your team last week, then scope, the pilot, your data, developers and contractors. We have forty minutes.
+- p: Sounds good. Let me start with the context, because it explains why this has become urgent.
+- p: Globex Bank is headquartered in Frankfurt. We're a universal bank, so retail banking and card issuing, corporate banking, and a small brokerage arm. We operate in Germany, the Netherlands, Ireland and Poland, and we have a large technology and operations centre in Pune, plus a small branch in Mumbai. In total about thirty eight thousand employees, and roughly six and a half thousand contractors on top.
+- d: And how many of those write code?
+- p: About five thousand two hundred developers, and more than three thousand of them are in Pune. We have close to seven thousand repositories in GitHub Enterprise, including card authorisation and the payment services. That code is the bank, in a very real sense. If it leaks, it's not only a security problem, it's a competitive one. And our customer data is held in the same estate, so a developer debugging a payment service is often one copy and paste away from customer records. That's the scenario that keeps me up at night.
+# 13-24: drivers
+- d: So what triggered the project now?
+- p: A near miss in September. A developer in Pune pasted a configuration file from one of the payment services into his personal ChatGPT account, to ask why a connection kept timing out. The file contained an API key. We only found it days later, by accident, in the Blue Coat proxy logs. Nothing was abused as far as we know, but we rotated the keys over a weekend and it went to the board. The developer wasn't careless, by the way. He was under pressure during an incident and used the fastest tool he had.
+- d: That's the pattern we see most. It's close to what happened at Samsung in 2023, when engineers uploaded internal source code to ChatGPT, and the company then banned generative AI tools on its devices and networks.
+- p: Exactly, and our board remembers that story. Our chair actually brought it up in the meeting. After our near miss the first question from the board was, can we prove what left? And honestly, today we can't. We've blocked the ChatGPT category on the proxy since March 2023, but there is an exception group of nineteen hundred people, and the proxy only sees managed laptops in the office.
+- d: Do you have a sense of the scale? Your team mentioned a report in the workshop.
+- p: Not in numbers I'd trust. The proxy shows us domains and volumes, not what was in the requests. What I can tell you is that the exception group has grown every quarter since we created it, and most of the GenAI traffic we could attribute went to personal accounts, not to our pilot tenants. Personal accounts are exactly where we have no contract and no control. And with five thousand developers, I'd assume the September incident wasn't the first, just the first we noticed.
+- d: And at the same time the business wants the tools.
+- p: Very much. Our retail COO, Sophie Laurent, wants Microsoft 365 Copilot for the branches and the contact centre. Her one condition for anything we do is no impact on users. She's been very clear that if branch staff see error pages, she'll escalate to the executive committee the same day. And the developers are the heaviest users of all. They bring their own tools whether we allow it or not.
+- d: So the goal isn't a ban.
+- p: No. We tried a ban in 2023, when the American banks restricted ChatGPT, and people simply went around it. The goal is that the sanctioned tools are easy to use, and that Restricted data can't go anywhere else. If people have a good tool that the bank pays for, most of them will use it. The rules are for the rest, and for the bad day when someone is in a hurry.
+- d: Which tools are sanctioned today?
+- p: Three. A ChatGPT Enterprise pilot with twelve hundred seats, a Microsoft 365 Copilot pilot with two thousand seats, and GitHub Copilot Business for fifteen hundred developers. And then two internal tools. GlobexGPT, our internal chat portal, and DevAssist, an internal coding assistant the developer platform team built this year.
+- d: And regulation, I assume, is part of the urgency.
+- p: All of it at once. DORA has applied since January last year, so our supervisors look at every third party that touches our data. We issue cards, so PCI DSS. GDPR, obviously, and the Pune centre falls under India's DPDP Act, with its next phase in May next year. And the AI Act's literacy duty is already in force, so every employee who uses these tools needs training. Our general counsel, Elena, has a spreadsheet of deadlines that is longer than my arm. Our data protection officer, Katrin, will want a data protection impact assessment before we inspect anything employees type. And in Germany the works council has a say in anything that can monitor employees, so they will be involved too.
+# 25-41: demo recap
+- d: That's a long list. Let me recap the demo quickly, so we agree on what the engine does today. Leo showed you the AI Access Security dashboard. Every GenAI application seen in the traffic, with its users, the data sent to it, and a risk score from one to five. The score weighs what the app does with your data, for example whether it trains on prompts, more heavily than the usual SaaS attributes like certifications and hosting. You can tag each app as sanctioned, tolerated or unsanctioned, and the tag drives the policy. Overriding the score itself isn't documented, so your third party risk team would use the tags rather than change the scores.
+- p: We saw seventy one different GenAI apps on our proxy in September. Is that a normal number?
+- d: It's in the normal range. Industry reports put the average organisation at around sixty six. The catalogue on the Palo Alto side is large, but the documentation and the product page give different numbers for how many apps it knows, five hundred in one and four thousand in the other. I'd ask Palo Alto which figure is current before anyone quotes either.
+- p: Noted. Then the policy editor.
+- d: Right. In the policy editor you create a rule with a name, a data profile, an action and where it applies. The demo rule was called GenAI source code, with the action still showing block or log only, and applied to all GenAI tools. That screen is a mock-up our designer made for your team, so the wording on it isn't final, and the action is exactly what we have to decide today.
+- p: And block means what for the user?
+- d: Block stops the upload or the prompt and shows a notification. Log only lets it through and records it. Detection is Enterprise DLP underneath, so patterns, machine learning, exact data matching for your customer records, and document fingerprints for templates and contracts. The same detection engine sits behind every enforcement point, so a rule means the same thing in the browser, in Prisma Access and on the firewalls. What differs between them is what each one can see.
+- p: What happens when a scan is slow, or fails?
+- d: That's the part customers usually miss. By default, the actions on maximum latency, on maximum file or data size, and on any inspection error are all set to allow. Pasted text is inspected up to a size you configure, at most five hundred kilobytes. Anything larger passes uninspected unless you change the setting. And inspections that fail create a log entry, not an incident, unless you switch that on.
+- p: So by default a developer who pastes a big log file gets through, and nobody is told.
+- d: By default, yes. We'd change those actions to block for Restricted data, and switch on the incidents. But that's a direct trade-off with no impact on users, because a slow scan then means a blocked prompt for someone.
+- p: I understand the trade-off. We'd still change it. A blocked prompt is an inconvenience, a leaked key is an incident.
+- d: Good. Then the channels. On managed laptops, inspection happens inline, in Prisma Access or on your firewalls, and it relies on decrypting the traffic. In the browser, Prisma Browser can control uploads, pasting and typing, including on devices you don't manage.
+- p: Most of our developers use the ChatGPT desktop app, not the browser, so it has to work there too.
+- d: Can you hear me? I think my screen share froze for a second.
+- p: Yes, you're back. So, to be very clear about the browser.
+# 42-48: blocking is a must; is it tracked?
+- p: Prompts with source code can't leave the browser. For us blocking is a must, logging is not enough.
+  part: 42
+  at: "00:14:41.200"
+  end: "00:14:49.900"
+- d: Understood. So for source code the action is block, not log only, on every GenAI tool that isn't sanctioned.
+- p: Yes. And the desktop app point is not a detail. Our Mac developers practically live in it.
+- d: I'll write it down separately. The supported apps table we work from lists ChatGPT on the web. There are no desktop app rows in it, and some desktop apps pin their certificates, which stops inline inspection. So I can't promise the desktop app today.
+- p: Then that needs to be an explicit requirement, with a clear answer before the pilot. Our auditors tested the proxy from the desktop apps last year and found it bypassed completely.
+- p: And the blocking you showed, is that tracked somewhere?
+  part: 47
+  at: "00:15:55.000"
+  end: "00:16:01.900"
+- d: Is that covered under DLP-482? I'll check.
+  part: 48
+  at: "00:16:02.100"
+  end: "00:16:04.800"
+# 49-56: scope
+- p: Please do. While you look, let me give you our scope in plain words, the way our executive committee would put it. We want all GenAI apps covered, not just the famous five. We want real-time inspection, so the developer sees the decision while they're typing, not an email the next day. And Sophie's condition, no impact on users. I know those three pull against each other, but that's honestly the brief I have. I'd rather you tell me now where it breaks than in the middle of the pilot. Our executive committee has been promised a pilot that proves the concept, not a pilot that discovers the limits. Sophie's people will judge it by whether a branch adviser can still get an answer in the middle of a customer conversation. The developers will judge it by whether their editor feels slower on Monday than it did on Friday, and they will tell Marco within the hour if it does.
+- d: Then let me be honest back. All GenAI apps depends on the app. Some are supported for file inspection only, some for pasted text only. DeepSeek, for example, is file only. GitHub Copilot is the other way round, text only, no file inspection. And for some apps, Microsoft Copilot and Perplexity among them, prompt inspection needs a newer firewall release with WebSocket inspection. On real time, Palo Alto doesn't publish a typical latency, only the maximum thresholds you can set. The longest you can let an inspection take is two hundred and forty seconds for a file and thirty seconds for pasted text, and after that the timeout action applies. In practice it's usually quick, but I can't write real time into a contract without measuring it in your network first. What I can do is measure the added delay per app and per office during the pilot, and put those numbers on the dashboard next to the blocked events, so the committee sees both sides. If one office is slow, we can look at which checks run in the cloud and which run on the device, because exact matching and fingerprints always go to the cloud, while simple patterns can be checked locally in the browser.
+- p: Which firewall release are we talking about? Tomasz will ask me that before I've put the phone down. He keeps a list of every feature that depends on a firewall version, and it's already long. And he'll want to know whether it changes his upgrade plan for next year, because the change windows for the data centres are booked months ahead. The last major upgrade took us three windows and one rollback, and nobody wants to repeat that before the year end freeze.
+- d: ChatGPT file inspection needs PAN-OS eleven point two point four or later. Copilot and Perplexity prompts need twelve point one point seven. Your firewalls in Frankfurt and Pune run eleven point one, if I remember the sizing sheet correctly. So either the firewalls are upgraded first, or the pilot traffic goes through Prisma Access, which takes the upgrade off the critical path for the pilot. Leo and Tomasz should agree that together, because it also touches your Blue Coat proxy. Prisma Access can chain behind the existing proxy as an explicit proxy, with your PAC files, so you don't need a big bang cut-over. The catch is that explicit proxy runs only in a subset of Prisma Access locations, so we check Frankfurt and Mumbai first. And it still needs decryption for the GenAI traffic, so Tomasz's decryption exclusions need a review either way. Anything excluded from decryption is invisible to the inspection, including every pasted prompt.
+- p: That sounds like the right direction. Next, accounts. We want our ChatGPT Enterprise tenant allowed and personal ChatGPT accounts blocked. A good part of what we saw in the proxy logs was personal accounts. And then mobile. And on phones, obviously. We have sixteen and a half thousand corporate iPhones, and staff use the ChatGPT app on them. The executive committee will assume phones are covered unless I tell them otherwise. Half of them use ChatGPT on their own phones to draft speeches, I'm fairly sure. And bring your own device is allowed for Outlook and Teams, about seven thousand people. Those devices are only managed at the app level, so I doubt we can put anything on them.
+- d: Tenant control, allowing the corporate tenant and blocking personal accounts of the same app, is documented for Prisma Browser. For AI Access Security I'd want to confirm app by app before we promise it. On phones I have to be direct. The GenAI prompt control in Prisma Browser doesn't support mobile, and coverage of native mobile apps isn't documented at all. If phones are in scope, that's a gap we write down, not something we can configure. I'd rather you tell the committee that now. For the managed iPhones, the honest position is that we restrict which apps can be installed, which is a device management decision on your side, not a DLP rule on ours.
+- p: Write it down then. I'd rather know. It's better that the committee hears it from me than from the auditors. And the business has asked whether we could mask instead of block, so the sensitive part is removed and the rest of the prompt still goes through. What about the answers coming back? If the assistant returns something sensitive?
+- d: Good question, and it matters for Sophie. Masking exists in Prisma Browser as Typing Guard. It masks the data and lets the rest through, while the prompt block stops the whole prompt, so those are two different rules. On answers, AI Access Security doesn't scan or log the responses from GenAI apps. It inspects what goes out. Responses are only checked for malicious links and malware, which is threat protection, not data protection. So detecting sensitive data in the answers is a gap. If your policy says answers must be inspected, the requirement can't be met with this stack today, and we should say so in the document rather than hide it. Your control standard may well say that, I'd need to read it. Okay. Let me read out the action items so far, so nothing gets lost.
+- d: Send the pilot user list to priya.n@globex.example by Friday.
+  part: 57
+  at: "00:24:03.000"
+  end: "00:24:07.400"
+# 58-63: pilot logistics, internal tools
+- p: Fine, though it should come from Hannah's team, they own the devices. The pilot would be about two hundred developers, half in Frankfurt and half in Pune, so we get both locations and both firewall estates. Contractors stay out of the pilot until we've decided their rule, and nobody from the branches joins in the first phase either. What's the next item?
+- d: The next one is internal tools. You mentioned GlobexGPT and DevAssist earlier. How do you want the rules to apply to those two, compared with the public tools?
+- p: GlobexGPT runs on a cloud model service under our own contract. DevAssist is newer and calls a model API directly. Today we only log what goes into both, and I haven't decided whether we block there. Marco, who runs the developer platform, will fight hard for logging only. His argument is that the data never leaves our contracts, and that any delay in the editor costs him developer hours he has to report every month.
+- d: I think we already had a position on that from the earlier work with your Pune colleagues.
+- p: Remind me what it was?
+- d: As we agreed last quarter, logging is fine for internal tools.
+  part: 63
+  at: "00:25:31.000"
+  end: "00:25:35.600"
+# 64-92: agreement unconfirmed, data
+- p: I wasn't part of that, and I'm not sure it covered everything. Pune is a separate legal entity, and they decide some things locally. Let's keep it as an assumption, and I'll check what was actually agreed and until when. If it was a decision for Pune only, it doesn't automatically apply to the group.
+- d: Sounds good, I'll mark it as something to confirm.
+- p: Thanks. Shall we move on to the data itself? That's where my team has done the most homework.
+- d: Yes. What are the data sets you care most about?
+- p: First, the customer master. About nine point four million retail customers, with fourteen fields each. Names, addresses, IBANs, dates of birth and so on.
+- d: For that we'd use exact data matching, with a hashed copy of the records. One thing to check is size. Fourteen columns by nine point four million rows is about a hundred and thirty one million cells, and the default limit per data set is a hundred and twenty million.
+- p: So we're over the limit before we start.
+- d: Slightly. Support can raise it, or we split the data set in two. It just needs to be planned before the pilot, not discovered in it.
+- p: Second, card data. We issue about two point one million cards, so card numbers in a prompt are the nightmare case.
+- d: Card numbers are a strong pattern, that's the easy part. The harder question is that the DLP stores masked snippets of what it caught. Your PCI assessor may ask whether that brings the DLP into scope.
+- p: Then we ask the assessor early. Third, screenshots. A lot of our staff paste screenshots of German statements and forms into chat tools.
+- d: That's a real limit. The OCR supports English and Japanese only, and it samples up to fifteen images per file. German text in an image will mostly not be read.
+- p: That's a big gap for a German bank. Most of our customer documents are in German, and a lot of the contact centre's work happens in screenshots of the core banking screens.
+- d: It is, and I'll put it in the document with the numbers.
+- p: And fourth, India. In Pune and in the Mumbai branch we hold Aadhaar numbers and Indian tax numbers of staff and customers.
+- d: I didn't find a predefined profile for Indian identifiers. We'd build custom patterns for Aadhaar and the tax number, and test them carefully against false positives.
+- p: Please do. The DPDP rules get stricter next year, and our Pune site leader, Arjun, is tracking that deadline closely.
+- d: Noted. What about documents rather than fields?
+- p: We have term sheets and credit memo templates. Several hundred of them.
+- d: Those we'd fingerprint. Very short templates can be a problem, because fingerprints need a minimum amount of text.
+- p: Most of them are one page or less.
+- d: Then we test a sample in the pilot before we rely on it.
+- p: Good. And the card data rule has to be the same in every channel.
+- d: It will be. The same data profile is used by every enforcement point.
+- p: Fine. One more thing on encrypted files. Our people zip things with passwords all the time.
+- d: Encrypted or password protected files can't be inspected. We'd block them to unsanctioned tools.
+- p: That will cause complaints, but it's the right rule.
+- d: I agree. I need to step away for a moment, someone's at the door. Back in thirty seconds.
+- p: No problem, take your time.
+# 93-100: after the silence
+- d: Sorry about that, I'm back. Where were we?
+  at: "00:31:33.500"
+- p: You'd finished the data. I want to talk about our developers' tools, because that's where Marco and I disagree the most, and I'd like your view before he and I meet next week.
+- d: Go ahead.
+- p: Our engineers have been installing a new coding assistant in their editors over the last month. Nobody asked us, it just appeared on the discovery report from the proxy, and then on half the laptops in the payments team.
+- d: Inside the editor, so not in the browser at all.
+- p: Exactly. And they love it. Marco says productivity is up by a third in the teams that use it, and he has the numbers to show it. I don't want to be the CISO who takes that away without a good reason.
+- d: Which assistant is it?
+- p: That's my question to you, really.
+# 101-120: the Codeloom Workspace plugin and DLP-517
+- p: Does your engine also cover the new Codeloom Workspace plugin?
+  part: 101
+  at: "00:33:02.000"
+  end: "00:33:06.500"
+- d: I'm not sure I know that one under that name. Is it a plugin that works inside the code editor?
+- p: As I understand it, yes. It can read the whole repository, not just the open file.
+- d: Then it may be sending much more than a prompt. I'd want to see how it talks to its service.
+- p: Around four hundred developers installed it in the first two weeks.
+- d: Did it go through your architecture board?
+- p: No. It came with a licence bundle, and nobody stopped it.
+- d: Then discovery should show it, under the vendor's own domains, unless it shares endpoints with something else.
+- p: Can you block the plugin but still allow normal GitHub Copilot?
+- d: That depends on whether the plugin uses its own endpoints. I can't answer that today.
+- p: And GitHub Copilot itself, is that inspected?
+- d: Only the pasted text. The supported apps table lists GitHub Copilot for non-file inspection only.
+- p: So repository content going out through a plugin is a route we can't see today.
+- d: Possibly. It's a route for source code to leave, that much is clear.
+- p: Is anyone at Northwind working on coding assistants specifically?
+- d: There's work going on in our engineering team on plugins in general.
+- p: Do you have a reference I can give to our architects?
+- d: Not a public one. Let me see what we have internally.
+- d: Let me check my notes. Yes, there's an internal ticket open on coding assistant plugins, DLP-517. I haven't read the latest on it, so I'd need to check what's in it before I say more.
+- p: Is Codeloom Workspace tracked in DLP-517?
+  part: 120
+  at: "00:35:18.200"
+  end: "00:35:21.900"
+# 121-133: contractors
+- d: I'll confirm that after the call, I don't want to guess. Shall we do contractors? You said earlier that's the group you worry about most.
+- p: It is. About four thousand in Pune, through two IT services vendors, and about two and a half thousand in the EU, mostly in Frankfurt and Warsaw. Twenty eight hundred of them work on the vendors' own laptops. We don't manage those, and the vendors won't let us put an agent on them.
+- d: Then Prisma Browser is the realistic control for them. It's an ordinary browser application, it doesn't need device management, and you can make it the only way into your own systems. Inside it, uploads, pasting and personal AI accounts can be controlled the same way as on your managed laptops.
+- p: Our vendors won't like installing software, but if it's a condition of access they'll accept it. Lukas owns third party risk, so he'd put it into the vendor contracts. He'll also ask where your service processes the data.
+- d: He should. The logs stay in the region you choose at onboarding. The inspection itself happens in the lowest latency location, which isn't necessarily the same region. I'll send you Palo Alto's exact wording, because I'd rather Lukas reads it in their words than mine.
+- p: That second part will be a discussion. DORA wants the processing locations named in the contract, so "lowest latency" won't be enough for him on its own.
+- d: Understood. Do the contractors have accounts in your directory, or do they come in through the vendors' own identity providers?
+- p: They're in our directory, in separate groups, one per vendor. Their accounts expire with the purchase order.
+- d: Good. Then a rule can treat them differently from employees if you want it to. Some banks warn contractors and block employees, and a few do it the other way round, when contractors only work on less sensitive projects.
+- p: Ours work on payments, so the other way round doesn't apply. What I can't solve is a contractor on his own laptop, outside the browser, typing our code into ChatGPT at home.
+- d: Outside Prisma Browser we see nothing, that's a real limit and we'll write it down. Making Prisma Browser the only way into GitHub and your other systems reduces it, but it doesn't remove it.
+- p: Then I need to decide their rule before the pilot, even if they're not in it.
+- p: Do we block or only warn for contractors?
+  part: 133
+  at: "00:38:40.000"
+  end: "00:38:43.700"
+# 134-139: close
+- d: That's your call. I'll list it as an open question for you and your risk team.
+- p: Yes. And Jonas needs to see this before anything goes live.
+- d: Jonas chairs your group works council?
+- p: He does. I'll brief him next week.
+- d: Then a short recap. Source code is blocked, not only logged. The desktop app is in scope. Internal tools are logged today, to be confirmed. Phones and answers are gaps. I'll check the plugin and DLP-517. The pilot list comes from Hannah by Friday, and DLP-482 stays the upload ticket.
+- p: That's right. Thanks, Daniel, talk next week.

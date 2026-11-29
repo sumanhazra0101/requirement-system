@@ -1,0 +1,8 @@
+# architecture-overview.md §4.8
+answer: {action: consolidate_only, starts_brain: false}
+edit: {action: consolidate_only, starts_brain: false}
+remove: {action: consolidate_only, starts_brain: false}
+accept_flag: {action: consolidate_only, starts_brain: false}
+recheck: {action: rerun_task, starts_brain: false, rerun_agents: [live_system_verifier]}
+missing_or_wrong: {action: revise_context, starts_brain: true}
+add: {action: revise_context, starts_brain: true}

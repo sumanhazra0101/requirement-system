@@ -1,0 +1,9 @@
+# plan GAP-003 (proposed); days, null = kept
+working_memory: run_end   # deleted when the run ends
+packages: 180
+snapshots: 180
+pages: 180
+audit: 365
+traces: 30
+repository: null
+archive: null

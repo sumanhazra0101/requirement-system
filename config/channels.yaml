@@ -1,0 +1,7 @@
+# Where requests to people go. Every message carries links only, never document text.
+review:
+  - {type: inbox, target: "role:requirement_owner"}
+  - {type: email, target: "role:requirement_owner"}
+  - {type: slack, target: "#proj-genai-dlp"}
+notifications:
+  - {type: inbox, target: "role:{role}"}

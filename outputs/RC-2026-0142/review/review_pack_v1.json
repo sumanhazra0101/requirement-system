@@ -1,0 +1,3235 @@
+{
+  "case_id": "RC-2026-0142",
+  "round": 1,
+  "review_pack_version": 1,
+  "requirements": [
+    {
+      "req_id": "FR-01",
+      "statement": "About 5,200 developers, and more than 3,000 of them are in Pune, we have close to 7,000 repositories in GitHub Enterprise, including card authorization and the payment services, that code is the bank, in a very real sense, if it leaks, it's not only a security problem, it's a competitive one, and our customer data is held in the same estate, so a developer debugging a payment service is often one copy and paste away from customer records, that's the scenario that keeps me up at night.",
+      "rationale_ref": "FR-01",
+      "marks": [
+        "Critic: no acceptance criteria"
+      ]
+    },
+    {
+      "req_id": "FR-02",
+      "statement": "All of it at once, Dora has applied since January last year, so our supervisors look at every third party that touches our data, we issue cards, so PCI DSS, GDPR, obviously, and the Pune Center falls under India's DPDP Act, with its next phase in May next year, and the AI Act's literacy duty is already in force, so every employee who uses these tools needs training, our general counsel, Elena, has a spreadsheet of deadlines that is longer than my arm, our data protection officer, Katrin, will want a data protection impact assessment before we inspect anything employees type, and in Germany the works counsel has a say in anything that can monitor employees, so they will be involved too.",
+      "rationale_ref": "FR-02",
+      "marks": [
+        "Critic: no acceptance criteria"
+      ]
+    },
+    {
+      "req_id": "FR-03",
+      "statement": "As in the normal range, industry reports put the average organization at around 66, the catalog on the Palo Alto side is large, but the documentation and the product page give different numbers for how many apps it knows, 501 and 4000 in the other, so I'd treat all gen REE tools with some care as a phrase in a requirement.",
+      "rationale_ref": "FR-03",
+      "marks": [
+        "Critic: no acceptance criteria"
+      ]
+    },
+    {
+      "req_id": "FR-05",
+      "statement": "Then let me be honest back, all gen ai apps depends on the app, some are supported for file inspection only, some for pasted text only, deep seek, for example, is file only, jid hub copilot is the other way round, text only, no file inspection, and for some apps, Microsoft Copilot and perplexity among them, prompt inspection needs a newer firewall release with web socket inspection, on real time, Palo Alto doesn't publish a typical latency, only the maximum thresholds you can set, in the browser, a cloud assisted scan can be allowed to take up to 4 minutes before the timeout action applies, in practice it's usually quick, but I can't write real time into a contract without measuring it in your network first, what I can do is measure the added delay per app and per office during the pilot, and put those numbers on the dashboard next to the blocked events, so the committee sees both sides, if one office is slow, we can look at which checks run in the cloud and which run on the device, because exact matching and fingerprint always go to the cloud, while simple patterns can be checked locally in the browser.",
+      "rationale_ref": "FR-05",
+      "marks": [
+        "Critic: no acceptance criteria"
+      ]
+    },
+    {
+      "req_id": "FR-06",
+      "statement": "That GPT file inspection needs PAN OS 11.2.4 or later, copilot and perplexity prompts need 12.1.7, your firewalls in Frankfurt and Puna run 11.1, if I remember the sizing sheet correctly, so either the firewalls are upgraded first, or the pilot traffic goes through Prisma Access, which takes the upgrade off the critical path for the pilot, Leo and Tomasz should agree that together, because it also touches your blue coat proxy.",
+      "rationale_ref": "FR-06",
+      "marks": [
+        "Critic: no acceptance criteria"
+      ]
+    },
+    {
+      "req_id": "FR-07",
+      "statement": "Answer the customer's question: The next one is internal tools, you mentioned Globux GPT and Dev Assist earlier, how do you want the rules to apply to those two, compared with the public tools?",
+      "rationale_ref": "FR-07",
+      "marks": [
+        "Critic: no acceptance criteria"
+      ]
+    },
+    {
+      "req_id": "FR-08",
+      "statement": "Globux GPT runs on a cloud model service under our own contract, Dev Assist is newer and calls a model API directly, today we only log what goes into both, and I haven't decided whether we block there, Marco, who runs the developer platform, will fight hard for logging finally, his argument is that the data never leaves our contracts, and that any delay in the editor costs him developer hours he has to report every month.",
+      "rationale_ref": "FR-08",
+      "marks": [
+        "Critic: no acceptance criteria"
+      ]
+    },
+    {
+      "req_id": "FR-09",
+      "statement": "As we agreed last quarter, logging is fine for internal tools.",
+      "rationale_ref": "FR-09",
+      "marks": [
+        "Critic: no acceptance criteria"
+      ]
+    },
+    {
+      "req_id": "FR-10",
+      "statement": "Answer the customer's question: Jonas is the Works Council?",
+      "rationale_ref": "FR-10",
+      "marks": [
+        "Critic: no acceptance criteria"
+      ]
+    },
+    {
+      "req_id": "FR-11",
+      "statement": "---\ntitle: \"PRD: GenAI data loss prevention for Globex Bank\"\nversion: 0.3 (draft)\nstatus: Draft for discussion, not approved\nauthor: <PERSON:p_3bb8b7>, Solutions Engineer, Northwind Cyber (u-1042)\nowner: <PERSON:p_d36b0e>, Director of Product, Northwind Cyber\nrequester: Sophie Laurent, COO Retail Banking, Globex Bank AG\ncustomer: Globex Bank AG (account crm-acc-00731)\ncreated: 2026-10-02\n---",
+      "rationale_ref": "FR-11",
+      "marks": [
+        "Critic: no acceptance criteria"
+      ]
+    },
+    {
+      "req_id": "FR-12",
+      "statement": "The ChatGPT URL category has been blocked on the proxy since March 2023, with an exception group of 1,900 users.",
+      "rationale_ref": "FR-12",
+      "marks": [
+        "Critic: no acceptance criteria"
+      ]
+    },
+    {
+      "req_id": "FR-13",
+      "statement": "Block uploads of source code to GenAI tools (tracked in DLP-482).",
+      "rationale_ref": "FR-13",
+      "marks": [
+        "Critic: no acceptance criteria"
+      ]
+    },
+    {
+      "req_id": "FR-14",
+      "statement": "## Accounts and tenants\nAllow the ChatGPT Enterprise tenant and block personal ChatGPT accounts.",
+      "rationale_ref": "FR-14",
+      "marks": [
+        "Critic: no acceptance criteria"
+      ]
+    },
+    {
+      "req_id": "FR-16",
+      "statement": "| Control | Legal basis | Applies to | Evidence |\n| --- | --- | --- | --- |\n| 3.2 | GDPR Art 5(1)(f), Art 32; DORA Art 9(2), 9(3)(a)-(b); PCI DSS v4.0.1 Req 3.4.2 and 4.2.2 | All channels | Block events in the incident log |\n| 3.3 | GDPR Art 25; PCI DSS v4.0.1 Req 4.2.2 (end-user messaging) | Generative AI services | Inspection records for prompts and responses |\n| 3.4 | DORA Art 9(3)(b) | All channels | Fail-closed configuration |\n| 3.5 | DPDP Act 2023 s.8(5) and s.8(6); DPDP Rules 2025 | Globex Technology & Operations India | Detection of Aadhaar and Indian PAN (tax) numbers |\n| 3.6 | DORA Art 28 and Art 30(2)(b)-(c) | Third-party providers of inspection services | Contract names the locations where data is processed |",
+      "rationale_ref": "FR-16",
+      "marks": [
+        "Critic: no acceptance criteria"
+      ]
+    },
+    {
+      "req_id": "FR-17",
+      "statement": "| Event | Logged fields | Retention | Forwarded to |\n| --- | --- | --- | --- |\n| Block | user (pseudonymised), destination, rule, time | To be agreed under 4.3 | Group SOC |\n| Warning | user (pseudonymised), destination, rule, justification, time | 1 year | Group SOC |\n| Failed inspection | user (pseudonymised), destination, reason, time | 1 year | Group SOC |",
+      "rationale_ref": "FR-17",
+      "marks": [
+        "Critic: no acceptance criteria"
+      ]
+    },
+    {
+      "req_id": "FR-19",
+      "statement": "DLP-503 Block notification text per user group: moved from To do to In progress.",
+      "rationale_ref": "FR-19",
+      "marks": [
+        "Critic: no acceptance criteria"
+      ]
+    },
+    {
+      "req_id": "FR-20",
+      "statement": "Answer the customer's question: Which Prisma Access locations support explicit proxy?",
+      "rationale_ref": "FR-20",
+      "marks": [
+        "Critic: no acceptance criteria"
+      ]
+    },
+    {
+      "req_id": "FR-21",
+      "statement": "DLP-509 SIEM forwarding of block events: moved from To do to In progress.",
+      "rationale_ref": "FR-21",
+      "marks": [
+        "Critic: no acceptance criteria"
+      ]
+    },
+    {
+      "req_id": "FR-22",
+      "statement": "That needs Prisma Browser itself or inline inspection.",
+      "rationale_ref": "FR-22",
+      "marks": [
+        "Critic: no acceptance criteria"
+      ]
+    },
+    {
+      "req_id": "FR-23",
+      "statement": "Answer the customer's question: Custom block page with our wording and a link to CP-17: possible?",
+      "rationale_ref": "FR-23",
+      "marks": [
+        "Critic: no acceptance criteria"
+      ]
+    },
+    {
+      "req_id": "FR-24",
+      "statement": "Answer the customer's question: Aadhaar and Indian PAN: is there a predefined profile?",
+      "rationale_ref": "FR-24",
+      "marks": [
+        "Critic: no acceptance criteria"
+      ]
+    },
+    {
+      "req_id": "FR-25",
+      "statement": "Weekly summary: version gates (11.2.4, 12.1.7), extension can't scan prompts, fail-open defaults to change, OCR English and Japanese only, EDM over the cell limit, desktop and mobile not covered, responses not inspected.",
+      "rationale_ref": "FR-25",
+      "marks": [
+        "Critic: no acceptance criteria"
+      ]
+    }
+  ],
+  "rationales": {
+    "FR-01": [
+      {
+        "n": 1,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "About 5,200 developers, and more than 3,000 of them are in Pune, we have close to 7,000 repositories in GitHub Enterprise, including card authorization and the payment services, that code is the bank, in a very real sense, if it leaks, it's not only a security problem, it's a competitive one, and our customer data is held in the same estate, so a developer debugging a payment service is often one copy and paste away from customer records, that's the scenario that keeps me up at night.",
+          "part_id": "part_2878e5f4_e1_0010",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 2,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "A near-miss in September, a developer in Pune pasted a configuration file from one of the payment services into his personal chat GPT account, to ask why a connection kept timing out, the file contained an API key, we only found it days later, by accident, in the blue code proxy logs, nothing was abused as far as we know, but we rotated the keys over a weekend and it went to the board, the developer wasn't careless, by the way, he was under pressure during an incident and used the fastest tool he had.",
+          "part_id": "part_2878e5f4_e1_0012",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 3,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "No, we tried a ban in 2023, when the American banks restricted chat GPT, and people simply went around it, the goal is that the sanctioned tools are easy to use, and that restricted data can't go anywhere else, if people have a good tool that the bank pays for, most of them will use it, the rules are for the rest, and for the bad day when someone is in a hurry.",
+          "part_id": "part_2878e5f4_e1_0020",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 4,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Which tools are sanctioned today?",
+          "part_id": "part_2878e5f4_e1_0021",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 5,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Block stops the upload or the prompt and shows a notification, log only lets it through and records it, detection is enterprise DLP underneath, so patterns, machine learning, exact data matching for your customer records, and document fingerprints for templates and contracts, the same detection engine sits behind every enforcement point, so a rule means the same thing in the browser, in Prisma access and on the firewalls, what differs between them is what each one can see.",
+          "part_id": "part_2878e5f4_e1_0029",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 6,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "So for source code the action is block, not log only, on every gen i tool that isn't sanctioned.",
+          "part_id": "part_2878e5f4_e1_0039",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 7,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Did it go through your architecture board?",
+          "part_id": "part_2878e5f4_e1_0099",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 8,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Source code is blocked, not logged.",
+          "part_id": "part_2878e5f4_e1_0155",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 9,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Prompts and uploads to internal tools are logged and not blocked.",
+          "part_id": "part_760be1dd_e1_0033",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 10,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "# Non-functional requirements\nReal-time inspection of prompts and uploads.",
+          "part_id": "part_760be1dd_e1_0035",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 11,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "How do you detect source code?",
+          "part_id": "part_01832a2b_e1_0223",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 12,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Will inspection go through Europe?",
+          "part_id": "part_01832a2b_e1_0276",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 13,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Will developers see their pasted code in the incident log?",
+          "part_id": "part_01832a2b_e1_0317",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 14,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "And pasted prompts?",
+          "part_id": "part_01832a2b_e1_0354",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 15,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "DeepSeek: file inspection only?",
+          "part_id": "part_01832a2b_e1_0374",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 16,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Then block DeepSeek outright.",
+          "part_id": "part_01832a2b_e1_0376",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 17,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Every requirement will cite its source.",
+          "part_id": "part_01832a2b_e1_0387",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 18,
+        "type": "finding",
+        "text": "task-RC-2026-0142-research-0001 found this.",
+        "source": {
+          "quote": "GitHub Enterprise, DevAssist and the CI estate.",
+          "part_id": null,
+          "task_id": "task-RC-2026-0142-research-0001",
+          "source_id": "part_01832a2b_e1_0183",
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      }
+    ],
+    "FR-02": [
+      {
+        "n": 1,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "All of it at once, Dora has applied since January last year, so our supervisors look at every third party that touches our data, we issue cards, so PCI DSS, GDPR, obviously, and the Pune Center falls under India's DPDP Act, with its next phase in May next year, and the AI Act's literacy duty is already in force, so every employee who uses these tools needs training, our general counsel, Elena, has a spreadsheet of deadlines that is longer than my arm, our data protection officer, Katrin, will want a data protection impact assessment before we inspect anything employees type, and in Germany the works counsel has a say in anything that can monitor employees, so they will be involved too.",
+          "part_id": "part_2878e5f4_e1_0024",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 2,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "It might work, I'll ask Lucas, he owns third party risk.",
+          "part_id": "part_2878e5f4_e1_0124",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      }
+    ],
+    "FR-03": [
+      {
+        "n": 1,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "As in the normal range, industry reports put the average organization at around 66, the catalog on the Palo Alto side is large, but the documentation and the product page give different numbers for how many apps it knows, 501 and 4000 in the other, so I'd treat all gen REE tools with some care as a phrase in a requirement.",
+          "part_id": "part_2878e5f4_e1_0027",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 2,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "I'll get you the exact wording from Palo Alto's documentation.",
+          "part_id": "part_2878e5f4_e1_0129",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 3,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "We saw 71 different gen AI apps on our proxy in September, is that a normal number?",
+          "part_id": "part_2878e5f4_e1_0026",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 4,
+        "type": "finding",
+        "text": "task-RC-2026-0142-research-0003 found this.",
+        "source": {
+          "quote": "Thank you, a quick word on who we are, for the notes, Northwind is a Palo Alto Networks partner, we design and run managed data loss prevention for banks and insurers, built on Palo Alto's AI access security, enterprise DLP, Prisma access and Prisma browser, so when I say our engine today, I mean that stack as we deploy and operate it.",
+          "part_id": null,
+          "task_id": "task-RC-2026-0142-research-0003",
+          "source_id": "part_2878e5f4_e1_0005",
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      }
+    ],
+    "FR-05": [
+      {
+        "n": 1,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Then let me be honest back, all gen ai apps depends on the app, some are supported for file inspection only, some for pasted text only, deep seek, for example, is file only, jid hub copilot is the other way round, text only, no file inspection, and for some apps, Microsoft Copilot and perplexity among them, prompt inspection needs a newer firewall release with web socket inspection, on real time, Palo Alto doesn't publish a typical latency, only the maximum thresholds you can set, in the browser, a cloud assisted scan can be allowed to take up to 4 minutes before the timeout action applies, in practice it's usually quick, but I can't write real time into a contract without measuring it in your network first, what I can do is measure the added delay per app and per office during the pilot, and put those numbers on the dashboard next to the blocked events, so the committee sees both sides, if one office is slow, we can look at which checks run in the cloud and which run on the device, because exact matching and fingerprint always go to the cloud, while simple patterns can be checked locally in the browser.",
+          "part_id": "part_2878e5f4_e1_0045",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 2,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "No problem, we'll send him the notes, before we start, are you happy for us to record this call, we use the recording to write up the requirements, and it stays inside our requirements workspace.",
+          "part_id": "part_2878e5f4_e1_0003",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 3,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Yes, that's fine, please record it, our legal team agreed to recording when we signed the evaluation agreement, as long as the recording is only used for this project.",
+          "part_id": "part_2878e5f4_e1_0004",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 4,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "That's the part customers usually miss, by default, the actions on maximum latency, on maximum file or data size, and on any inspection error are all said to allow, pasted text is inspected up to a size you can figure, at most 500 kilobytes, anything larger passes uninspected unless you change the setting, and inspections that fail create a log entry, not an incident, unless you switch that on.",
+          "part_id": "part_2878e5f4_e1_0031",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 5,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "By default, yes, we'd change those actions to block for restricted data, and switch on the incidents, but that's a direct trade off with no impact on users, because a slow scan then means a blocked prompt for someone.",
+          "part_id": "part_2878e5f4_e1_0033",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 6,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "I understand the trade off, we'd still change it, a blocked prompt is an inconvenience, a leaked key is an incident.",
+          "part_id": "part_2878e5f4_e1_0034",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 7,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "I'll write it down separately, the supported apps table we work from lists chat GPT on the web, there are no desktop app rows in it, and some desktop apps pin their certificates, which stops in line inspection, so I can't promise the desktop app today.",
+          "part_id": "part_2878e5f4_e1_0041",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 8,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Then that needs to be an explicit requirement, with a clear answer before the pilot, our auditors tested the proxy from the desktop apps last year and found it bypassed completely.",
+          "part_id": "part_2878e5f4_e1_0042",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 9,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Please do, while you look, let me give you our scope in plain words, the way our executive committee would put it, we want all gen ai apps covered, not just the famous five, we want real time inspection, so the developer sees the decision while they're typing, not an email the next day, and so fees condition, no impact on users, I know those three pull against each other, but that's honestly the brief I have, I'd rather you tell me now where it breaks than in the middle of the pilot, our executive committee has been promised a pilot that proves the concept, not a pilot that discovers the limits, and honestly, they will read your requirements document, so it has to be straight with them, two of them come from the business side and will only read the summary, so the limits have to be in the summary too, not on page 40.",
+          "part_id": "part_2878e5f4_e1_0044",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 10,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Next, accounts, we want our chat GPT enterprise tenant allowed and personal chat GPT accounts blocked, a good part of what we saw in the proxy logs was personal accounts, and then mobile, and on phones, obviously, we have 16 and a half thousand corporate iPhones, and staff use the chat GPT app on them, the executive committee will assume phones are covered unless I tell them otherwise, half of them use chat GPT on their own phones to draft speeches, I'm fairly sure, and bring your own devices allowed for outlook and teams, about 7000 people, those devices are only managed at the app level, so I doubt we can put anything on them.",
+          "part_id": "part_2878e5f4_e1_0048",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 11,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Prompt control, allowing the corporate tenant and blocking personal accounts of the same app, is documented for Prisma browser, for AI access security I'd want to confirm app by app before we promise it, on phones I have to be direct, the Gen R e prompt control in Prisma browser doesn't support mobile, and coverage of native mobile apps isn't documented at all, if phones are in scope, that's a gap we write down, not something we can configure, I'd rather you tell the committee that now, for the managed iPhones, the honest position is that we restrict which apps can be installed, which is a device management decision on your side, not a DLP rule on ours.",
+          "part_id": "part_2878e5f4_e1_0049",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 12,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Write it down then, I'd rather know, it's better that the committee hears it from me than from the auditors, and the business has asked whether we could mask instead of block, so the sensitive part is removed and the rest of the prompt still goes through, what about the answers coming back, if the assistant returns something sensitive?",
+          "part_id": "part_2878e5f4_e1_0050",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 13,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Good question, and it matters for Sophie, masking exists in Prisma browser as typing guard, it masks the data and lets the rest through, while the prompt block stops the whole prompt, so those are two different rules, on answers, AI access security doesn't scan or log the responses from Gen R e apps, it inspects what goes out, responses are only checked for malicious links and malware, which is threat protection, not data protection, so detecting sensitive data in the answers is a gap, if your policy says answers must be inspected, the requirement can't be met with this stack today, and we should say so in the document rather than hide it, your control standard may well say that, I'd need to read it, okay, let me read out the action items so far, so nothing gets lost, send the pilot user list to <EMAIL:e_caa9ed> by Friday.",
+          "part_id": "part_2878e5f4_e1_0051",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 14,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Fine, though it should come from Hannah's team, they own the devices, the pilot would be about 200 developers, half in Frankfurt and half in Pune, so we get both locations and both firewall estates, contractors stay out of the pilot until we've decided their rule, and nobody from the branches joins in the first phase either, what's the next item?",
+          "part_id": "part_2878e5f4_e1_0052",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 15,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "I wasn't part of that, and I'm not sure it covered everything, Pune is a separate legal entity, and they decide some things locally, let's keep it as an assumption, and I'll check what was actually agreed and until when, if it was a decision for Pune only, it doesn't automatically apply to the group.",
+          "part_id": "part_2878e5f4_e1_0058",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 16,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Sounds good, I'll mark it as something to confirm.",
+          "part_id": "part_2878e5f4_e1_0059",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 17,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Slightly, support can raise it, or we split the data set in two, it just needs to be planned before the pilot, not discovered in it.",
+          "part_id": "part_2878e5f4_e1_0065",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 18,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "That's a real limit, the OCR supports English and Japanese only, and it samples up to 15 images per file, German text in an image will mostly not be read.",
+          "part_id": "part_2878e5f4_e1_0069",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 19,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "It is, and I'll put it in the document with the numbers.",
+          "part_id": "part_2878e5f4_e1_0071",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 20,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Those we'd fingerprint, very short templates can be a problem, because fingerprints need a minimum amount of text.",
+          "part_id": "part_2878e5f4_e1_0077",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 21,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Fine, one more thing on encrypted files, are people zip things with passwords all the time?",
+          "part_id": "part_2878e5f4_e1_0082",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 22,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Encrypted or password protected files can't be inspected, we'd block them to unsanctioned tools.",
+          "part_id": "part_2878e5f4_e1_0083",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 23,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "I agree, I need to step away for a moment, someone's at the door, back in 30 seconds.",
+          "part_id": "part_2878e5f4_e1_0085",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 24,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Sorry about that, I'm back, where were we?",
+          "part_id": "part_2878e5f4_e1_0087",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 25,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Does your engine also cover the new copilot workspace plugin?",
+          "part_id": "part_2878e5f4_e1_0094",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 26,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "I'm not sure I know that one under that name, is it a plugin that works inside the code editor?",
+          "part_id": "part_2878e5f4_e1_0095",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 27,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Can you block the plugin but still allow normal GitHub copilot?",
+          "part_id": "part_2878e5f4_e1_0102",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 28,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "It depends on whether the plugin uses its own endpoints, I can't answer that today.",
+          "part_id": "part_2878e5f4_e1_0103",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 29,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "And GitHub copilot itself, is that inspected?",
+          "part_id": "part_2878e5f4_e1_0104",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 30,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Only the pasted text, the supported apps table lists jithub copilot for non file inspection only.",
+          "part_id": "part_2878e5f4_e1_0105",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 31,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "So repository content going out through a plugin is a route we can't see today?",
+          "part_id": "part_2878e5f4_e1_0106",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 32,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "I'd need to check what's in it.",
+          "part_id": "part_2878e5f4_e1_0113",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 33,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Is copilot workspace tracked in DLP 517?",
+          "part_id": "part_2878e5f4_e1_0114",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 34,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "I'll confirm that after the call, I don't want to guess.",
+          "part_id": "part_2878e5f4_e1_0115",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 35,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Then Prisma browser is the realistic control for them, you require it for access to your systems.",
+          "part_id": "part_2878e5f4_e1_0121",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 36,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "It's a normal browser application, it doesn't need device management.",
+          "part_id": "part_2878e5f4_e1_0123",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 37,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Thanks, do the contractors have accounts in our directory?",
+          "part_id": "part_2878e5f4_e1_0130",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 38,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Some warn contractors and block employees, some the other way round.",
+          "part_id": "part_2878e5f4_e1_0135",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 39,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Inside Christmas browser those can be blocked the same way.",
+          "part_id": "part_2878e5f4_e1_0141",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 40,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "We could allow access to your systems only from Christmas browser.",
+          "part_id": "part_2878e5f4_e1_0145",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 41,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "True, it's a real limit, and we'll write it down.",
+          "part_id": "part_2878e5f4_e1_0147",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 42,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "I need to decide the rule for them before the pilot.",
+          "part_id": "part_2878e5f4_e1_0148",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 43,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "That's your call, I'll list it as an open question.",
+          "part_id": "part_2878e5f4_e1_0149",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 44,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Yes, and Jonas needs to see this before anything goes live.",
+          "part_id": "part_2878e5f4_e1_0150",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 45,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "The plugin, I'll check.",
+          "part_id": "part_2878e5f4_e1_0163",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 46,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "| Data class | Sanctioned tools | Tolerated tools | Unsanctioned tools |\n| --- | --- | --- | --- |\n| Restricted | Allow and log | Block | Block |\n| Confidential | Allow and log | Warn with justification | Block |\n| Internal | Allow | Allow and log | Warn |\n| Public | Allow | Allow | Allow |",
+          "part_id": "part_760be1dd_e1_0020",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 47,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Inspection must be fast, and the block page must be user-friendly.",
+          "part_id": "part_760be1dd_e1_0040",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 48,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Logs and incident data stay in the EU or India, as each entity requires.",
+          "part_id": "part_760be1dd_e1_0041",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 49,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Default action in phase 1: log only.",
+          "part_id": "part_760be1dd_e1_0045",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 50,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Works council: is a works agreement needed before the pilot?",
+          "part_id": "part_760be1dd_e1_0049",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 51,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Which apps support allowing the corporate tenant while blocking personal accounts?",
+          "part_id": "part_760be1dd_e1_0051",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 52,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Mask instead of block: the business asks to mask sensitive data and let the rest of the prompt through.",
+          "part_id": "part_760be1dd_e1_0053",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 53,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "| Label | Covers | Examples | Owner |\n| --- | --- | --- | --- |\n| Public | Information approved for publication | Published rates, press releases | Communications |\n| Internal | Day-to-day business information | Intranet pages, internal guides | Information owner |\n| Confidenti al | Information whose disclosure causes limited harm | Most source code, internal financials | Information owner |\n| Restricted | Information whose disclosure causes severe harm | Bulk customer data, card numbers (PAN), paym ent-service source code, inside information, credentials, Aadhaar numbers | Information owner and CISO |",
+          "part_id": "part_7ac117c1_e1_0003",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 54,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "I'll keep the PRD and the action log.",
+          "part_id": "part_01832a2b_e1_0179",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 55,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Logging is enough for internal tools, that's what we agreed in Pune.",
+          "part_id": "part_01832a2b_e1_0229",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 56,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "I'll find the record.",
+          "part_id": "part_01832a2b_e1_0230",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 57,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Decryption exclusions we plan to keep: banking apps and health sites only.",
+          "part_id": "part_01832a2b_e1_0231",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 58,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Encrypted files can't be inspected.",
+          "part_id": "part_01832a2b_e1_0243",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 59,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "We'll lay out both options in the PRD.",
+          "part_id": "part_01832a2b_e1_0256",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 60,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "The business keeps asking: can we mask instead of block?",
+          "part_id": "part_01832a2b_e1_0257",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 61,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "The GenAI prompt block stops the whole prompt.",
+          "part_id": "part_01832a2b_e1_0259",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 62,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Noted as an open question: mask or block, per data class.",
+          "part_id": "part_01832a2b_e1_0264",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 63,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "That can't stay like that for Restricted.",
+          "part_id": "part_01832a2b_e1_0266",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 64,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "We set the over-limit, latency and error actions to block in the workshop.",
+          "part_id": "part_01832a2b_e1_0268",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 65,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Understood, I'll find the exact documentation text.",
+          "part_id": "part_01832a2b_e1_0280",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 66,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Internal tools section says logging only for GlobexGPT and DevAssist.",
+          "part_id": "part_01832a2b_e1_0287",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 67,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "GitHub Copilot: non-file inspection only, no file inspection, per the supported apps table.",
+          "part_id": "part_01832a2b_e1_0289",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 68,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Recording in the requirements workspace.",
+          "part_id": "part_01832a2b_e1_0294",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 69,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Requirements analysis next.",
+          "part_id": "part_01832a2b_e1_0295",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 70,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "OCR test: screenshot of English code blocked.",
+          "part_id": "part_01832a2b_e1_0297",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 71,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "OCR supports English and Japanese only, and samples up to 15 images per file.",
+          "part_id": "part_01832a2b_e1_0298",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 72,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "The works council will want the block page to explain the rule.",
+          "part_id": "part_01832a2b_e1_0308",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 73,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Prisma Browser without device management, right?",
+          "part_id": "part_01832a2b_e1_0346",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 74,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Vendors will still need to agree.",
+          "part_id": "part_01832a2b_e1_0348",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 75,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "So we need both.",
+          "part_id": "part_01832a2b_e1_0356",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 76,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "The requirements keep them apart.",
+          "part_id": "part_01832a2b_e1_0357",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 77,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "For the record: the developer platform position is logging only for internal developer tools.",
+          "part_id": "part_01832a2b_e1_0358",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 78,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "The requirements will show the decision record, not anyone's memory of it.",
+          "part_id": "part_01832a2b_e1_0364",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 79,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "ChatGPT Enterprise: can we review what pilot users sent since rollout?",
+          "part_id": "part_01832a2b_e1_0365",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 80,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Rule added: DeepSeek unsanctioned, block.",
+          "part_id": "part_01832a2b_e1_0377",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 81,
+        "type": "finding",
+        "text": "task-RC-2026-0142-research-0004 found this.",
+        "source": {
+          "quote": "The same for Microsoft Copilot, Gemini, Claude, etc.",
+          "part_id": null,
+          "task_id": "task-RC-2026-0142-research-0004",
+          "source_id": "part_760be1dd_e1_0028",
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      }
+    ],
+    "FR-06": [
+      {
+        "n": 1,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "That GPT file inspection needs PAN OS 11.2.4 or later, copilot and perplexity prompts need 12.1.7, your firewalls in Frankfurt and Puna run 11.1, if I remember the sizing sheet correctly, so either the firewalls are upgraded first, or the pilot traffic goes through Prisma Access, which takes the upgrade off the critical path for the pilot, Leo and Tomasz should agree that together, because it also touches your blue coat proxy.",
+          "part_id": "part_2878e5f4_e1_0047",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 2,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Then two version gates to know about: ChatGPT file inspection needs PAN-OS 11.2.4 or later, Copilot and Perplexity prompts need 12.1.7 or later with WebSocket inspection.",
+          "part_id": "part_01832a2b_e1_0203",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      }
+    ],
+    "FR-07": [
+      {
+        "n": 1,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "The next one is internal tools, you mentioned Globux GPT and Dev Assist earlier, how do you want the rules to apply to those two, compared with the public tools?",
+          "part_id": "part_2878e5f4_e1_0053",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 2,
+        "type": "finding",
+        "text": "task-RC-2026-0142-research-0006 found this.",
+        "source": {
+          "quote": "A chat GPT enterprise pilot with 1200 seats, a Microsoft 365 copilot pilot with 2000 seats, and GitHub copilot business for 1500 developers, and then two internal tools, Globux GPT, our internal chat portal, and Dev Assist, an internal coding assistant the developer platform team built this year.",
+          "part_id": null,
+          "task_id": "task-RC-2026-0142-research-0006",
+          "source_id": "part_2878e5f4_e1_0022",
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      }
+    ],
+    "FR-08": [
+      {
+        "n": 1,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Globux GPT runs on a cloud model service under our own contract, Dev Assist is newer and calls a model API directly, today we only log what goes into both, and I haven't decided whether we block there, Marco, who runs the developer platform, will fight hard for logging finally, his argument is that the data never leaves our contracts, and that any delay in the editor costs him developer hours he has to report every month.",
+          "part_id": "part_2878e5f4_e1_0054",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 2,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Is the model API it calls in your DORA third-party register?",
+          "part_id": "part_01832a2b_e1_0226",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 3,
+        "type": "finding",
+        "text": "task-RC-2026-0142-research-0007 found this.",
+        "source": {
+          "quote": "A chat GPT enterprise pilot with 1200 seats, a Microsoft 365 copilot pilot with 2000 seats, and GitHub copilot business for 1500 developers, and then two internal tools, Globux GPT, our internal chat portal, and Dev Assist, an internal coding assistant the developer platform team built this year.",
+          "part_id": null,
+          "task_id": "task-RC-2026-0142-research-0007",
+          "source_id": "part_2878e5f4_e1_0022",
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      }
+    ],
+    "FR-09": [
+      {
+        "n": 1,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "As we agreed last quarter, logging is fine for internal tools.",
+          "part_id": "part_2878e5f4_e1_0057",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 2,
+        "type": "finding",
+        "text": "task-RC-2026-0142-past-0001 found this.",
+        "source": {
+          "quote": "Logging only is accepted for internal developer tools until Q1 2027.",
+          "part_id": null,
+          "task_id": "task-RC-2026-0142-past-0001",
+          "source_id": "RC-2026-0098:DEC-03",
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 3,
+        "type": "finding",
+        "text": "task-RC-2026-0142-past-0001 found this.",
+        "source": {
+          "quote": "Log, and do not block, prompts to internal developer tools until the end of Q1 2027.",
+          "part_id": null,
+          "task_id": "task-RC-2026-0142-past-0001",
+          "source_id": "RC-2026-0098:FR-04",
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      }
+    ],
+    "FR-10": [
+      {
+        "n": 1,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Jonas is the Works Council?",
+          "part_id": "part_2878e5f4_e1_0151",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 2,
+        "type": "finding",
+        "text": "task-RC-2026-0142-research-0008 found this.",
+        "source": {
+          "quote": "Yes, our Group Works Council.",
+          "part_id": null,
+          "task_id": "task-RC-2026-0142-research-0008",
+          "source_id": "part_2878e5f4_e1_0152",
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      }
+    ],
+    "FR-11": [
+      {
+        "n": 1,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "---\ntitle: \"PRD: GenAI data loss prevention for Globex Bank\"\nversion: 0.3 (draft)\nstatus: Draft for discussion, not approved\nauthor: <PERSON:p_3bb8b7>, Solutions Engineer, Northwind Cyber (u-1042)\nowner: <PERSON:p_d36b0e>, Director of Product, Northwind Cyber\nrequester: Sophie Laurent, COO Retail Banking, Globex Bank AG\ncustomer: Globex Bank AG (account crm-acc-00731)\ncreated: 2026-10-02\n---",
+          "part_id": "part_760be1dd_e1_0001",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 2,
+        "type": "finding",
+        "text": "task-RC-2026-0142-research-0009 found this.",
+        "source": {
+          "quote": "CP-17 Data Egress Control\nGlobex Bank AG group control standard, version 4.",
+          "part_id": null,
+          "task_id": "task-RC-2026-0142-research-0009",
+          "source_id": "part_7ac117c1_e1_0001",
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      }
+    ],
+    "FR-12": [
+      {
+        "n": 1,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "The ChatGPT URL category has been blocked on the proxy since March 2023, with an exception group of 1,900 users.",
+          "part_id": "part_760be1dd_e1_0005",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 2,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Exactly, and our board remembers that story, our chair actually brought it up in the meeting, after our near-miss the first question from the board was, can we prove what left, and honestly, today we can't, we've blocked the chat GPT category on the proxy since March, 2023, but there is an exception group of 1900 people, and the proxy only sees managed laptops in the office.",
+          "part_id": "part_2878e5f4_e1_0014",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 3,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "The board asked: can we prove what left?",
+          "part_id": "part_760be1dd_e1_0004",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 4,
+        "type": "finding",
+        "text": "task-RC-2026-0142-research-0010 found this.",
+        "source": {
+          "quote": "## Accounts and tenants\nAllow the ChatGPT Enterprise tenant and block personal ChatGPT accounts.",
+          "part_id": null,
+          "task_id": "task-RC-2026-0142-research-0010",
+          "source_id": "part_760be1dd_e1_0027",
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      }
+    ],
+    "FR-13": [
+      {
+        "n": 1,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Block uploads of source code to GenAI tools (tracked in DLP-482).",
+          "part_id": "part_760be1dd_e1_0014",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 2,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Northwind: Prisma Browser extension upload blocking (DLP-482); coding-assistant plugin evaluation (DLP-517); configuration workshop.",
+          "part_id": "part_760be1dd_e1_0057",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 3,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "DLP-482 update: Prisma Browser extension rollout with upload blocking is in review.",
+          "part_id": "part_01832a2b_e1_0031",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 4,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "FYI DLP-482 is only about file uploads, not pasted prompts.",
+          "part_id": "part_01832a2b_e1_0094",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 5,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "DLP-482 Block file uploads containing source code to unsanctioned GenAI tools: moved from To do to In progress.",
+          "part_id": "part_01832a2b_e1_0142",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 6,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Prompts with source code can't leave the browser, for us blocking is a must, logging is not enough.",
+          "part_id": "part_2878e5f4_e1_0038",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 7,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Yesterday: upload blocking tests on Edge.",
+          "part_id": "part_01832a2b_e1_0002",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 8,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Yesterday: upload blocking tests on Edge.",
+          "part_id": "part_01832a2b_e1_0034",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 9,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Yesterday: upload blocking tests on Edge.",
+          "part_id": "part_01832a2b_e1_0061",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 10,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Yesterday: upload blocking tests on Edge.",
+          "part_id": "part_01832a2b_e1_0074",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 11,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Yesterday: upload blocking tests on Edge.",
+          "part_id": "part_01832a2b_e1_0107",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 12,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Yesterday: upload blocking tests on Edge.",
+          "part_id": "part_01832a2b_e1_0134",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 13,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Yesterday: upload blocking tests on Edge.",
+          "part_id": "part_01832a2b_e1_0149",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 14,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Yesterday: upload blocking tests on Edge.",
+          "part_id": "part_01832a2b_e1_0188",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 15,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "First upload tests in the lab: ChatGPT web and Gemini uploads blocked on Edge with the extension.",
+          "part_id": "part_01832a2b_e1_0236",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 16,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "So the extension does uploads and the full browser does prompts?",
+          "part_id": "part_01832a2b_e1_0249",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 17,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Yesterday: upload blocking tests on Edge.",
+          "part_id": "part_01832a2b_e1_0261",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 18,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Yesterday: upload blocking tests on Edge.",
+          "part_id": "part_01832a2b_e1_0302",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 19,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Retested on the release candidate: uploads blocked on Edge and Chrome.",
+          "part_id": "part_01832a2b_e1_0353",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 20,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Yesterday: upload blocking tests on Edge.",
+          "part_id": "part_01832a2b_e1_0373",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 21,
+        "type": "finding",
+        "text": "task-RC-2026-0142-live-0001 found this.",
+        "source": {
+          "quote": "Block file uploads containing source code to unsanctioned GenAI tools",
+          "part_id": null,
+          "task_id": "task-RC-2026-0142-live-0001",
+          "source_id": "src-1",
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 22,
+        "type": "finding",
+        "text": "task-RC-2026-0142-live-0001 found this.",
+        "source": {
+          "quote": "Scope: file uploads to GenAI tools from managed browsers.",
+          "part_id": null,
+          "task_id": "task-RC-2026-0142-live-0001",
+          "source_id": "src-2",
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      }
+    ],
+    "FR-14": [
+      {
+        "n": 1,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "## Accounts and tenants\nAllow the ChatGPT Enterprise tenant and block personal ChatGPT accounts.",
+          "part_id": "part_760be1dd_e1_0027",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 2,
+        "type": "finding",
+        "text": "task-RC-2026-0142-research-0011 found this.",
+        "source": {
+          "quote": "The ChatGPT Enterprise API connector scans 29 days back, and remediation is manual.",
+          "part_id": null,
+          "task_id": "task-RC-2026-0142-research-0011",
+          "source_id": "part_01832a2b_e1_0366",
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      }
+    ],
+    "FR-16": [
+      {
+        "n": 1,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "| Control | Legal basis | Applies to | Evidence |\n| --- | --- | --- | --- |\n| 3.2 | GDPR Art 5(1)(f), Art 32; DORA Art 9(2), 9(3)(a)-(b); PCI DSS v4.0.1 Req 3.4.2 and 4.2.2 | All channels | Block events in the incident log |\n| 3.3 | GDPR Art 25; PCI DSS v4.0.1 Req 4.2.2 (end-user messaging) | Generative AI services | Inspection records for prompts and responses |\n| 3.4 | DORA Art 9(3)(b) | All channels | Fail-closed configuration |\n| 3.5 | DPDP Act 2023 s.8(5) and s.8(6); DPDP Rules 2025 | Globex Technology & Operations India | Detection of Aadhaar and Indian PAN (tax) numbers |\n| 3.6 | DORA Art 28 and Art 30(2)(b)-(c) | Third-party providers of inspection services | Contract names the locations where data is processed |",
+          "part_id": "part_7ac117c1_e1_0005",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 2,
+        "type": "finding",
+        "text": "task-RC-2026-0142-research-0012 found this.",
+        "source": {
+          "quote": "A data protection impact assessment (GDPR Art 35) is\ncompleted before content inspection of employees starts.",
+          "part_id": null,
+          "task_id": "task-RC-2026-0142-research-0012",
+          "source_id": "part_7ac117c1_e1_0006",
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      }
+    ],
+    "FR-17": [
+      {
+        "n": 1,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "| Event | Logged fields | Retention | Forwarded to |\n| --- | --- | --- | --- |\n| Block | user (pseudonymised), destination, rule, time | To be agreed under 4.3 | Group SOC |\n| Warning | user (pseudonymised), destination, rule, justification, time | 1 year | Group SOC |\n| Failed inspection | user (pseudonymised), destination, reason, time | 1 year | Group SOC |",
+          "part_id": "part_7ac117c1_e1_0007",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 2,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "And block means what for the user?",
+          "part_id": "part_2878e5f4_e1_0028",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 3,
+        "type": "finding",
+        "text": "task-RC-2026-0142-research-0013 found this.",
+        "source": {
+          "quote": "Yesterday: contractor group mapping.",
+          "part_id": null,
+          "task_id": "task-RC-2026-0142-research-0013",
+          "source_id": "part_01832a2b_e1_0038",
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      }
+    ],
+    "FR-19": [
+      {
+        "n": 1,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "DLP-503 Block notification text per user group: moved from To do to In progress.",
+          "part_id": "part_01832a2b_e1_0202",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 2,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Yesterday: block notification text.",
+          "part_id": "part_01832a2b_e1_0019",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 3,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Yesterday: block notification text.",
+          "part_id": "part_01832a2b_e1_0033",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 4,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Yesterday: block notification text.",
+          "part_id": "part_01832a2b_e1_0047",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 5,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Yesterday: block notification text.",
+          "part_id": "part_01832a2b_e1_0060",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 6,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Yesterday: block notification text.",
+          "part_id": "part_01832a2b_e1_0091",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 7,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Yesterday: block notification text.",
+          "part_id": "part_01832a2b_e1_0106",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 8,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Yesterday: block notification text.",
+          "part_id": "part_01832a2b_e1_0120",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 9,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Yesterday: block notification text.",
+          "part_id": "part_01832a2b_e1_0133",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 10,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Yesterday: block notification text.",
+          "part_id": "part_01832a2b_e1_0167",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 11,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Yesterday: block notification text.",
+          "part_id": "part_01832a2b_e1_0187",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 12,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Yesterday: block notification text.",
+          "part_id": "part_01832a2b_e1_0220",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 13,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Yesterday: block notification text.",
+          "part_id": "part_01832a2b_e1_0260",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 14,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Yesterday: block notification text.",
+          "part_id": "part_01832a2b_e1_0334",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 15,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Yesterday: block notification text.",
+          "part_id": "part_01832a2b_e1_0372",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 16,
+        "type": "finding",
+        "text": "task-RC-2026-0142-live-0002 found no source.",
+        "source": {
+          "quote": "record_not_found",
+          "part_id": null,
+          "task_id": "task-RC-2026-0142-live-0002",
+          "source_id": "search_record",
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      }
+    ],
+    "FR-20": [
+      {
+        "n": 1,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Which Prisma Access locations support explicit proxy?",
+          "part_id": "part_01832a2b_e1_0207",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 2,
+        "type": "finding",
+        "text": "task-RC-2026-0142-research-0014 found this.",
+        "source": {
+          "quote": "## Enforcement\nEnforcement uses Enterprise DLP data profiles behind AI Access Security, Prisma Access and Prisma Browser, managed by Northwind.",
+          "part_id": null,
+          "task_id": "task-RC-2026-0142-research-0014",
+          "source_id": "part_760be1dd_e1_0010",
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      }
+    ],
+    "FR-21": [
+      {
+        "n": 1,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "DLP-509 SIEM forwarding of block events: moved from To do to In progress.",
+          "part_id": "part_01832a2b_e1_0244",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 2,
+        "type": "finding",
+        "text": "task-RC-2026-0142-live-0003 found no source.",
+        "source": {
+          "quote": "record_not_found",
+          "part_id": null,
+          "task_id": "task-RC-2026-0142-live-0003",
+          "source_id": "search_record",
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      }
+    ],
+    "FR-22": [
+      {
+        "n": 1,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "That needs Prisma Browser itself or inline inspection.",
+          "part_id": "part_01832a2b_e1_0247",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 2,
+        "type": "finding",
+        "text": "task-RC-2026-0142-research-0015 found this.",
+        "source": {
+          "quote": "Prisma Browser shows its own notification.",
+          "part_id": null,
+          "task_id": "task-RC-2026-0142-research-0015",
+          "source_id": "part_01832a2b_e1_0307",
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      }
+    ],
+    "FR-23": [
+      {
+        "n": 1,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Custom block page with our wording and a link to CP-17: possible?",
+          "part_id": "part_01832a2b_e1_0306",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      }
+    ],
+    "FR-24": [
+      {
+        "n": 1,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Aadhaar and Indian PAN: is there a predefined profile?",
+          "part_id": "part_01832a2b_e1_0336",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 2,
+        "type": "finding",
+        "text": "task-RC-2026-0142-research-0016 found this.",
+        "source": {
+          "quote": "3.5 For Globex Technology & Operations India, Aadhaar numbers and Indian PAN (tax) numbers are\nRestricted, and egress controls must detect them.",
+          "part_id": null,
+          "task_id": "task-RC-2026-0142-research-0016",
+          "source_id": "part_7ac117c1_e1_0004",
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      }
+    ],
+    "FR-25": [
+      {
+        "n": 1,
+        "type": "evidence",
+        "text": "The case says this.",
+        "source": {
+          "quote": "Weekly summary: version gates (11.2.4, 12.1.7), extension can't scan prompts, fail-open defaults to change, OCR English and Japanese only, EDM over the cell limit, desktop and mobile not covered, responses not inspected.",
+          "part_id": "part_01832a2b_e1_0349",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 2,
+        "type": "finding",
+        "text": "task-RC-2026-0142-research-0017 found this.",
+        "source": {
+          "quote": "OCR supports English and Japanese only, and samples up to 15 images per file.",
+          "part_id": null,
+          "task_id": "task-RC-2026-0142-research-0017",
+          "source_id": "part_01832a2b_e1_0298",
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      }
+    ]
+  },
+  "open_questions": [
+    {
+      "question_id": "T4-n1",
+      "question": "What happens when a scan is slow, or fails?",
+      "source_quote": "What happens when a scan is slow, or fails?",
+      "part_id": "part_2878e5f4_e1_0030"
+    },
+    {
+      "question_id": "T15-n1",
+      "question": "# Open questions\nContractors on vendor laptops: block or warn?",
+      "source_quote": "# Open questions\nContractors on vendor laptops: block or warn?",
+      "part_id": "part_760be1dd_e1_0048"
+    },
+    {
+      "question_id": "T18-n1",
+      "question": "Question on decryption: do you need all GenAI traffic decrypted, or only the apps in the policy?",
+      "source_quote": "Question on decryption: do you need all GenAI traffic decrypted, or only the apps in the policy?",
+      "part_id": "part_01832a2b_e1_0192"
+    }
+  ],
+  "policy_marks": [],
+  "critic_notes": [
+    {
+      "finding_id": "cr-r1-01",
+      "req_id": "FR-01",
+      "req_ids": null,
+      "note": "No acceptance criteria: no source states the expected behaviour."
+    },
+    {
+      "finding_id": "cr-r1-02",
+      "req_id": "FR-02",
+      "req_ids": null,
+      "note": "No acceptance criteria: no source states the expected behaviour."
+    },
+    {
+      "finding_id": "cr-r1-03",
+      "req_id": "FR-03",
+      "req_ids": null,
+      "note": "No acceptance criteria: no source states the expected behaviour."
+    },
+    {
+      "finding_id": "cr-r1-04",
+      "req_id": "FR-05",
+      "req_ids": null,
+      "note": "No acceptance criteria: no source states the expected behaviour."
+    },
+    {
+      "finding_id": "cr-r1-05",
+      "req_id": "FR-06",
+      "req_ids": null,
+      "note": "No acceptance criteria: no source states the expected behaviour."
+    },
+    {
+      "finding_id": "cr-r1-06",
+      "req_id": "FR-07",
+      "req_ids": null,
+      "note": "No acceptance criteria: no source states the expected behaviour."
+    },
+    {
+      "finding_id": "cr-r1-07",
+      "req_id": "FR-08",
+      "req_ids": null,
+      "note": "No acceptance criteria: no source states the expected behaviour."
+    },
+    {
+      "finding_id": "cr-r1-08",
+      "req_id": "FR-09",
+      "req_ids": null,
+      "note": "No acceptance criteria: no source states the expected behaviour."
+    },
+    {
+      "finding_id": "cr-r1-09",
+      "req_id": "FR-10",
+      "req_ids": null,
+      "note": "No acceptance criteria: no source states the expected behaviour."
+    },
+    {
+      "finding_id": "cr-r1-10",
+      "req_id": "FR-11",
+      "req_ids": null,
+      "note": "No acceptance criteria: no source states the expected behaviour."
+    },
+    {
+      "finding_id": "cr-r1-11",
+      "req_id": "FR-12",
+      "req_ids": null,
+      "note": "No acceptance criteria: no source states the expected behaviour."
+    },
+    {
+      "finding_id": "cr-r1-12",
+      "req_id": "FR-13",
+      "req_ids": null,
+      "note": "No acceptance criteria: no source states the expected behaviour."
+    },
+    {
+      "finding_id": "cr-r1-13",
+      "req_id": "FR-14",
+      "req_ids": null,
+      "note": "No acceptance criteria: no source states the expected behaviour."
+    },
+    {
+      "finding_id": "cr-r1-14",
+      "req_id": "FR-16",
+      "req_ids": null,
+      "note": "No acceptance criteria: no source states the expected behaviour."
+    },
+    {
+      "finding_id": "cr-r1-15",
+      "req_id": "FR-17",
+      "req_ids": null,
+      "note": "No acceptance criteria: no source states the expected behaviour."
+    },
+    {
+      "finding_id": "cr-r1-16",
+      "req_id": "FR-19",
+      "req_ids": null,
+      "note": "No acceptance criteria: no source states the expected behaviour."
+    },
+    {
+      "finding_id": "cr-r1-17",
+      "req_id": "FR-20",
+      "req_ids": null,
+      "note": "No acceptance criteria: no source states the expected behaviour."
+    },
+    {
+      "finding_id": "cr-r1-18",
+      "req_id": "FR-21",
+      "req_ids": null,
+      "note": "No acceptance criteria: no source states the expected behaviour."
+    },
+    {
+      "finding_id": "cr-r1-19",
+      "req_id": "FR-22",
+      "req_ids": null,
+      "note": "No acceptance criteria: no source states the expected behaviour."
+    },
+    {
+      "finding_id": "cr-r1-20",
+      "req_id": "FR-23",
+      "req_ids": null,
+      "note": "No acceptance criteria: no source states the expected behaviour."
+    },
+    {
+      "finding_id": "cr-r1-21",
+      "req_id": "FR-24",
+      "req_ids": null,
+      "note": "No acceptance criteria: no source states the expected behaviour."
+    },
+    {
+      "finding_id": "cr-r1-22",
+      "req_id": "FR-25",
+      "req_ids": null,
+      "note": "No acceptance criteria: no source states the expected behaviour."
+    },
+    {
+      "finding_id": "cr-r1-23",
+      "req_id": null,
+      "req_ids": null,
+      "note": "Topic T26 has neither a requirement nor an open question."
+    },
+    {
+      "finding_id": "cr-r1-24",
+      "req_id": null,
+      "req_ids": null,
+      "note": "Topic T27 has neither a requirement nor an open question."
+    },
+    {
+      "finding_id": "cr-r1-25",
+      "req_id": null,
+      "req_ids": null,
+      "note": "Topic T28 has neither a requirement nor an open question."
+    },
+    {
+      "finding_id": "cr-r1-26",
+      "req_id": null,
+      "req_ids": null,
+      "note": "Topic T29 has neither a requirement nor an open question."
+    },
+    {
+      "finding_id": "cr-r1-27",
+      "req_id": null,
+      "req_ids": null,
+      "note": "Topic T30 has neither a requirement nor an open question."
+    },
+    {
+      "finding_id": "cr-r1-28",
+      "req_id": null,
+      "req_ids": null,
+      "note": "Topic T31 has neither a requirement nor an open question."
+    },
+    {
+      "finding_id": "cr-r1-29",
+      "req_id": null,
+      "req_ids": null,
+      "note": "Topic T32 has neither a requirement nor an open question."
+    },
+    {
+      "finding_id": "cr-r1-30",
+      "req_id": null,
+      "req_ids": null,
+      "note": "Topic T33 has neither a requirement nor an open question."
+    },
+    {
+      "finding_id": "cr-r1-31",
+      "req_id": null,
+      "req_ids": null,
+      "note": "Topic T34 has neither a requirement nor an open question."
+    },
+    {
+      "finding_id": "cr-r1-32",
+      "req_id": null,
+      "req_ids": null,
+      "note": "Topic T35 has neither a requirement nor an open question."
+    },
+    {
+      "finding_id": "cr-r1-33",
+      "req_id": null,
+      "req_ids": null,
+      "note": "Topic T36 has neither a requirement nor an open question."
+    },
+    {
+      "finding_id": "cr-r1-34",
+      "req_id": null,
+      "req_ids": null,
+      "note": "Topic T37 has neither a requirement nor an open question."
+    },
+    {
+      "finding_id": "cr-r1-35",
+      "req_id": null,
+      "req_ids": null,
+      "note": "Topic T38 has neither a requirement nor an open question."
+    },
+    {
+      "finding_id": "cr-r1-36",
+      "req_id": null,
+      "req_ids": null,
+      "note": "Topic T39 has neither a requirement nor an open question."
+    },
+    {
+      "finding_id": "cr-r1-37",
+      "req_id": null,
+      "req_ids": null,
+      "note": "Topic T40 has neither a requirement nor an open question."
+    },
+    {
+      "finding_id": "cr-r1-38",
+      "req_id": null,
+      "req_ids": null,
+      "note": "Topic T41 has neither a requirement nor an open question."
+    },
+    {
+      "finding_id": "cr-r1-39",
+      "req_id": null,
+      "req_ids": null,
+      "note": "Topic T42 has neither a requirement nor an open question."
+    },
+    {
+      "finding_id": "cr-r1-40",
+      "req_id": null,
+      "req_ids": null,
+      "note": "Topic T43 has neither a requirement nor an open question."
+    },
+    {
+      "finding_id": "cr-r1-41",
+      "req_id": null,
+      "req_ids": null,
+      "note": "Topic T44 has neither a requirement nor an open question."
+    },
+    {
+      "finding_id": "cr-r1-42",
+      "req_id": null,
+      "req_ids": null,
+      "note": "Topic T45 has neither a requirement nor an open question."
+    },
+    {
+      "finding_id": "cr-r1-43",
+      "req_id": null,
+      "req_ids": null,
+      "note": "Topic T46 has neither a requirement nor an open question."
+    }
+  ],
+  "unverified": [],
+  "pending_estimates": [
+    "FR-01",
+    "FR-02",
+    "FR-03",
+    "FR-05",
+    "FR-06",
+    "FR-07",
+    "FR-08",
+    "FR-09",
+    "FR-10",
+    "FR-11",
+    "FR-12",
+    "FR-13",
+    "FR-14",
+    "FR-16",
+    "FR-17",
+    "FR-19",
+    "FR-20",
+    "FR-21",
+    "FR-22",
+    "FR-23",
+    "FR-24",
+    "FR-25"
+  ],
+  "feedback_resolution": [],
+  "changes_since_last_round": null,
+  "feedback_types": [
+    "answer",
+    "edit",
+    "remove",
+    "accept_flag",
+    "recheck",
+    "missing_or_wrong",
+    "add"
+  ],
+  "not_drafted": [],
+  "rules_only": [],
+  "policy_unchecked": [],
+  "allowed_findings": []
+}

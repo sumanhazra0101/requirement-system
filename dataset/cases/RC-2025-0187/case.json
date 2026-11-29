@@ -1,0 +1,25 @@
+{
+  "case_id": "RC-2025-0187",
+  "title": "GenAI visibility for Kestrel Versicherung AG",
+  "status": "done",
+  "classification": "internal",
+  "metadata": {
+    "account": {
+      "account_id": "crm-acc-00655",
+      "company": "Kestrel Versicherung AG",
+      "industry": "Insurance",
+      "region": "EMEA"
+    },
+    "case_type": "customer_requirements",
+    "product_area": "GenAI DLP"
+  },
+  "packages": [
+    "pkg-2025-11-17-0011"
+  ],
+  "approved": {
+    "review_id": "rev-RC-2025-0187-r1",
+    "decided_by_role": "security_owner",
+    "decided_at": "2025-12-09T13:00:00Z"
+  },
+  "past_data": "past_data.json"
+}

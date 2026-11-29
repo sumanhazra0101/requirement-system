@@ -1,0 +1,371 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R 11 0 R 13 0 R] /Count 5 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R /Annots [] >>
+endobj
+6 0 obj
+<< /Length 3547 >>
+stream
+BT /F2 9 Tf 50 812 Td (AI and security for Globex - draft) Tj ET
+BT /F2 15 Tf 50 772 Td (Business Requirements Document: AI and security for Globex) Tj ET
+BT /F1 9 Tf 50 759 Td () Tj ET
+BT /F1 9 Tf 50 746 Td (Case RC-2026-0001 � Document brd-RC-2026-0001 � Version 1 � Round 1) Tj ET
+BT /F1 9 Tf 50 733 Td (Status: DRAFT, awaiting review � Generated 29 Nov 2026, 20:39 UTC) Tj ET
+BT /F1 9 Tf 50 720 Td (Content hash sha256:dcc1677704aa9a6f426dd3bb6ee88a052065e7eedc54bee715a5b424c2effab3) Tj ET
+BT /F1 9 Tf 50 707 Td () Tj ET
+BT /F2 12 Tf 50 694 Td (How to read this document) Tj ET
+BT /F1 9 Tf 50 681 Td () Tj ET
+BT /F1 9 Tf 50 668 Td (Each requirement says what is needed and why. Every reason under Why comes only from the evidence it) Tj ET
+BT /F1 9 Tf 50 655 Td (cites; nothing in it is new information. Checks show what was verified against live systems and) Tj ET
+BT /F1 9 Tf 50 642 Td (policies. Marks show where a requirement doesn't match a policy, rests on something unconfirmed, or) Tj ET
+BT /F1 9 Tf 50 629 Td (is incomplete. Evidence references \(E for case material, F for findings, P for policies\) are listed) Tj ET
+BT /F1 9 Tf 50 616 Td (at the end.) Tj ET
+BT /F1 9 Tf 50 603 Td () Tj ET
+BT /F2 12 Tf 50 590 Td (Summary) Tj ET
+BT /F1 9 Tf 50 577 Td () Tj ET
+BT /F1 9 Tf 50 564 Td () Tj ET
+BT /F1 9 Tf 50 551 Td () Tj ET
+BT /F1 9 Tf 50 538 Td (Requirements   7 \(7 not yet set\)) Tj ET
+BT /F1 9 Tf 50 525 Td (Open questions   4) Tj ET
+BT /F1 9 Tf 50 512 Td (Marks   2, on FR-04, FR-05) Tj ET
+BT /F1 9 Tf 50 499 Td (Estimates pending   7 \(from engineering\)) Tj ET
+BT /F1 9 Tf 50 486 Td (Sources   call_notes_globex_2026-11-24.md � internal_note_2026-11-25.md � email_globex_2026-11-26.md) Tj ET
+BT /F1 9 Tf 50 473 Td () Tj ET
+BT /F2 12 Tf 50 460 Td (Background) Tj ET
+BT /F1 9 Tf 50 447 Td () Tj ET
+BT /F1 9 Tf 50 434 Td (Teams desktop is new in the email of 26 November. [E8]) Tj ET
+BT /F1 9 Tf 50 421 Td () Tj ET
+BT /F1 9 Tf 50 408 Td (RC-2026-0142 was approved on 29 October 2026 and set the group scope. [E8]) Tj ET
+BT /F1 9 Tf 50 395 Td () Tj ET
+BT /F1 9 Tf 50 382 Td (The earlier case, RC-2026-0098, set the scope for the Pune entity only. [E8]) Tj ET
+BT /F1 9 Tf 50 369 Td () Tj ET
+BT /F1 9 Tf 50 356 Td (The approved group requirement for internal tools says Restricted data is blocked. [E8]) Tj ET
+BT /F1 9 Tf 50 343 Td () Tj ET
+BT /F1 9 Tf 50 330 Td (The Codeloom Workspace plugin has been blocked since October [E5]) Tj ET
+BT /F1 9 Tf 50 317 Td () Tj ET
+BT /F1 9 Tf 50 304 Td (The weekly summary Priya asked for ranks users. [E8]) Tj ET
+BT /F1 9 Tf 50 291 Td () Tj ET
+BT /F1 9 Tf 50 278 Td () Tj ET
+BT /F2 12 Tf 50 265 Td (Constraints) Tj ET
+BT /F1 9 Tf 50 252 Td () Tj ET
+BT /F1 9 Tf 50 239 Td (The board review is on 31 March 2027. [E9]) Tj ET
+BT /F1 9 Tf 50 226 Td () Tj ET
+BT /F1 9 Tf 50 213 Td (Paste blocking has to be live before that. [E9]) Tj ET
+BT /F1 9 Tf 50 200 Td () Tj ET
+BT /F1 9 Tf 50 187 Td () Tj ET
+BT /F2 12 Tf 50 174 Td (Dependencies) Tj ET
+BT /F1 9 Tf 50 161 Td () Tj ET
+BT /F1 9 Tf 50 148 Td (Globex would have to sanction it on their side first. [E8]) Tj ET
+BT /F1 9 Tf 50 135 Td () Tj ET
+BT /F1 9 Tf 50 122 Td () Tj ET
+BT /F2 12 Tf 50 109 Td (Requirements) Tj ET
+BT /F1 9 Tf 50 96 Td () Tj ET
+BT /F2 11 Tf 50 83 Td (FR-01: Block card-number pastes) Tj ET
+BT /F1 6.5 Tf 50 25 Td (RC-2026-0001 - brd-RC-2026-0001 v1 - draft - page 1 of 5 - sha256:dcc1677704aa9a6f426dd3bb6ee88a052065e7eedc54bee715a5b424c2effab3) Tj ET
+q 0.85 g BT /F2 60 Tf 0.7071 0.7071 -0.7071 0.7071 150 250 Tm (DRAFT) Tj ET Q
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R /Annots [] >>
+endobj
+8 0 obj
+<< /Length 3091 >>
+stream
+BT /F2 9 Tf 50 812 Td (AI and security for Globex - draft) Tj ET
+BT /F1 9 Tf 50 772 Td () Tj ET
+BT /F1 9 Tf 50 759 Td (The solution shall block pastes of card numbers into public GenAI chat tools for all users.) Tj ET
+BT /F1 9 Tf 50 746 Td () Tj ET
+BT /F1 9 Tf 50 733 Td () Tj ET
+BT /F1 9 Tf 50 720 Td () Tj ET
+BT /F1 9 Tf 50 707 Td (Criticality   Not set \(no source states it\)) Tj ET
+BT /F1 9 Tf 50 694 Td () Tj ET
+BT /F1 9 Tf 50 681 Td (Why) Tj ET
+BT /F1 9 Tf 50 668 Td () Tj ET
+BT /F1 9 Tf 50 655 Td (1. The requester asks for card-number pastes into public GenAI chat tools to be blocked for) Tj ET
+BT /F1 9 Tf 50 642 Td (everyone. [E1]) Tj ET
+BT /F1 9 Tf 50 629 Td () Tj ET
+BT /F1 9 Tf 50 616 Td (Checks) Tj ET
+BT /F1 9 Tf 50 603 Td () Tj ET
+BT /F1 9 Tf 50 590 Td (- Not verified against a live system) Tj ET
+BT /F1 9 Tf 50 577 Td () Tj ET
+BT /F2 11 Tf 50 564 Td (FR-02: Cover Teams desktop app) Tj ET
+BT /F1 9 Tf 50 551 Td () Tj ET
+BT /F1 9 Tf 50 538 Td (The solution shall apply paste blocking in the Microsoft Teams desktop app as well as in browsers.) Tj ET
+BT /F1 9 Tf 50 525 Td () Tj ET
+BT /F1 9 Tf 50 512 Td () Tj ET
+BT /F1 9 Tf 50 499 Td () Tj ET
+BT /F1 9 Tf 50 486 Td (Criticality   Not set \(no source states it\)) Tj ET
+BT /F1 9 Tf 50 473 Td () Tj ET
+BT /F1 9 Tf 50 460 Td (Why) Tj ET
+BT /F1 9 Tf 50 447 Td () Tj ET
+BT /F1 9 Tf 50 434 Td (1. The customer says the control must reach the Teams desktop app, not only browsers. [E2]) Tj ET
+BT /F1 9 Tf 50 421 Td () Tj ET
+BT /F1 9 Tf 50 408 Td (Checks) Tj ET
+BT /F1 9 Tf 50 395 Td () Tj ET
+BT /F1 9 Tf 50 382 Td (- Not verified against a live system) Tj ET
+BT /F1 9 Tf 50 369 Td () Tj ET
+BT /F2 11 Tf 50 356 Td (FR-03: HR warning period then block) Tj ET
+BT /F1 9 Tf 50 343 Td () Tj ET
+BT /F1 9 Tf 50 330 Td (The solution shall, for the HR team only, show a warning instead of a block for the first month and) Tj ET
+BT /F1 9 Tf 50 317 Td (then switch to blocking.) Tj ET
+BT /F1 9 Tf 50 304 Td () Tj ET
+BT /F1 9 Tf 50 291 Td () Tj ET
+BT /F1 9 Tf 50 278 Td () Tj ET
+BT /F1 9 Tf 50 265 Td (Audience   HR team) Tj ET
+BT /F1 9 Tf 50 252 Td (Criticality   Not set \(no source states it\)) Tj ET
+BT /F1 9 Tf 50 239 Td () Tj ET
+BT /F1 9 Tf 50 226 Td (Why) Tj ET
+BT /F1 9 Tf 50 213 Td () Tj ET
+BT /F1 9 Tf 50 200 Td (1. The customer asks for a one-month warning period for the HR team only, then blocking. [E3]) Tj ET
+BT /F1 9 Tf 50 187 Td () Tj ET
+BT /F1 9 Tf 50 174 Td (Checks) Tj ET
+BT /F1 9 Tf 50 161 Td () Tj ET
+BT /F1 9 Tf 50 148 Td (- Not verified against a live system) Tj ET
+BT /F1 9 Tf 50 135 Td () Tj ET
+BT /F2 11 Tf 50 122 Td (FR-04: DevAssist Pune logging only) Tj ET
+BT /F1 9 Tf 50 109 Td () Tj ET
+BT /F1 9 Tf 50 96 Td (The solution shall keep DevAssist in Pune on logging only until the end of March, the year of which) Tj ET
+BT /F1 9 Tf 50 83 Td (the source does not state.) Tj ET
+BT /F1 6.5 Tf 50 25 Td (RC-2026-0001 - brd-RC-2026-0001 v1 - draft - page 2 of 5 - sha256:dcc1677704aa9a6f426dd3bb6ee88a052065e7eedc54bee715a5b424c2effab3) Tj ET
+q 0.85 g BT /F2 60 Tf 0.7071 0.7071 -0.7071 0.7071 150 250 Tm (DRAFT) Tj ET Q
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R /Annots [] >>
+endobj
+10 0 obj
+<< /Length 3457 >>
+stream
+BT /F2 9 Tf 50 812 Td (AI and security for Globex - draft) Tj ET
+BT /F1 9 Tf 50 772 Td () Tj ET
+BT /F1 9 Tf 50 759 Td () Tj ET
+BT /F1 9 Tf 50 746 Td () Tj ET
+BT /F1 9 Tf 50 733 Td (Criticality   Not set \(no source states it\)) Tj ET
+BT /F1 9 Tf 50 720 Td () Tj ET
+BT /F1 9 Tf 50 707 Td (Why) Tj ET
+BT /F1 9 Tf 50 694 Td () Tj ET
+BT /F1 9 Tf 50 681 Td (1. The customer states the Pune setting and its end date. [E4]) Tj ET
+BT /F1 9 Tf 50 668 Td () Tj ET
+BT /F1 9 Tf 50 655 Td (Therefore: The source names no year for the end of March, so the requirement repeats the source) Tj ET
+BT /F1 9 Tf 50 642 Td (wording and the year is left as an open item and not guessed.) Tj ET
+BT /F1 9 Tf 50 629 Td () Tj ET
+BT /F1 9 Tf 50 616 Td (Checks) Tj ET
+BT /F1 9 Tf 50 603 Td () Tj ET
+BT /F1 9 Tf 50 590 Td (- Not verified against a live system) Tj ET
+BT /F1 9 Tf 50 577 Td () Tj ET
+BT /F1 9 Tf 50 564 Td (Marks) Tj ET
+BT /F1 9 Tf 50 551 Td () Tj ET
+BT /F1 9 Tf 50 538 Td (- ! Unconfirmed basis: FR-04 'keep DevAssist in Pune on logging only' rests on the Pune exception) Tj ET
+BT /F1 9 Tf 50 525 Td (from RC-2026-0098, but group case RC-2026-0142 blocks Restricted data and nobody has said which) Tj ET
+BT /F1 9 Tf 50 512 Td (applies \(T4-n6\).) Tj ET
+BT /F1 9 Tf 50 499 Td () Tj ET
+BT /F2 11 Tf 50 486 Td (FR-05: Allow plugin for one team) Tj ET
+BT /F1 9 Tf 50 473 Td () Tj ET
+BT /F1 9 Tf 50 460 Td (The solution shall allow the Codeloom Workspace plugin for one team and keep it blocked for everyone) Tj ET
+BT /F1 9 Tf 50 447 Td (else.) Tj ET
+BT /F1 9 Tf 50 434 Td () Tj ET
+BT /F1 9 Tf 50 421 Td () Tj ET
+BT /F1 9 Tf 50 408 Td () Tj ET
+BT /F1 9 Tf 50 395 Td (Criticality   Not set \(no source states it\)) Tj ET
+BT /F1 9 Tf 50 382 Td () Tj ET
+BT /F1 9 Tf 50 369 Td (Why) Tj ET
+BT /F1 9 Tf 50 356 Td () Tj ET
+BT /F1 9 Tf 50 343 Td (1. The customer asks for the plugin to be allowed for one team and kept blocked for everyone else.) Tj ET
+BT /F1 9 Tf 50 330 Td ([E5]) Tj ET
+BT /F1 9 Tf 50 317 Td (2. The plugin is currently blocked, which is the state the customer wants changed for one team only.) Tj ET
+BT /F1 9 Tf 50 304 Td ([E5]) Tj ET
+BT /F1 9 Tf 50 291 Td () Tj ET
+BT /F1 9 Tf 50 278 Td (Therefore: The request is for a team-scoped exception to an existing block, so the plugin must be) Tj ET
+BT /F1 9 Tf 50 265 Td (usable by that team and remain blocked for all other users.) Tj ET
+BT /F1 9 Tf 50 252 Td () Tj ET
+BT /F1 9 Tf 50 239 Td (Checks) Tj ET
+BT /F1 9 Tf 50 226 Td () Tj ET
+BT /F1 9 Tf 50 213 Td (- Not verified against a live system) Tj ET
+BT /F1 9 Tf 50 200 Td () Tj ET
+BT /F1 9 Tf 50 187 Td (Marks) Tj ET
+BT /F1 9 Tf 50 174 Td () Tj ET
+BT /F1 9 Tf 50 161 Td (- ! Ambiguous: FR-05 'allow the Codeloom Workspace plugin for one team' does not say which team, and) Tj ET
+BT /F1 9 Tf 50 148 Td (the Globex sanctioning prerequisite \(T5-n3\) is not captured.) Tj ET
+BT /F1 9 Tf 50 135 Td () Tj ET
+BT /F2 11 Tf 50 122 Td (FR-06: Weekly GenAI summary content) Tj ET
+BT /F1 9 Tf 50 109 Td () Tj ET
+BT /F1 9 Tf 50 96 Td (The solution shall produce a weekly summary report showing which GenAI tools people use, how many) Tj ET
+BT /F1 9 Tf 50 83 Td (blocks occurred, and the top ten users by blocks in each department.) Tj ET
+BT /F1 6.5 Tf 50 25 Td (RC-2026-0001 - brd-RC-2026-0001 v1 - draft - page 3 of 5 - sha256:dcc1677704aa9a6f426dd3bb6ee88a052065e7eedc54bee715a5b424c2effab3) Tj ET
+q 0.85 g BT /F2 60 Tf 0.7071 0.7071 -0.7071 0.7071 150 250 Tm (DRAFT) Tj ET Q
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 12 0 R /Annots [] >>
+endobj
+12 0 obj
+<< /Length 3631 >>
+stream
+BT /F2 9 Tf 50 812 Td (AI and security for Globex - draft) Tj ET
+BT /F1 9 Tf 50 772 Td () Tj ET
+BT /F1 9 Tf 50 759 Td () Tj ET
+BT /F1 9 Tf 50 746 Td () Tj ET
+BT /F1 9 Tf 50 733 Td (Criticality   Not set \(no source states it\)) Tj ET
+BT /F1 9 Tf 50 720 Td () Tj ET
+BT /F1 9 Tf 50 707 Td (Why) Tj ET
+BT /F1 9 Tf 50 694 Td () Tj ET
+BT /F1 9 Tf 50 681 Td (1. The requester asks for a weekly summary with tool usage, block counts and the top ten users by) Tj ET
+BT /F1 9 Tf 50 668 Td (blocks per department. [E6]) Tj ET
+BT /F1 9 Tf 50 655 Td () Tj ET
+BT /F1 9 Tf 50 642 Td (Checks) Tj ET
+BT /F1 9 Tf 50 629 Td () Tj ET
+BT /F1 9 Tf 50 616 Td (- Not verified against a live system) Tj ET
+BT /F1 9 Tf 50 603 Td () Tj ET
+BT /F2 11 Tf 50 590 Td (FR-07: Weekly summary recipients) Tj ET
+BT /F1 9 Tf 50 577 Td () Tj ET
+BT /F1 9 Tf 50 564 Td (The solution shall send the weekly summary to the requester and to the DPO, Katrin Vogel.) Tj ET
+BT /F1 9 Tf 50 551 Td () Tj ET
+BT /F1 9 Tf 50 538 Td () Tj ET
+BT /F1 9 Tf 50 525 Td () Tj ET
+BT /F1 9 Tf 50 512 Td (Audience   The requester and the DPO, Katrin Vogel) Tj ET
+BT /F1 9 Tf 50 499 Td (Criticality   Not set \(no source states it\)) Tj ET
+BT /F1 9 Tf 50 486 Td () Tj ET
+BT /F1 9 Tf 50 473 Td (Why) Tj ET
+BT /F1 9 Tf 50 460 Td () Tj ET
+BT /F1 9 Tf 50 447 Td (1. The requester asks for the weekly summary for themselves. [E6]) Tj ET
+BT /F1 9 Tf 50 434 Td (2. The summary is to go to the requester and to the DPO, Katrin Vogel. [E7]) Tj ET
+BT /F1 9 Tf 50 421 Td () Tj ET
+BT /F1 9 Tf 50 408 Td (Therefore: The two statements together give the recipients of the weekly summary: the requester and) Tj ET
+BT /F1 9 Tf 50 395 Td (Katrin Vogel.) Tj ET
+BT /F1 9 Tf 50 382 Td () Tj ET
+BT /F1 9 Tf 50 369 Td (Checks) Tj ET
+BT /F1 9 Tf 50 356 Td () Tj ET
+BT /F1 9 Tf 50 343 Td (- Not verified against a live system) Tj ET
+BT /F1 9 Tf 50 330 Td () Tj ET
+BT /F2 12 Tf 50 317 Td (Open questions) Tj ET
+BT /F1 9 Tf 50 304 Td () Tj ET
+BT /F1 9 Tf 50 291 Td (Question   Raised) Tj ET
+BT /F1 9 Tf 50 278 Td () Tj ET
+BT /F1 9 Tf 50 265 Td (Q1   For the HR team only, please start with a warning instead of a block for the first month, then) Tj ET
+BT /F1 9 Tf 50 252 Td (switch to blocking.   email_globex_2026-11-26.md, line 12 [E3]) Tj ET
+BT /F1 9 Tf 50 239 Td (Q2   Someone needs to say which one applies to DevAssist in Pune.   internal_note_2026-11-25.md,) Tj ET
+BT /F1 9 Tf 50 226 Td (Internal note: Globex follow-up \(Northwind Cyber only\), line 8 [E8]) Tj ET
+BT /F1 9 Tf 50 213 Td (Q3   Can you allow it for that one team and keep it blocked for everyone else?) Tj ET
+BT /F1 9 Tf 50 200 Td (call_notes_globex_2026-11-24.md, Globex follow-up call: GenAI data protection after the pilot start) Tj ET
+BT /F1 9 Tf 50 187 Td (> What Globex wants next, line 28 [E5]) Tj ET
+BT /F1 9 Tf 50 174 Td (Q4   Globex would have to sanction it on their side first.   internal_note_2026-11-25.md, Internal) Tj ET
+BT /F1 9 Tf 50 161 Td (note: Globex follow-up \(Northwind Cyber only\), line 8 [E8]) Tj ET
+BT /F1 9 Tf 50 148 Td () Tj ET
+BT /F2 12 Tf 50 135 Td (Notes from the checks) Tj ET
+BT /F1 9 Tf 50 122 Td () Tj ET
+BT /F1 9 Tf 50 109 Td (- Topic T1 has neither a requirement nor an open question.) Tj ET
+BT /F1 9 Tf 50 96 Td (- Topic T2 has neither a requirement nor an open question.) Tj ET
+BT /F1 9 Tf 50 83 Td (- Topic T6 has neither a requirement nor an open question.) Tj ET
+BT /F1 6.5 Tf 50 25 Td (RC-2026-0001 - brd-RC-2026-0001 v1 - draft - page 4 of 5 - sha256:dcc1677704aa9a6f426dd3bb6ee88a052065e7eedc54bee715a5b424c2effab3) Tj ET
+q 0.85 g BT /F2 60 Tf 0.7071 0.7071 -0.7071 0.7071 150 250 Tm (DRAFT) Tj ET Q
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 14 0 R /Annots [15 0 R 16 0 R 17 0 R 18 0 R 19 0 R 20 0 R 21 0 R 22 0 R 23 0 R] >>
+endobj
+14 0 obj
+<< /Length 2980 >>
+stream
+BT /F2 9 Tf 50 812 Td (AI and security for Globex - draft) Tj ET
+BT /F1 9 Tf 50 772 Td (- FR-01 'block ... for all users' conflicts with FR-03 'show a warning instead of a block' for the) Tj ET
+BT /F1 9 Tf 50 759 Td (HR team in the first month.) Tj ET
+BT /F1 9 Tf 50 746 Td () Tj ET
+BT /F2 12 Tf 50 733 Td (Evidence and sources) Tj ET
+BT /F1 9 Tf 50 720 Td () Tj ET
+BT /F1 9 Tf 50 707 Td (Ref   Where   Quote) Tj ET
+BT /F1 9 Tf 50 694 Td () Tj ET
+BT /F1 9 Tf 50 681 Td (E1   call_notes_globex_2026-11-24.md, Globex follow-up call: GenAI data protection after the pilot) Tj ET
+BT /F1 9 Tf 50 668 Td (start > What Globex wants next, line 20   "I want pastes of card numbers into public GenAI chat) Tj ET
+BT /F1 9 Tf 50 655 Td (tools blocked for everyone") Tj ET
+BT /F1 9 Tf 50 642 Td (E2   email_globex_2026-11-26.md, line 10   "Paste blocking must also cover the Microsoft Teams) Tj ET
+BT /F1 9 Tf 50 629 Td (desktop app, not only browsers.") Tj ET
+BT /F1 9 Tf 50 616 Td (E3   email_globex_2026-11-26.md, line 12   "For the HR team only, please start with a warning) Tj ET
+BT /F1 9 Tf 50 603 Td (instead of a block for the first month, then switch to blocking.") Tj ET
+BT /F1 9 Tf 50 590 Td (E4   call_notes_globex_2026-11-24.md, Globex follow-up call: GenAI data protection after the pilot) Tj ET
+BT /F1 9 Tf 50 577 Td (start > What Globex wants next, line 24   "For Pune, DevAssist stays on logging only until the end) Tj ET
+BT /F1 9 Tf 50 564 Td (of March.") Tj ET
+BT /F1 9 Tf 50 551 Td (E5   call_notes_globex_2026-11-24.md, Globex follow-up call: GenAI data protection after the pilot) Tj ET
+BT /F1 9 Tf 50 538 Td (start > What Globex wants next, line 28   "Can you allow it for that one team and keep it blocked) Tj ET
+BT /F1 9 Tf 50 525 Td (for everyone else?") Tj ET
+BT /F1 9 Tf 50 512 Td (E6   call_notes_globex_2026-11-24.md, Globex follow-up call: GenAI data protection after the pilot) Tj ET
+BT /F1 9 Tf 50 499 Td (start > Reporting, line 36   "I want a weekly summary for me: which GenAI tools people use, how many) Tj ET
+BT /F1 9 Tf 50 486 Td (blocks, and the top ten users by blocks in each department.") Tj ET
+BT /F1 9 Tf 50 473 Td (E7   email_globex_2026-11-26.md, line 16   "the weekly summary should go to me and to our DPO,) Tj ET
+BT /F1 9 Tf 50 460 Td (Katrin Vogel.") Tj ET
+BT /F1 9 Tf 50 447 Td (E8   internal_note_2026-11-25.md, Internal note: Globex follow-up \(Northwind Cyber only\), line 8) Tj ET
+BT /F1 9 Tf 50 434 Td ("Someone needs to say which one applies to DevAssist in Pune.") Tj ET
+BT /F1 9 Tf 50 421 Td (E9   call_notes_globex_2026-11-24.md, Globex follow-up call: GenAI data protection after the pilot) Tj ET
+BT /F1 9 Tf 50 408 Td (start > Dates, line 38   "The board review is on 31 March 2027.") Tj ET
+BT /F1 6.5 Tf 50 25 Td (RC-2026-0001 - brd-RC-2026-0001 v1 - draft - page 5 of 5 - sha256:dcc1677704aa9a6f426dd3bb6ee88a052065e7eedc54bee715a5b424c2effab3) Tj ET
+q 0.85 g BT /F2 60 Tf 0.7071 0.7071 -0.7071 0.7071 150 250 Tm (DRAFT) Tj ET Q
+endstream
+endobj
+15 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 679 70 690] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0001/parts/part_b7ad6dd7_e1_0006) >> >>
+endobj
+16 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 640 70 651] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0001/parts/part_5ba4fe0c_e1_0004) >> >>
+endobj
+17 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 614 70 625] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0001/parts/part_5ba4fe0c_e1_0005) >> >>
+endobj
+18 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 588 70 599] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0001/parts/part_b7ad6dd7_e1_0007) >> >>
+endobj
+19 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 549 70 560] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0001/parts/part_b7ad6dd7_e1_0009) >> >>
+endobj
+20 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 510 70 521] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0001/parts/part_b7ad6dd7_e1_0012) >> >>
+endobj
+21 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 471 70 482] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0001/parts/part_5ba4fe0c_e1_0007) >> >>
+endobj
+22 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 445 70 456] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0001/parts/part_1ee86ece_e1_0003) >> >>
+endobj
+23 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 419 70 430] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0001/parts/part_b7ad6dd7_e1_0013) >> >>
+endobj
+xref
+0 24
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000141 00000 n 
+0000000238 00000 n 
+0000000340 00000 n 
+0000000487 00000 n 
+0000004086 00000 n 
+0000004233 00000 n 
+0000007376 00000 n 
+0000007524 00000 n 
+0000011034 00000 n 
+0000011183 00000 n 
+0000014867 00000 n 
+0000015078 00000 n 
+0000018111 00000 n 
+0000018271 00000 n 
+0000018431 00000 n 
+0000018591 00000 n 
+0000018751 00000 n 
+0000018911 00000 n 
+0000019071 00000 n 
+0000019231 00000 n 
+0000019391 00000 n 
+trailer
+<< /Size 24 /Root 1 0 R >>
+startxref
+19551
+%%EOF

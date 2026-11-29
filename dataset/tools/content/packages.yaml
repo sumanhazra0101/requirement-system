@@ -1,0 +1,90 @@
+# The package headers (ingestion-layer-spec.md section 3). The generator writes each as <folder>/package.json, with
+# every size_bytes taken from the file. Package 1 is the spec's hop 1 submission (section 7), with its six files.
+cases/RC-2026-0142/package-1:
+  package_id: pkg-2026-10-15-0007
+  case_id: RC-2026-0142
+  source: upload
+  submitted_by: u-1042
+  submitted_at: "2026-10-15T09:12:44Z"
+  consent: {recording_consent: true, external_model_allowed: true}
+  classification: internal
+  metadata:
+    account: {account_id: crm-acc-00731, company: Globex, industry: Financial services, region: EMEA}
+    case_type: customer_requirements
+    product_area: GenAI DLP
+    participants:
+    - {name: Priya Nair, email: priya.n@globex.example, org: Globex, side: customer, role: CISO, source: calendar}
+    - {name: Daniel Ortiz, email: daniel.ortiz@northwind.example, org: Northwind Cyber, side: internal, role: Director of Product, source: calendar}
+  files:
+  - {file_name: prd_v0.3.md, declared_type: text/markdown, source_uri: "drive://GenAI-DLP/prd_v0.3.md", author: u-1042, created_at: "2026-10-02T11:00:00Z"}
+  - {file_name: CP-17_v4.pdf, declared_type: application/pdf, source_uri: "drive://GRC/policies/CP-17_v4.pdf"}
+  - file_name: call_globex_2026-10-14.mp3
+    declared_type: audio/mpeg
+    created_at: "2026-10-14T16:00:00Z"
+    meeting: {meeting_id: mtg-2026-10-14-globex, series_id: series-globex-genai-dlp, sequence: 1,
+              title: "Globex x Northwind: GenAI DLP requirements", scheduled_at: "2026-10-14T16:00:00Z",
+              platform: zoom, participants: [priya.n@globex.example, daniel.ortiz@northwind.example]}
+  - {file_name: mockup_policy_editor.png, declared_type: image/png}
+  - {file_name: slack_proj-genai-dlp.json, declared_type: application/json, source_uri: "slack://C04PROJGENAI"}
+  - {file_name: pricing_calc.xlsm, declared_type: application/vnd.ms-excel.sheet.macroEnabled.12}
+cases/RC-2026-0142/package-2:  # arrives while round 1 waits for review (master section 4.6)
+  package_id: pkg-2026-10-21-0003
+  case_id: RC-2026-0142
+  source: upload
+  submitted_by: u-1042
+  submitted_at: "2026-10-21T07:45:00Z"
+  consent: {recording_consent: false, external_model_allowed: true}
+  classification: internal
+  metadata:
+    account: {account_id: crm-acc-00731, company: Globex, industry: Financial services, region: EMEA}
+    case_type: customer_requirements
+    product_area: GenAI DLP
+    participants:
+    - {name: Priya Nair, email: priya.n@globex.example, org: Globex, side: customer, role: CISO, source: form}
+  files:
+  - {file_name: email_thread_globex_2026-10-20.eml, declared_type: message/rfc822, source_uri: "email://20261020154200.7731@mail.globex.example", author: priya.n@globex.example, created_at: "2026-10-20T15:42:00Z"}
+  - {file_name: sizing_inventory_v1.xlsx, declared_type: application/vnd.openxmlformats-officedocument.spreadsheetml.sheet, author: hannah.fischer@globex.example, created_at: "2026-10-19T12:00:00Z"}
+  - {file_name: prd_v0.4.md, declared_type: text/markdown, source_uri: "drive://GenAI-DLP/prd_v0.4.md", author: u-1042, created_at: "2026-10-20T16:30:00Z"}
+cases/RC-2026-0098/package-1:  # the earlier case for the Pune entity: call 14 July, PRD 21 July, submitted 22 July, approved 2026-08-20
+  package_id: pkg-2026-07-22-0002
+  case_id: RC-2026-0098
+  source: upload
+  submitted_by: u-1042
+  submitted_at: "2026-07-22T09:40:00Z"
+  consent: {recording_consent: false, external_model_allowed: true}
+  classification: internal
+  metadata:
+    account: {account_id: crm-acc-00412, company: Globex Technology & Operations India Pvt Ltd, industry: Financial services, region: APAC}
+    case_type: customer_requirements
+    product_area: GenAI DLP
+    participants:
+    - {name: Arjun Mehta, email: arjun.mehta@globex.example, org: Globex Technology & Operations India, side: customer, role: Site leader, source: crm}
+  files:
+  - {file_name: call_notes_2026-07-14.md, declared_type: text/markdown, author: u-1042, created_at: "2026-07-14T09:00:00Z"}
+  - {file_name: prd_v1.md, declared_type: text/markdown, author: u-1042, created_at: "2026-07-21T15:00:00Z"}
+unseen/pkg-new:  # a new package: no package ID and no case ID, so ingestion allocates both
+  source: upload
+  submitted_by: u-1042
+  submitted_at: "2026-11-03T14:05:00Z"
+  consent: {recording_consent: false, external_model_allowed: true}
+  classification: internal
+  metadata:
+    account: {account_id: crm-acc-01187, company: Halden Logistics, industry: Transport and logistics, region: EMEA}
+    case_type: customer_requirements
+    product_area: GenAI DLP
+  files:
+  - {file_name: meeting_note_halden_2026-11-03.docx, declared_type: application/vnd.openxmlformats-officedocument.wordprocessingml.document, author: u-1042, created_at: "2026-11-03T13:30:00Z"}
+unseen/pkg-globex-followup:  # a follow-up from an existing customer: no package or case ID; each statement has a check in internal context
+  source: upload
+  submitted_by: u-1042
+  submitted_at: "2026-11-26T05:00:00Z"
+  consent: {recording_consent: false, external_model_allowed: true}
+  classification: internal
+  metadata:
+    account: {account_id: crm-acc-00731, company: Globex, industry: Financial services, region: EMEA}
+    case_type: customer_requirements
+    product_area: GenAI DLP
+  files:
+  - {file_name: call_notes_globex_2026-11-24.md, author: u-1042, created_at: "2026-11-24T11:00:00Z", declared_type: text/markdown}
+  - {file_name: email_globex_2026-11-26.md, author: u-1042, created_at: "2026-11-26T03:42:00Z", declared_type: text/markdown}
+  - {file_name: internal_note_2026-11-25.md, author: u-1042, created_at: "2026-11-25T08:00:00Z", declared_type: text/markdown}

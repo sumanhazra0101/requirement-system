@@ -1,0 +1,36 @@
+# Need catalogue and agent directory: which agent handles which need (context-layer-spec.md)
+id: needs@1.0.0
+catalogue:
+  - {need: system_state, description: "Names something in a live system whose current state decides whether the statement is right", copied_inputs: [entity_id]}
+  - {need: prior_decision, description: "Refers to something decided before that must be found and checked", copied_inputs: [reference]}
+  - {need: unknown_term, description: "Uses a term that is not in the brief's known terms (the configured glossary plus terms approved in earlier cases), so its meaning here is unclear", copied_inputs: [term]}
+  - {need: external_fact, description: "Makes a claim about a standard, regulation, vendor or product outside the company", copied_inputs: [term]}
+  - {need: confirmation, description: "Only a person can decide it: scope, priority, or a security choice", copied_inputs: []}
+directory:
+  - need: system_state
+    handled_by: live_system_verifier
+    copied_inputs: [entity_id]
+    question_template: "Check {entity_id}. For each evidence statement, say whether the live record supports it, contradicts it, does not address it, or is not related."
+    evidence_limits: {max_parts: 4}
+    tools: [live_system.read, case.search]
+  - need: prior_decision
+    handled_by: precedent
+    copied_inputs: [reference]
+    question_template: "Find the earlier decision this statement refers to, and say whether it matches the evidence statements."
+    evidence_limits: {max_parts: 4}
+    tools: [past_data.search, case.search, knowledge.search]  # earlier decisions, and the product knowledge base
+  - need: unknown_term
+    handled_by: external_research
+    copied_inputs: [term]
+    question_template: "What does '{term}' mean in this case? Answer only from sources you cite."
+    evidence_limits: {max_parts: 4}
+    tools: [case.search, public_sources.search, public_sources.fetch]
+  - need: external_fact
+    handled_by: external_research
+    copied_inputs: [term]  # the name the research agent's plan reads (it also handles unknown_term)
+    question_template: "Check this claim about {term}. Answer only from sources you cite."
+    evidence_limits: {max_parts: 4}
+    tools: [case.search, public_sources.search, public_sources.fetch]
+  - need: confirmation
+    handled_by: null   # never an agent task: becomes an open question for the review
+    copied_inputs: []

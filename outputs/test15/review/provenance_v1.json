@@ -1,0 +1,477 @@
+{
+  "case_id": "test15",
+  "version": 1,
+  "requirements": {
+    "FR-01": {
+      "topic_ids": [
+        "T2"
+      ],
+      "task_ids": [],
+      "part_ids": [
+        "part_760be1dd_e1_0009"
+      ],
+      "policy_ids": [],
+      "feedback_ids": []
+    },
+    "FR-02": {
+      "topic_ids": [
+        "T2"
+      ],
+      "task_ids": [],
+      "part_ids": [
+        "part_760be1dd_e1_0023"
+      ],
+      "policy_ids": [],
+      "feedback_ids": []
+    },
+    "FR-03": {
+      "topic_ids": [
+        "T2"
+      ],
+      "task_ids": [],
+      "part_ids": [
+        "part_760be1dd_e1_0024"
+      ],
+      "policy_ids": [],
+      "feedback_ids": []
+    },
+    "FR-04": {
+      "topic_ids": [
+        "T2"
+      ],
+      "task_ids": [],
+      "part_ids": [
+        "part_760be1dd_e1_0025"
+      ],
+      "policy_ids": [],
+      "feedback_ids": []
+    },
+    "FR-05": {
+      "topic_ids": [
+        "T2"
+      ],
+      "task_ids": [],
+      "part_ids": [
+        "part_760be1dd_e1_0030"
+      ],
+      "policy_ids": [],
+      "feedback_ids": []
+    },
+    "FR-06": {
+      "topic_ids": [
+        "T2"
+      ],
+      "task_ids": [],
+      "part_ids": [
+        "part_760be1dd_e1_0036"
+      ],
+      "policy_ids": [],
+      "feedback_ids": []
+    },
+    "FR-07": {
+      "topic_ids": [
+        "T2"
+      ],
+      "task_ids": [],
+      "part_ids": [
+        "part_760be1dd_e1_0057"
+      ],
+      "policy_ids": [],
+      "feedback_ids": []
+    },
+    "FR-08": {
+      "topic_ids": [
+        "T3"
+      ],
+      "task_ids": [
+        "task-test15-past-0001"
+      ],
+      "part_ids": [
+        "part_760be1dd_e1_0013"
+      ],
+      "policy_ids": [],
+      "feedback_ids": []
+    },
+    "FR-09": {
+      "topic_ids": [
+        "T3"
+      ],
+      "task_ids": [
+        "task-test15-past-0001"
+      ],
+      "part_ids": [
+        "part_760be1dd_e1_0014",
+        "part_760be1dd_e1_0057"
+      ],
+      "policy_ids": [],
+      "feedback_ids": []
+    },
+    "FR-10": {
+      "topic_ids": [
+        "T3"
+      ],
+      "task_ids": [],
+      "part_ids": [
+        "part_760be1dd_e1_0015",
+        "part_760be1dd_e1_0054"
+      ],
+      "policy_ids": [],
+      "feedback_ids": []
+    },
+    "FR-11": {
+      "topic_ids": [
+        "T3"
+      ],
+      "task_ids": [
+        "task-test15-past-0001"
+      ],
+      "part_ids": [
+        "part_760be1dd_e1_0016"
+      ],
+      "policy_ids": [],
+      "feedback_ids": []
+    },
+    "FR-12": {
+      "topic_ids": [
+        "T3"
+      ],
+      "task_ids": [],
+      "part_ids": [
+        "part_760be1dd_e1_0017"
+      ],
+      "policy_ids": [],
+      "feedback_ids": []
+    },
+    "FR-13": {
+      "topic_ids": [
+        "T3"
+      ],
+      "task_ids": [],
+      "part_ids": [
+        "part_760be1dd_e1_0018",
+        "part_760be1dd_e1_0029"
+      ],
+      "policy_ids": [],
+      "feedback_ids": []
+    },
+    "FR-14": {
+      "topic_ids": [
+        "T3"
+      ],
+      "task_ids": [],
+      "part_ids": [
+        "part_760be1dd_e1_0039"
+      ],
+      "policy_ids": [],
+      "feedback_ids": []
+    },
+    "FR-15": {
+      "topic_ids": [
+        "T4"
+      ],
+      "task_ids": [],
+      "part_ids": [
+        "part_760be1dd_e1_0019"
+      ],
+      "policy_ids": [],
+      "feedback_ids": []
+    },
+    "FR-16": {
+      "topic_ids": [
+        "T4"
+      ],
+      "task_ids": [],
+      "part_ids": [
+        "part_760be1dd_e1_0007",
+        "part_760be1dd_e1_0020"
+      ],
+      "policy_ids": [],
+      "feedback_ids": []
+    },
+    "FR-17": {
+      "topic_ids": [
+        "T4"
+      ],
+      "task_ids": [],
+      "part_ids": [
+        "part_760be1dd_e1_0045"
+      ],
+      "policy_ids": [],
+      "feedback_ids": []
+    },
+    "FR-18": {
+      "topic_ids": [
+        "T4"
+      ],
+      "task_ids": [],
+      "part_ids": [
+        "part_760be1dd_e1_0053"
+      ],
+      "policy_ids": [],
+      "feedback_ids": []
+    },
+    "FR-19": {
+      "topic_ids": [
+        "T5"
+      ],
+      "task_ids": [],
+      "part_ids": [
+        "part_760be1dd_e1_0011"
+      ],
+      "policy_ids": [],
+      "feedback_ids": []
+    },
+    "FR-20": {
+      "topic_ids": [
+        "T5"
+      ],
+      "task_ids": [],
+      "part_ids": [
+        "part_760be1dd_e1_0012"
+      ],
+      "policy_ids": [],
+      "feedback_ids": []
+    },
+    "FR-21": {
+      "topic_ids": [
+        "T5"
+      ],
+      "task_ids": [],
+      "part_ids": [
+        "part_760be1dd_e1_0027"
+      ],
+      "policy_ids": [],
+      "feedback_ids": []
+    },
+    "FR-22": {
+      "topic_ids": [
+        "T5"
+      ],
+      "task_ids": [],
+      "part_ids": [
+        "part_760be1dd_e1_0028",
+        "part_760be1dd_e1_0027"
+      ],
+      "policy_ids": [],
+      "feedback_ids": []
+    },
+    "FR-23": {
+      "topic_ids": [
+        "T6"
+      ],
+      "task_ids": [],
+      "part_ids": [
+        "part_760be1dd_e1_0010"
+      ],
+      "policy_ids": [],
+      "feedback_ids": []
+    },
+    "FR-24": {
+      "topic_ids": [
+        "T6"
+      ],
+      "task_ids": [
+        "task-test15-research-0002"
+      ],
+      "part_ids": [
+        "part_760be1dd_e1_0021"
+      ],
+      "policy_ids": [],
+      "feedback_ids": []
+    },
+    "FR-25": {
+      "topic_ids": [
+        "T6"
+      ],
+      "task_ids": [],
+      "part_ids": [
+        "part_760be1dd_e1_0022"
+      ],
+      "policy_ids": [],
+      "feedback_ids": []
+    },
+    "FR-26": {
+      "topic_ids": [
+        "T6"
+      ],
+      "task_ids": [],
+      "part_ids": [
+        "part_760be1dd_e1_0054"
+      ],
+      "policy_ids": [],
+      "feedback_ids": []
+    },
+    "FR-27": {
+      "topic_ids": [
+        "T6"
+      ],
+      "task_ids": [],
+      "part_ids": [
+        "part_760be1dd_e1_0054"
+      ],
+      "policy_ids": [],
+      "feedback_ids": []
+    },
+    "FR-28": {
+      "topic_ids": [
+        "T6"
+      ],
+      "task_ids": [],
+      "part_ids": [
+        "part_760be1dd_e1_0056",
+        "part_760be1dd_e1_0022"
+      ],
+      "policy_ids": [],
+      "feedback_ids": []
+    },
+    "FR-29": {
+      "topic_ids": [
+        "T8"
+      ],
+      "task_ids": [],
+      "part_ids": [
+        "part_760be1dd_e1_0033"
+      ],
+      "policy_ids": [],
+      "feedback_ids": []
+    },
+    "FR-30": {
+      "topic_ids": [
+        "T8"
+      ],
+      "task_ids": [],
+      "part_ids": [
+        "part_760be1dd_e1_0042"
+      ],
+      "policy_ids": [],
+      "feedback_ids": []
+    },
+    "FR-31": {
+      "topic_ids": [
+        "T8"
+      ],
+      "task_ids": [],
+      "part_ids": [
+        "part_760be1dd_e1_0043"
+      ],
+      "policy_ids": [],
+      "feedback_ids": []
+    },
+    "FR-32": {
+      "topic_ids": [
+        "T9"
+      ],
+      "task_ids": [],
+      "part_ids": [
+        "part_760be1dd_e1_0044"
+      ],
+      "policy_ids": [],
+      "feedback_ids": []
+    },
+    "FR-33": {
+      "topic_ids": [
+        "T9"
+      ],
+      "task_ids": [],
+      "part_ids": [
+        "part_760be1dd_e1_0046"
+      ],
+      "policy_ids": [],
+      "feedback_ids": []
+    },
+    "FR-34": {
+      "topic_ids": [
+        "T9"
+      ],
+      "task_ids": [],
+      "part_ids": [
+        "part_760be1dd_e1_0047"
+      ],
+      "policy_ids": [],
+      "feedback_ids": []
+    },
+    "NFR-01": {
+      "topic_ids": [
+        "T3"
+      ],
+      "task_ids": [],
+      "part_ids": [
+        "part_760be1dd_e1_0035"
+      ],
+      "policy_ids": [],
+      "feedback_ids": []
+    },
+    "NFR-04": {
+      "topic_ids": [
+        "T4"
+      ],
+      "task_ids": [],
+      "part_ids": [
+        "part_760be1dd_e1_0040"
+      ],
+      "policy_ids": [],
+      "feedback_ids": []
+    },
+    "NFR-05": {
+      "topic_ids": [
+        "T4"
+      ],
+      "task_ids": [],
+      "part_ids": [
+        "part_760be1dd_e1_0040"
+      ],
+      "policy_ids": [],
+      "feedback_ids": []
+    }
+  },
+  "open_questions": {
+    "T2-n1": {
+      "topic_ids": [
+        "T2"
+      ],
+      "part_ids": [
+        "part_760be1dd_e1_0025"
+      ]
+    },
+    "T2-n2": {
+      "topic_ids": [
+        "T2"
+      ],
+      "part_ids": [
+        "part_760be1dd_e1_0048"
+      ]
+    },
+    "T2-n3": {
+      "topic_ids": [
+        "T2"
+      ],
+      "part_ids": [
+        "part_760be1dd_e1_0052"
+      ]
+    },
+    "T3-n3": {
+      "topic_ids": [
+        "T3"
+      ],
+      "part_ids": [
+        "part_760be1dd_e1_0026"
+      ]
+    },
+    "T7-n1": {
+      "topic_ids": [
+        "T7"
+      ],
+      "part_ids": [
+        "part_760be1dd_e1_0049"
+      ]
+    },
+    "T7-n2": {
+      "topic_ids": [
+        "T7"
+      ],
+      "part_ids": [
+        "part_760be1dd_e1_0050"
+      ]
+    }
+  }
+}

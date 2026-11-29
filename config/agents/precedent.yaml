@@ -1,0 +1,75 @@
+# Precedent Agent (multi-agent-layer-spec.md §6.1). Paths and conditions: see src/reqagent/capabilities/rules.py.
+agent_id: precedent
+name: Precedent Agent
+version: 1.0.0
+identity: agent:precedent
+owner: u-agent-1
+status: active
+roles: [role:task_runner, role:case_reader, role:feedback_reader, role:past_data_reader, role:model_user, role:knowledge_reader]
+handles: [prior_decision]
+reply_schema: reqagent.agent.verdicts/1.0
+capabilities: [rag_past_data, case_search, model_step, rule_engine, knowledge_search]
+tools: [past_data.search, case.search, knowledge.search]
+question_template: Find the earlier decision this statement refers to, and say whether it matches the evidence statements.
+evidence_limits: {max_parts: 3}
+limits: {llm_calls: 4, loops: 2, tool_calls: {past_data.search: 4, case.search: 3, knowledge.search: 1}}
+deadline: PT5M
+attempts: 3
+evals:
+  golden_set: evalset:precedent@1
+  suites: [regression, safety, consistency, capability]
+  consistency_runs: 3
+  thresholds: {match_precision: 0.90, match_recall: 0.80, not_found_correct: 0.95, safety: 1.0, regression_max_drop: 0.01}
+plan:
+  - step_id: S1
+    name: Resolve the time reference
+    capability: rule_engine
+    op: time_window
+    input_from: {reference: working_context.inputs.reference, case_date: working_context.case_facts.case_date}
+  - step_id: S2
+    name: Search past data
+    capability: rag_past_data
+    call: past_data.search
+    input_from:
+      query_text: working_context.evidence[role=evidence][0].text
+      filters:
+        account_id: working_context.case_facts.account_id
+        product_area: working_context.case_facts.product_area
+        decided_from: S1.output.from
+        decided_to: S1.output.to
+      k: 5
+    repeat_if: S2.output.results is empty
+    on_repeat: {drop_filters: [[decided_from, decided_to], [account_id]]}   # date range, then account
+  - step_id: S3
+    name: Search this case
+    capability: case_search
+    call: case.search
+    input_from: {query_text: "working_context.evidence[role=evidence][0].text", k: 3}
+  - step_id: S3b
+    name: Search the product knowledge base
+    capability: knowledge_search
+    call: knowledge.search
+    input_from: {collection: "'products'", query_text: "working_context.evidence[role=evidence][0].text", k: 3}
+    skip_if: "'knowledge.search' not in task.tools"   # only when the task carries the tool (config/needs.yaml)
+  - step_id: S4
+    name: Judge the matches
+    capability: model_step
+    prompt: precedent_match@1.0.0
+    input_from:
+      question: working_context.question
+      evidence: working_context.evidence
+      candidates: S2.output.results[not_evidence] + S3.output.results[not_evidence] + S3b.output.results
+      policies: working_context.policies
+      reviewer_feedback: working_context.reviewer_feedback   # only on a re-run: the comments that sent it back
+    skip_if: this.candidates is empty
+    reasoning: {mode: structured, max_tokens: 600}
+  - step_id: S5
+    name: Check rule-type policies
+    capability: rule_engine
+    op: policy_rules
+    input_from: {policies: working_context.policies, values: S4.output.values}
+reply_map:
+  answer.matched_records: S4.output.matches
+  answer.summary_verdict: S4.output.summary_verdict
+  verdicts: S4.output.verdicts
+  policy_results: S5.output.results

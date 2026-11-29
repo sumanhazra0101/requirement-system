@@ -1,0 +1,11 @@
+{
+  "case_id": "RC-2026-0142",
+  "classification": "internal",
+  "consent_recording": true,
+  "consent_external_model": true,
+  "account_id": "crm-acc-00731",
+  "product_area": "GenAI DLP",
+  "calendar_event": { "file": "call_globex_2026-10-14.mp3", "event_id": "cal-evt-88213" },
+  "files": ["prd_v0.3.md", "CP-17_v4.pdf", "call_globex_2026-10-14.mp3",
+            "mockup_policy_editor.png", "slack_proj-genai-dlp.json", "pricing_calc.xlsm"]
+}

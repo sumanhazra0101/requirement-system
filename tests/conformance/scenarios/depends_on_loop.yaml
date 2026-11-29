@@ -1,0 +1,10 @@
+# The context layer returns two tasks that wait for each other: refused at step 3 (architecture-overview.md §4.4).
+case_id: RC-2026-0142
+trace_id: tr-4f1c2a9e
+packages: [pkg-2026-10-15-0007]
+rounds:
+  - context:
+      tasks:
+        - {task_id: task-RC-2026-0142-live-0001, topic_id: T4, need_id: T4-n1, agent: live_system_verifier, depends_on: [task-RC-2026-0142-research-0001]}
+        - {task_id: task-RC-2026-0142-research-0001, topic_id: T7, need_id: T7-n1, agent: external_research, depends_on: [task-RC-2026-0142-live-0001]}
+    review: {decision: approved}

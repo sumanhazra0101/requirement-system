@@ -1,0 +1,361 @@
+{
+  "DLP-482": {
+    "key": "DLP-482",
+    "fields": {
+      "summary": "Block file uploads containing source code to unsanctioned GenAI tools",
+      "status": {
+        "name": "In progress"
+      },
+      "description": "Scope: file uploads to GenAI tools from managed browsers. Out of scope: text pasted into prompts.",
+      "components": [
+        {
+          "name": "browser-extension"
+        }
+      ],
+      "assignee_role": "engineering",
+      "links": [],
+      "updated": "2026-10-12T16:40:00.000+0000",
+      "reporter_email": "dev.lead@northwind.example",
+      "created": "2026-09-08T09:20:00.000+0000",
+      "priority": {
+        "name": "High"
+      },
+      "reporter": {
+        "displayName": "Ines Carvalho"
+      },
+      "fixVersions": [
+        {
+          "name": "Browser extension 3.4"
+        }
+      ],
+      "comment": {
+        "comments": [
+          {
+            "author": {
+              "displayName": "Ines Carvalho"
+            },
+            "created": "2026-09-24T10:05:00.000+0000",
+            "body": "Starting with the Prisma Browser extension on Edge and Chrome. Upload rule uses the source code data profile."
+          },
+          {
+            "author": {
+              "displayName": "Raj Patel"
+            },
+            "created": "2026-10-02T14:31:00.000+0000",
+            "body": "Lab: ChatGPT web and Gemini uploads blocked on Edge. Claude web missed one zipped repo; the zip was password protected, so the encrypted-file rule applies."
+          },
+          {
+            "author": {
+              "displayName": "Ines Carvalho"
+            },
+            "created": "2026-10-12T16:40:00.000+0000",
+            "body": "PR in review. Pasted prompts are a different path (Prisma Browser or inline inspection) and stay out of this ticket."
+          }
+        ],
+        "total": 3
+      }
+    }
+  },
+  "DLP-491": {
+    "key": "DLP-491",
+    "fields": {
+      "summary": "Fail-closed actions for latency, size and errors",
+      "status": {
+        "name": "In review"
+      },
+      "description": "Set the max-latency, max-size and inspection-error actions to block for Restricted data profiles, and turn on Log Files Not Scanned so failed inspections raise incidents.",
+      "components": [
+        {
+          "name": "policy-pack"
+        }
+      ],
+      "assignee_role": "engineering",
+      "links": [],
+      "updated": "2026-10-09T15:12:00.000+0000",
+      "created": "2026-09-29T08:45:00.000+0000",
+      "priority": {
+        "name": "Highest"
+      },
+      "reporter": {
+        "displayName": "Leo Martins"
+      },
+      "fixVersions": [
+        {
+          "name": "Policy pack 4.2"
+        }
+      ],
+      "comment": {
+        "comments": [
+          {
+            "author": {
+              "displayName": "Leo Martins"
+            },
+            "created": "2026-09-29T08:45:00.000+0000",
+            "body": "All three actions default to allow. Raised after the 650 KB paste test went through uninspected."
+          },
+          {
+            "author": {
+              "displayName": "Ines Carvalho"
+            },
+            "created": "2026-10-09T15:12:00.000+0000",
+            "body": "Done in the demo tenant. Needs a pilot test for the latency trade-off before it goes to the customer tenant."
+          }
+        ],
+        "total": 2
+      }
+    }
+  },
+  "DLP-495": {
+    "key": "DLP-495",
+    "fields": {
+      "summary": "Prisma Browser install on vendor laptops",
+      "status": {
+        "name": "To do"
+      },
+      "description": "Install guide and access policy for contractors on unmanaged vendor laptops: Prisma Browser without device management, access to customer systems only through it.",
+      "components": [
+        {
+          "name": "browser"
+        }
+      ],
+      "assignee_role": "engineering",
+      "links": [],
+      "updated": "2026-10-06T11:30:00.000+0000",
+      "created": "2026-10-06T11:30:00.000+0000",
+      "priority": {
+        "name": "Medium"
+      },
+      "reporter": {
+        "displayName": "Leo Martins"
+      },
+      "fixVersions": [],
+      "comment": {
+        "comments": [
+          {
+            "author": {
+              "displayName": "Leo Martins"
+            },
+            "created": "2026-10-06T11:30:00.000+0000",
+            "body": "Blocked on the customer's vendor approval. Draft guide is in the shared drive."
+          }
+        ],
+        "total": 1
+      }
+    }
+  },
+  "DLP-503": {
+    "key": "DLP-503",
+    "fields": {
+      "summary": "Block notification text per user group",
+      "status": {
+        "name": "In progress"
+      },
+      "description": "Notification wording for block and warn events per user group (employees, contractors, developers), in German and English. Prisma Browser only; NGFW and Prisma Access show no custom DLP block page.",
+      "components": [
+        {
+          "name": "browser"
+        }
+      ],
+      "assignee_role": "engineering",
+      "links": [],
+      "updated": "2026-10-13T13:48:00.000+0000",
+      "created": "2026-10-07T09:10:00.000+0000",
+      "priority": {
+        "name": "Medium"
+      },
+      "reporter": {
+        "displayName": "Ines Carvalho"
+      },
+      "fixVersions": [
+        {
+          "name": "Policy pack 4.2"
+        }
+      ],
+      "comment": {
+        "comments": [
+          {
+            "author": {
+              "displayName": "Ines Carvalho"
+            },
+            "created": "2026-10-13T13:48:00.000+0000",
+            "body": "First draft of the English texts done. German texts waiting for the customer's works council wording."
+          }
+        ],
+        "total": 1
+      }
+    }
+  },
+  "DLP-509": {
+    "key": "DLP-509",
+    "fields": {
+      "summary": "SIEM forwarding of block events",
+      "status": {
+        "name": "Done"
+      },
+      "description": "Forward block, warn and failed-inspection events from the demo tenant to the SIEM via the log forwarding profile, with user IDs pseudonymised.",
+      "components": [
+        {
+          "name": "logging"
+        }
+      ],
+      "assignee_role": "engineering",
+      "links": [],
+      "updated": "2026-10-02T17:05:00.000+0000",
+      "resolution": {
+        "name": "Done"
+      },
+      "created": "2026-09-15T10:00:00.000+0000",
+      "priority": {
+        "name": "Medium"
+      },
+      "reporter": {
+        "displayName": "Raj Patel"
+      },
+      "fixVersions": [
+        {
+          "name": "Policy pack 4.1"
+        }
+      ],
+      "comment": {
+        "comments": [
+          {
+            "author": {
+              "displayName": "Raj Patel"
+            },
+            "created": "2026-10-02T17:05:00.000+0000",
+            "body": "Verified in the demo SIEM: block and warn events arrive within a minute. Snippets are not forwarded."
+          }
+        ],
+        "total": 1
+      }
+    }
+  },
+  "DLP-512": {
+    "key": "DLP-512",
+    "fields": {
+      "summary": "OCR language coverage note",
+      "status": {
+        "name": "Done"
+      },
+      "description": "Document what the OCR in Enterprise DLP reads: English and Japanese text only, up to 15 images per file. Add the gap for German screenshots to the customer gap list.",
+      "components": [
+        {
+          "name": "docs"
+        }
+      ],
+      "assignee_role": "engineering",
+      "links": [],
+      "updated": "2026-10-08T12:20:00.000+0000",
+      "resolution": {
+        "name": "Done"
+      },
+      "created": "2026-10-05T08:30:00.000+0000",
+      "priority": {
+        "name": "Low"
+      },
+      "reporter": {
+        "displayName": "Raj Patel"
+      },
+      "fixVersions": [
+        {
+          "name": "Policy pack 4.1"
+        }
+      ],
+      "comment": {
+        "comments": [
+          {
+            "author": {
+              "displayName": "Raj Patel"
+            },
+            "created": "2026-10-08T12:20:00.000+0000",
+            "body": "Note published. German bank statement screenshot not detected in the lab, as expected."
+          }
+        ],
+        "total": 1
+      }
+    }
+  },
+  "DLP-517": {
+    "key": "DLP-517",
+    "fields": {
+      "summary": "Evaluate blocking for coding-assistant plugins",
+      "status": {
+        "name": "Open"
+      },
+      "description": "Assess endpoint and proxy controls, to evaluate blocking for coding-assistant plugins: IDE extensions that send repository-wide context to an assistant service.",
+      "components": [
+        {
+          "name": "endpoint-agent"
+        }
+      ],
+      "assignee_role": "engineering",
+      "links": [],
+      "updated": "2026-10-13T11:05:00.000+0000",
+      "created": "2026-09-30T14:00:00.000+0000",
+      "priority": {
+        "name": "High"
+      },
+      "reporter": {
+        "displayName": "Daniel Ortiz"
+      },
+      "fixVersions": [],
+      "comment": {
+        "comments": [
+          {
+            "author": {
+              "displayName": "Daniel Ortiz"
+            },
+            "created": "2026-09-30T14:00:00.000+0000",
+            "body": "Several customers report editor extensions that send whole repositories to an assistant service. Can we tell them apart from GitHub Copilot and block them?"
+          },
+          {
+            "author": {
+              "displayName": "Ines Carvalho"
+            },
+            "created": "2026-10-13T11:05:00.000+0000",
+            "body": "Status for the account teams: DLP-517 is open, to evaluate blocking for coding-assistant plugins. No decision yet. Need the extensions' endpoints first; the supported apps table only covers GitHub Copilot, for non-file inspection."
+          }
+        ],
+        "total": 2
+      }
+    }
+  },
+  "DLP-544": {
+    "key": "DLP-544",
+    "fields": {
+      "summary": "Clipboard rules with data profiles in Prisma Browser",
+      "status": {
+        "name": "To do"
+      },
+      "description": "Let a clipboard (paste) rule in Prisma Browser apply a data profile, so a paste is blocked only when it matches. Out of scope: typing.",
+      "components": [
+        {
+          "name": "browser"
+        }
+      ],
+      "assignee_role": "engineering",
+      "links": [],
+      "updated": "2026-10-28T09:12:00.000+0000",
+      "created": "2026-10-27T15:40:00.000+0000",
+      "priority": {
+        "name": "Medium"
+      },
+      "reporter": {
+        "displayName": "Leo Martins"
+      },
+      "fixVersions": [],
+      "comment": {
+        "comments": [
+          {
+            "author": {
+              "displayName": "Leo Martins"
+            },
+            "created": "2026-10-28T09:12:00.000+0000",
+            "body": "Asked by a logistics customer for dispatch staff on shared PCs."
+          }
+        ],
+        "total": 1
+      }
+    }
+  }
+}

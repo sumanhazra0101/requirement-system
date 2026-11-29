@@ -1,0 +1,468 @@
+{
+  "case_id": "RC-2026-0142",
+  "version": 3,
+  "requirements": {
+    "FR-01": {
+      "topic_ids": [
+        "T1"
+      ],
+      "task_ids": [
+        "task-RC-2026-0142-research-0001"
+      ],
+      "part_ids": [
+        "part_2878e5f4_e1_0010",
+        "part_2878e5f4_e1_0012",
+        "part_2878e5f4_e1_0020",
+        "part_2878e5f4_e1_0021",
+        "part_2878e5f4_e1_0029",
+        "part_2878e5f4_e1_0039",
+        "part_2878e5f4_e1_0099",
+        "part_2878e5f4_e1_0155",
+        "part_760be1dd_e1_0033",
+        "part_760be1dd_e1_0035",
+        "part_01832a2b_e1_0223",
+        "part_01832a2b_e1_0276",
+        "part_01832a2b_e1_0317",
+        "part_01832a2b_e1_0354",
+        "part_01832a2b_e1_0374",
+        "part_01832a2b_e1_0376",
+        "part_01832a2b_e1_0387"
+      ],
+      "policy_ids": [],
+      "feedback_ids": []
+    },
+    "FR-02": {
+      "topic_ids": [
+        "T2"
+      ],
+      "task_ids": [],
+      "part_ids": [
+        "part_2878e5f4_e1_0024",
+        "part_2878e5f4_e1_0124"
+      ],
+      "policy_ids": [],
+      "feedback_ids": []
+    },
+    "FR-03": {
+      "topic_ids": [
+        "T3"
+      ],
+      "task_ids": [
+        "task-RC-2026-0142-research-0003"
+      ],
+      "part_ids": [
+        "part_2878e5f4_e1_0027",
+        "part_2878e5f4_e1_0129",
+        "part_2878e5f4_e1_0026"
+      ],
+      "policy_ids": [],
+      "feedback_ids": []
+    },
+    "FR-05": {
+      "topic_ids": [
+        "T5"
+      ],
+      "task_ids": [
+        "task-RC-2026-0142-research-0004"
+      ],
+      "part_ids": [
+        "part_2878e5f4_e1_0045",
+        "part_2878e5f4_e1_0003",
+        "part_2878e5f4_e1_0004",
+        "part_2878e5f4_e1_0031",
+        "part_2878e5f4_e1_0033",
+        "part_2878e5f4_e1_0034",
+        "part_2878e5f4_e1_0041",
+        "part_2878e5f4_e1_0042",
+        "part_2878e5f4_e1_0044",
+        "part_2878e5f4_e1_0048",
+        "part_2878e5f4_e1_0049",
+        "part_2878e5f4_e1_0050",
+        "part_2878e5f4_e1_0051",
+        "part_2878e5f4_e1_0052",
+        "part_2878e5f4_e1_0058",
+        "part_2878e5f4_e1_0059",
+        "part_2878e5f4_e1_0065",
+        "part_2878e5f4_e1_0069",
+        "part_2878e5f4_e1_0071",
+        "part_2878e5f4_e1_0077",
+        "part_2878e5f4_e1_0082",
+        "part_2878e5f4_e1_0083",
+        "part_2878e5f4_e1_0085",
+        "part_2878e5f4_e1_0087",
+        "part_2878e5f4_e1_0094",
+        "part_2878e5f4_e1_0095",
+        "part_2878e5f4_e1_0102",
+        "part_2878e5f4_e1_0103",
+        "part_2878e5f4_e1_0104",
+        "part_2878e5f4_e1_0105",
+        "part_2878e5f4_e1_0106",
+        "part_2878e5f4_e1_0113",
+        "part_2878e5f4_e1_0114",
+        "part_2878e5f4_e1_0115",
+        "part_2878e5f4_e1_0121",
+        "part_2878e5f4_e1_0123",
+        "part_2878e5f4_e1_0130",
+        "part_2878e5f4_e1_0135",
+        "part_2878e5f4_e1_0141",
+        "part_2878e5f4_e1_0145",
+        "part_2878e5f4_e1_0147",
+        "part_2878e5f4_e1_0148",
+        "part_2878e5f4_e1_0149",
+        "part_2878e5f4_e1_0150",
+        "part_2878e5f4_e1_0163",
+        "part_760be1dd_e1_0020",
+        "part_760be1dd_e1_0040",
+        "part_760be1dd_e1_0041",
+        "part_760be1dd_e1_0045",
+        "part_760be1dd_e1_0049",
+        "part_760be1dd_e1_0051",
+        "part_760be1dd_e1_0053",
+        "part_7ac117c1_e1_0003",
+        "part_01832a2b_e1_0179",
+        "part_01832a2b_e1_0229",
+        "part_01832a2b_e1_0230",
+        "part_01832a2b_e1_0231",
+        "part_01832a2b_e1_0243",
+        "part_01832a2b_e1_0256",
+        "part_01832a2b_e1_0257",
+        "part_01832a2b_e1_0259",
+        "part_01832a2b_e1_0264",
+        "part_01832a2b_e1_0266",
+        "part_01832a2b_e1_0268",
+        "part_01832a2b_e1_0280",
+        "part_01832a2b_e1_0287",
+        "part_01832a2b_e1_0289",
+        "part_01832a2b_e1_0294",
+        "part_01832a2b_e1_0295",
+        "part_01832a2b_e1_0297",
+        "part_01832a2b_e1_0298",
+        "part_01832a2b_e1_0308",
+        "part_01832a2b_e1_0346",
+        "part_01832a2b_e1_0348",
+        "part_01832a2b_e1_0356",
+        "part_01832a2b_e1_0357",
+        "part_01832a2b_e1_0358",
+        "part_01832a2b_e1_0364",
+        "part_01832a2b_e1_0365",
+        "part_01832a2b_e1_0377"
+      ],
+      "policy_ids": [],
+      "feedback_ids": []
+    },
+    "FR-06": {
+      "topic_ids": [
+        "T6"
+      ],
+      "task_ids": [],
+      "part_ids": [
+        "part_2878e5f4_e1_0047",
+        "part_01832a2b_e1_0203"
+      ],
+      "policy_ids": [],
+      "feedback_ids": []
+    },
+    "FR-07": {
+      "topic_ids": [
+        "T7"
+      ],
+      "task_ids": [
+        "task-RC-2026-0142-research-0006"
+      ],
+      "part_ids": [
+        "part_2878e5f4_e1_0053"
+      ],
+      "policy_ids": [],
+      "feedback_ids": []
+    },
+    "FR-08": {
+      "topic_ids": [
+        "T8"
+      ],
+      "task_ids": [
+        "task-RC-2026-0142-research-0007"
+      ],
+      "part_ids": [
+        "part_2878e5f4_e1_0054",
+        "part_01832a2b_e1_0226"
+      ],
+      "policy_ids": [],
+      "feedback_ids": []
+    },
+    "FR-09": {
+      "topic_ids": [
+        "T9"
+      ],
+      "task_ids": [
+        "task-RC-2026-0142-past-0001"
+      ],
+      "part_ids": [
+        "part_2878e5f4_e1_0057"
+      ],
+      "policy_ids": [],
+      "feedback_ids": [
+        "fb-r1-02"
+      ]
+    },
+    "FR-10": {
+      "topic_ids": [
+        "T10"
+      ],
+      "task_ids": [
+        "task-RC-2026-0142-research-0008"
+      ],
+      "part_ids": [
+        "part_2878e5f4_e1_0151"
+      ],
+      "policy_ids": [],
+      "feedback_ids": []
+    },
+    "FR-11": {
+      "topic_ids": [
+        "T11"
+      ],
+      "task_ids": [
+        "task-RC-2026-0142-research-0009"
+      ],
+      "part_ids": [
+        "part_760be1dd_e1_0001"
+      ],
+      "policy_ids": [],
+      "feedback_ids": []
+    },
+    "FR-12": {
+      "topic_ids": [
+        "T12"
+      ],
+      "task_ids": [
+        "task-RC-2026-0142-research-0010"
+      ],
+      "part_ids": [
+        "part_760be1dd_e1_0005",
+        "part_2878e5f4_e1_0014",
+        "part_760be1dd_e1_0004"
+      ],
+      "policy_ids": [],
+      "feedback_ids": []
+    },
+    "FR-13": {
+      "topic_ids": [
+        "T13"
+      ],
+      "task_ids": [
+        "task-RC-2026-0142-live-0008",
+        "task-RC-2026-0142-live-0001",
+        "task-RC-2026-0142-live-0005"
+      ],
+      "part_ids": [
+        "part_760be1dd_e1_0014",
+        "part_760be1dd_e1_0057",
+        "part_01832a2b_e1_0031",
+        "part_01832a2b_e1_0094",
+        "part_01832a2b_e1_0142",
+        "part_2878e5f4_e1_0038",
+        "part_01832a2b_e1_0002",
+        "part_01832a2b_e1_0034",
+        "part_01832a2b_e1_0061",
+        "part_01832a2b_e1_0074",
+        "part_01832a2b_e1_0107",
+        "part_01832a2b_e1_0134",
+        "part_01832a2b_e1_0149",
+        "part_01832a2b_e1_0188",
+        "part_01832a2b_e1_0236",
+        "part_01832a2b_e1_0249",
+        "part_01832a2b_e1_0261",
+        "part_01832a2b_e1_0302",
+        "part_01832a2b_e1_0353",
+        "part_01832a2b_e1_0373",
+        "fb-r2-01"
+      ],
+      "policy_ids": [],
+      "feedback_ids": [
+        "fb-r2-01"
+      ]
+    },
+    "FR-14": {
+      "topic_ids": [
+        "T14"
+      ],
+      "task_ids": [
+        "task-RC-2026-0142-research-0011"
+      ],
+      "part_ids": [
+        "part_760be1dd_e1_0027"
+      ],
+      "policy_ids": [],
+      "feedback_ids": []
+    },
+    "FR-16": {
+      "topic_ids": [
+        "T16"
+      ],
+      "task_ids": [
+        "task-RC-2026-0142-research-0012"
+      ],
+      "part_ids": [
+        "part_7ac117c1_e1_0005"
+      ],
+      "policy_ids": [],
+      "feedback_ids": []
+    },
+    "FR-17": {
+      "topic_ids": [
+        "T17"
+      ],
+      "task_ids": [
+        "task-RC-2026-0142-research-0013"
+      ],
+      "part_ids": [
+        "part_7ac117c1_e1_0007",
+        "part_2878e5f4_e1_0028"
+      ],
+      "policy_ids": [],
+      "feedback_ids": []
+    },
+    "FR-19": {
+      "topic_ids": [
+        "T19"
+      ],
+      "task_ids": [
+        "task-RC-2026-0142-live-0002"
+      ],
+      "part_ids": [
+        "part_01832a2b_e1_0202",
+        "part_01832a2b_e1_0019",
+        "part_01832a2b_e1_0033",
+        "part_01832a2b_e1_0047",
+        "part_01832a2b_e1_0060",
+        "part_01832a2b_e1_0091",
+        "part_01832a2b_e1_0106",
+        "part_01832a2b_e1_0120",
+        "part_01832a2b_e1_0133",
+        "part_01832a2b_e1_0167",
+        "part_01832a2b_e1_0187",
+        "part_01832a2b_e1_0220",
+        "part_01832a2b_e1_0260",
+        "part_01832a2b_e1_0334",
+        "part_01832a2b_e1_0372"
+      ],
+      "policy_ids": [],
+      "feedback_ids": []
+    },
+    "FR-20": {
+      "topic_ids": [
+        "T20"
+      ],
+      "task_ids": [
+        "task-RC-2026-0142-research-0014"
+      ],
+      "part_ids": [
+        "part_01832a2b_e1_0207"
+      ],
+      "policy_ids": [],
+      "feedback_ids": []
+    },
+    "FR-21": {
+      "topic_ids": [
+        "T21"
+      ],
+      "task_ids": [
+        "task-RC-2026-0142-live-0003"
+      ],
+      "part_ids": [
+        "part_01832a2b_e1_0244"
+      ],
+      "policy_ids": [],
+      "feedback_ids": []
+    },
+    "FR-22": {
+      "topic_ids": [
+        "T22"
+      ],
+      "task_ids": [
+        "task-RC-2026-0142-research-0015"
+      ],
+      "part_ids": [
+        "part_01832a2b_e1_0247"
+      ],
+      "policy_ids": [],
+      "feedback_ids": []
+    },
+    "FR-23": {
+      "topic_ids": [
+        "T23"
+      ],
+      "task_ids": [],
+      "part_ids": [
+        "part_01832a2b_e1_0306"
+      ],
+      "policy_ids": [],
+      "feedback_ids": []
+    },
+    "FR-24": {
+      "topic_ids": [
+        "T24"
+      ],
+      "task_ids": [
+        "task-RC-2026-0142-research-0016"
+      ],
+      "part_ids": [
+        "part_01832a2b_e1_0336"
+      ],
+      "policy_ids": [],
+      "feedback_ids": []
+    },
+    "FR-25": {
+      "topic_ids": [
+        "T25"
+      ],
+      "task_ids": [
+        "task-RC-2026-0142-research-0017"
+      ],
+      "part_ids": [
+        "part_01832a2b_e1_0349"
+      ],
+      "policy_ids": [],
+      "feedback_ids": []
+    },
+    "FR-26": {
+      "topic_ids": [
+        "T15"
+      ],
+      "task_ids": [],
+      "part_ids": [
+        "part_760be1dd_e1_0048"
+      ],
+      "policy_ids": [],
+      "feedback_ids": [
+        "fb-r1-01"
+      ]
+    }
+  },
+  "open_questions": {
+    "T4-n1": {
+      "topic_ids": [
+        "T4"
+      ],
+      "part_ids": [
+        "part_2878e5f4_e1_0030"
+      ]
+    },
+    "T15-n1": {
+      "topic_ids": [
+        "T15"
+      ],
+      "part_ids": [
+        "part_760be1dd_e1_0048"
+      ]
+    },
+    "T18-n1": {
+      "topic_ids": [
+        "T18"
+      ],
+      "part_ids": [
+        "part_01832a2b_e1_0192"
+      ]
+    }
+  }
+}

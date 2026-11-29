@@ -1,0 +1,15 @@
+# The unseen package's meeting note (dataset/unseen/pkg-new/): a different customer and a different ask, to show the
+# run works on new input. The company and the people are fictional.
+file: meeting_note_halden_2026-11-03.docx
+created: "2026-11-03T13:30:00Z"   # file metadata, as in the package header
+title: "Meeting note: Halden Logistics, clipboard controls for GenAI tools"
+author: Leo Martins
+body:
+- "Date: 3 November 2026. Attendees: Omar Haddad (IT security manager, Halden Logistics), Leo Martins (solutions engineer, Northwind Cyber)."
+- heading: Summary
+- "Halden wants to stop dispatch staff pasting shipment manifests and customer addresses into public GenAI chat tools. About 450 dispatch staff share Windows PCs on three sites."
+- "Omar asked whether the clipboard control in Prisma Browser can block a paste only when the pasted text holds customer addresses, and allow other pastes. He said warning pages would be ignored on the dispatch floor, so it must block."
+- "Halden already logs web traffic through its proxy. Omar wants the block events in their existing log tool, but has not said which one."
+- heading: Actions
+- "Leo to check whether ticket DLP-544 (clipboard rules with data profiles) covers address detection on paste."
+- "Omar to send the list of GenAI tools seen in the proxy logs last month."

@@ -1,0 +1,10 @@
+# context-layer-spec.md (agent_task policies[])
+policy_id: POL-SEC-017
+version: "4"
+kind: security
+title: Restricted data and unapproved AI services
+statement: Restricted data must be blocked from reaching unapproved AI services. Logging alone is not sufficient.
+scope: {case_types: ["*"], product_areas: [GenAI DLP], regions: ["*"]}
+check: {type: text}
+owner: grc
+effective_from: 2026-01-01

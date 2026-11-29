@@ -1,0 +1,26 @@
+# Limits for loops, attempts and calls (architecture-overview.md §4.7, proposed values) and thresholds (plan GAP-013)
+case: {review_rounds: 3, parallel_runs: 5, model_calls: 400, tool_calls: 600}
+round: {tasks: 30}
+task:
+  attempts: 3
+  deadline_minutes: {precedent: 5, live_system_verifier: 5, external_research: 15, policy: 10}
+review: {reminder_days: 1, escalate_days: 3, escalate_to: requirement_owner}
+agent:
+  loops: {precedent: 2, live_system_verifier: 1, external_research: 1, policy: 1}
+  model_calls: {precedent: 4, live_system_verifier: 3, external_research: 8, policy: 1}
+  tool_calls_per_tool: 3   # default per tool per task; an agent's definition can set lower
+tool: {timeout_seconds: 20, retries: 2}
+thresholds:
+  context_run_deadline_minutes: 15
+  consolidation_deadline_minutes: 30
+  context_update_deadline_minutes: 10
+  image_megapixels: 40
+  zip_ratio: 100
+  chars_per_kb: {text: 900, pdf: 400}
+  injection_cutoff: 0.90
+  low_confidence: 0.60
+  search_max_results: 8
+  search_max_tokens: 6000
+  calls_per_second_per_system: 5
+  backoff_seconds: [1, 2, 4]
+  hold_timeout_hours: 24

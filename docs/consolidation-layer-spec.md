@@ -289,13 +289,13 @@ The DLP-517 record (`task-RC-2026-0142-live-0002`) is an example value; its full
 
 ### K2 Requirement drafter
 
-A model step ([multi-agent layer spec](multi-agent-layer-spec.md), section 4.3), template `requirement_draft@1.0.0`, reasoning mode `structured` (800 tokens), **one call per topic** that has results. Topics that are only open questions are not drafted; they go to the review as open questions.
+A model step ([multi-agent layer spec](multi-agent-layer-spec.md), section 4.3), template `requirement_draft@1.1.0`, reasoning mode `structured` (800 tokens), **one call per topic** that has results. Topics that are only open questions are not drafted; they go to the review as open questions.
 
 **Input** for T4: the topic, its results with their sources, the policies in scope, any reviewer decisions about it (none in round 1), and the requirement types.
 
 ```json
 {
-  "prompt": "requirement_draft@1.0.0",
+  "prompt": "requirement_draft@1.1.0",
   "topic": {
     "topic_id": "T4",
     "label": "DLP-482 scope",
@@ -375,7 +375,9 @@ A model step ([multi-agent layer spec](multi-agent-layer-spec.md), section 4.3),
 }
 ```
 
-**What it does:** writes one requirement per distinct need in the topic. For each, it gives the statement, the BRD and ERD fields it can support from sources, structured fields (for the rule-type policy checks), acceptance criteria where the sources state the expected behaviour, and the rationale (architecture overview, section 3.1). It leaves `estimate` empty, and sets `criticality` only when a source states it ("a must"), otherwise empty.
+**What it does:** first sorts the topic's statements. A **requirement** is something the solution must do, show or satisfy: one testable sentence ("The solution shall …"), with statements that ask for the same behaviour merged. A statement that only frames the work is returned as a **context note** instead (`context_notes`: `section` scope, out_of_scope, constraint, dependency or background; its `part_id`; the item's words in `quote`, which code checks are copied word for word from one of the topic's items). For each requirement it gives the statement, a short title, the BRD and ERD fields it can support from sources, structured fields (for the rule-type policy checks), one to three acceptance criteria, and the rationale (architecture overview, section 3.1). `acceptance_source` says where the criteria come from: `stated` when a source states the expected behaviour, `proposed` when they are drawn from the requirement's own evidence (the ERD marks them "proposed from the evidence, to confirm with the requirement owner"). It leaves `estimate` empty, and sets `criticality` only when a source states it ("a must"), otherwise empty. The BRD lists the context notes in their own sections (Background, Scope, Out of scope, Constraints, Dependencies) before the requirements, each with its evidence reference.
+
+*Since template 1.1.0. The model is shown the evidence trail as `evidence_trail` and each requirement's `reasoning_steps` as `evidence_notes`; the code keeps the names used in this spec (see `gateways/evidence_trail.py`).*
 
 **Output** for T4, checked by M4 (reasoning refs, quotes, links):
 
@@ -2060,7 +2062,7 @@ For round 2: FR-07 (edit), FR-09 (re-run of live-0002), and T11 with amendments 
 
 ```json
 {
-  "prompt": "requirement_draft@1.0.0",
+  "prompt": "requirement_draft@1.1.0",
   "topic_id": "T9",
   "previous": {
     "req_id": "FR-07",

@@ -1,0 +1,19 @@
+flowchart LR
+    subgraph MS["AI step"]
+        direction LR
+        M1["Build prompt"] --> M2["Call through<br/>model gateway"] --> M3["Parse"] --> M4["Validate"]
+        M4 -.->|"invalid: once"| M5["Repair"] -.-> M2
+    end
+    subgraph RAG["Search: past data · case · knowledge base"]
+        direction LR
+        R1["Build query"] --> R2["Keyword search"] & R3["Meaning search"]
+        R2 & R3 --> R4["Merge"] --> R5["Filter"] --> R6["Re-rank"] --> R7["Pack"]
+    end
+    subgraph LIVE["Live system read"]
+        direction LR
+        T1["Find the tool"] --> T2["Build arguments"] --> T3["Tool gateway"] --> T4["Connector"] --> T5["Normalise"] --> T6["Safety check"] --> T7["Snapshot"]
+    end
+    subgraph WEB["Web research"]
+        direction LR
+        W1["Search request"] --> W2["Search"] --> W3["Allow-list filter"] --> W4["Fetch"] --> W5["Extract text"] --> W6["Safety check"] --> W7["Store page"]
+    end

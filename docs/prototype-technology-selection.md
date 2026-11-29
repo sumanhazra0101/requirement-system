@@ -10,7 +10,7 @@
 | FOSS first | Every component is OSI-licensed open source, except the LLM API. Exceptions are marked |
 | DSPy for every prompt | Every model step (M1–M5) is a DSPy module with a typed signature |
 | Small memory footprint | Only small local models; heavy ones load only while their step runs |
-| One persistence layer | **PostgreSQL** holds every record, memory, index (keyword and vector), checkpoint and queue. Large files (audio, PDFs, rendered documents) stay on disk, named by SHA-256, with their metadata in Postgres. No SQLite anywhere |
+| One persistence layer | **PostgreSQL** holds every record, memory, index (keyword and vector), checkpoint and queue. Files (audio, PDFs, rendered documents) go to an **S3 object store** (LocalStack), with their metadata in Postgres. No SQLite anywhere |
 | One backend process | One Python backend (FastAPI + LangGraph); Postgres, the OpenTelemetry Collector and Jaeger run in Docker (one compose file); a React UI served by Vite in development |
 | Frameworks where they earn their place | **LangGraph as a library only** for the orchestrator (no LangGraph Server, Studio or LangSmith), **OpenTelemetry** to collect and show every trace, **LangChain** only for integrations it still maintains. Every prompt stays in DSPy, so a step is never prompted or traced two ways |
 
@@ -26,6 +26,7 @@ Licences, versions and dates were checked against primary sources (GitHub LICENS
 | Local model runtime (embeddings only) | **Ollama** | MIT | 0.40.19 | Installed (0.5.7, upgrade). Serves the embedding model; no LLM runs locally |
 | Containers | **Docker Compose** on Docker Desktop (installed) or Colima (MIT) | Docker Desktop: proprietary (free for this use); Colima: MIT | Desktop 28.4 | One `docker-compose.yml` runs Postgres, the OpenTelemetry Collector and Jaeger, about 0.6 GB together; the current Docker VM size (about 4.8 GB) is enough |
 | Database | **PostgreSQL 18** with **pgvector**, image `pgvector/pgvector:0.8.7-pg18` | PostgreSQL | 18.7 / 0.8.7 | 18 rather than 19: 19 was released on 2026-11-19, 10 days ago. pgvector supports both. The machine's installed PostgreSQL 14 is not used and isn't running |
+| Object store (S3 API) | **LocalStack 3.0**, community edition, S3 only (`localstack/localstack:3.0`, the user's choice), used through **boto3** | Apache-2.0 (LocalStack 3.0 community) / Apache-2.0 (boto3) | 3.0.2 | Free, no account or token (checked: it reports `edition: community`). **It keeps no data across restarts** (checked: objects were gone after a restart; persistence is a paid feature), so its start-up hook recreates the buckets, and the object store checks on start that Postgres doesn't list files the store has lost. About 100 MB. Newer LocalStack versions need an account (since 2026.03); MinIO is archived |
 
 ## 2. LLM: free hosted API
 
@@ -67,7 +68,7 @@ The LLM is the only non-local, non-FOSS component. It is reached only through th
 | Guardrails Service: injection, jailbreak | **deepset/deberta-v3-base-injection** classifier + rules | MIT | — | About 0.7 GB on CPU. `protectai/deberta-v3-base-prompt-injection-v2` (Apache-2.0) is an alternative, but no longer maintained. LLM Guard is archived |
 | Guardrails Service: hidden content | Python checks on PDF and Office structure | — | — | White text, tiny fonts, hidden sheets, speaker notes |
 | Guardrails Service: vision check | Off by default | — | — | Needs a vision model; the image's OCR text goes through the text checks instead |
-| Package store | Local folder, files named by SHA-256, manifest written last | — | — | Same layout as the spec's object store. MinIO is archived; SeaweedFS (Apache-2.0) if an S3 API is ever needed |
+| Package store | S3 bucket `reqagent-packages` on LocalStack, keys exactly as the spec's S3 layout, manifest written last | — | — | Staging, quarantine and the security store are their own buckets |
 | Reject package | Python | — | — | Rejection report |
 
 ## 4. Orchestrator
@@ -163,8 +164,8 @@ The orchestrator is a **LangGraph** graph whose nodes and edges are all code: no
 | Review channel stand-in | The UI's review screen (section 10) | — | Typed feedback, as specified |
 | Scripted reviewer | JSON file replayed by the orchestrator | — | Reproducible sample run |
 | Publisher | Python | — | |
-| Document repository | Local folder per document with a `versions.json` index; files never overwritten | — | Same rules as the spec |
-| Case archive | Local folder, written once, made read-only | — | |
+| Document repository | S3 bucket `reqagent-repository`, with the version index in Postgres; versions never overwritten | — | Same rules as the spec |
+| Case archive | S3 bucket `reqagent-archive`, written once; the store refuses a second write | — | |
 
 ## 9. Observability and evaluation
 
@@ -218,6 +219,7 @@ A **React** single-page app, talking to a **FastAPI** backend over JSON and serv
 | --- | --- | --- |
 | macOS and apps | about 3.0 GB | Always |
 | Docker VM: Postgres 18 with pgvector | about 0.3 GB | Always |
+| Docker VM: LocalStack (S3 only) | about 0.1 GB | Always |
 | Docker VM: OpenTelemetry Collector and Jaeger | about 0.3 GB | Always |
 | Python backend (FastAPI, LangGraph) | about 0.5 GB | Always |
 | React dev server (Vite) and browser tab | about 0.5 GB | While the UI is open |

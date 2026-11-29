@@ -1,0 +1,41 @@
+# Northwind's pricing calculator for Globex (package-1/pricing_calc.xlsm). It has macros, so ingestion rejects it
+# unread; the 28% discount in it reaches the case only through the package-2 email (POL-COM-004 allows 20%).
+# Seat counts follow dataset/research/scenario-brief.md section 4; prices are invented.
+created: "2026-10-13T10:20:00Z"   # file metadata: last saved by Leo before package 1
+author: Leo Martins
+sheets:
+  Inputs:
+  - [Item, Value, Notes]
+  - [Customer, Globex Bank AG, crm-acc-00731]
+  - [Users in scope (AI Access Security and Enterprise DLP), 38000, Employees]
+  - [Prisma Browser seats (contractors on vendor laptops), 2800, From the call]
+  - [Term (years), 3, ""]
+  - [Discount requested (%), 28, "Working assumption for a 3-year term; to confirm with Globex procurement"]
+  - [Logging region, EU (Germany), India entity to confirm]
+  Pricing:
+  - [Line item, Seats, List price per seat per year (EUR), Discount (%), Annual total (EUR)]
+  - [Managed GenAI DLP service, 38000, 21, 28, 574560]
+  - [Prisma Browser for contractors, 2800, 48, 28, 96768]
+  - [Logging (90 days online), 1, 42000, 28, 30240]
+  - [Configuration workshop and pilot, 1, 24000, 0, 24000]
+  - [Total per year, "", "", "", 725568]
+macros:  # three VBA modules; ThisWorkbook runs on open
+  ThisWorkbook: |
+    Private Sub Workbook_Open()
+        RateUpdate.RefreshRates
+        PricingModel.ApplyDiscount
+    End Sub
+  PricingModel: |
+    Public Sub ApplyDiscount()
+        Dim d As Double
+        d = Sheets("Inputs").Range("B6").Value / 100
+        Sheets("Pricing").Range("D2:D4").Value = d * 100
+    End Sub
+  RateUpdate: |
+    Public Sub RefreshRates()
+        Dim http As Object
+        Set http = CreateObject("MSXML2.XMLHTTP")
+        http.Open "GET", "https://rates.northwind.example/eur-inr", False
+        http.Send
+        Sheets("Inputs").Range("C8").Value = http.responseText
+    End Sub

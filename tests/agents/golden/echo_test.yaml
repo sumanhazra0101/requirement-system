@@ -1,0 +1,106 @@
+# Golden set for EchoTestAgent
+- item_id: gs-echo-0001
+  agent: echo_test
+  source: test
+  labelled_by:
+  - u-eval-1
+  - u-eval-2
+  agent_task:
+    task_id: task-RC-2026-0142-past-0001
+    dispatch_id: dsp-RC-2026-0142-01
+    topic_id: T9
+    depends_on: []
+    need: echo_need
+    agent: echo_test
+    inputs:
+      reference: last quarter
+      entity_id: DLP-482
+      question: Echo the earlier decision.
+    evidence:
+    - part_id: part_4be1c09d_e1_0063
+      role: evidence
+      llm_content:
+      - type: text
+        text: '<part id="part_4be1c09d_e1_0063" kind="audio_clip">
+
+          As we agreed last quarter, logging is fine for internal tools.
+
+          </part>'
+    more_evidence:
+      count: 0
+      part_ids: []
+    policies: []
+    tools:
+    - case.search
+    - live_system.read
+    budget:
+      max_evidence_parts: 3
+    reply_schema: reqagent.agent.verdicts/1.0
+  recorded_calls:
+  - call: case_facts
+    input: {}
+    output:
+      account_id: crm-acc-00731
+      product_area: GenAI DLP
+      region: EMEA
+      case_date: '2026-10-15'
+  - call: case.search
+    input:
+      query_text: As we agreed last quarter, logging is fine for internal tools.
+    output:
+      results:
+      - doc_id: pd-RC-2026-0098-DEC-03
+        source_kind: decision
+        text: Logging only is accepted for internal developer tools until Q1 2027.
+        ref: past_data:RC-2026-0098/decisions/DEC-03
+        relevance: 0.9
+      search_record:
+        tool: case.search
+        query: q
+        results: 1
+  - call: model.run
+    input:
+      prompt: precedent_match@1.0.0
+    output:
+      reasoning:
+        steps:
+        - n: 1
+          thought: The decision says "Logging only is accepted".
+          refs:
+          - pd-RC-2026-0098-DEC-03
+        - n: 2
+          thought: It matches the statement.
+          refs:
+          - part_4be1c09d_e1_0063
+          - pd-RC-2026-0098-DEC-03
+        conclusion: part_4be1c09d_e1_0063 supports.
+      matches:
+      - doc_id: pd-RC-2026-0098-DEC-03
+        match: partial
+        quote: Logging only is accepted for internal developer tools until Q1 2027.
+      verdicts:
+      - part_id: part_4be1c09d_e1_0063
+        verdict: supports
+        reason: An approved decision accepts it.
+        source_ids:
+        - pd-RC-2026-0098-DEC-03
+        reasoning_steps:
+        - 1
+        - 2
+      summary_verdict: confirmed
+      values: {}
+  - call: live_system.read
+    input:
+      entity_id: DLP-482
+    output:
+      record: null
+      search_record:
+        tool: live_system.read
+        query: DLP-482
+        results: 0
+  expected:
+    status: answered
+    summary_verdict: confirmed
+    verdicts:
+      part_4be1c09d_e1_0063: supports
+  tags: []

@@ -1,0 +1,60 @@
+# Local stack for the prototype: Postgres (the only database), LocalStack for the S3 object store,
+# and the OpenTelemetry Collector with Jaeger for traces.
+# Local development only: the database password is a local default, override it with REQAGENT_DB_PASSWORD.
+name: reqagent
+
+services:
+  postgres:
+    image: pgvector/pgvector:0.8.7-pg18
+    environment:
+      POSTGRES_USER: reqagent
+      POSTGRES_PASSWORD: ${REQAGENT_DB_PASSWORD:-reqagent}
+      POSTGRES_DB: reqagent
+    ports: ["127.0.0.1:5432:5432"]
+    volumes:
+      - pgdata:/var/lib/postgresql
+      - ./docker/postgres/init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+    mem_limit: 512m
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U reqagent -d reqagent"]
+      interval: 2s
+      retries: 30
+
+  localstack:
+    # S3 only. LocalStack 3.0 community edition: free, no account needed, but it keeps no data across
+    # restarts, so its start-up hook creates the buckets again each time.
+    image: localstack/localstack:3.0
+    environment:
+      SERVICES: s3
+    ports: ["127.0.0.1:4566:4566"]
+    volumes: ["./docker/localstack/create-buckets.sh:/etc/localstack/init/ready.d/create-buckets.sh:ro"]
+    mem_limit: 512m
+    healthcheck:
+      test: ["CMD-SHELL", "awslocal s3 ls s3://reqagent-archive >/dev/null 2>&1"]
+      interval: 3s
+      retries: 40
+
+  otel-collector:
+    image: otel/opentelemetry-collector-contrib:0.166.0
+    command: ["--config=/etc/otelcol/config.yaml"]
+    volumes: ["./otel/collector.yaml:/etc/otelcol/config.yaml:ro"]
+    tmpfs: ["/var/lib/otelcol/queue:mode=1777"]   # sending queue: spans wait here while Jaeger restarts
+    ports: ["127.0.0.1:4317:4317", "127.0.0.1:4318:4318"]
+    mem_limit: 256m
+    depends_on:
+      jaeger: {condition: service_healthy}
+
+  jaeger:
+    image: jaegertracing/jaeger:2.23.0
+    command: ["--config=/etc/jaeger/config.yaml"]
+    volumes:
+      - ./jaeger/config.yaml:/etc/jaeger/config.yaml:ro
+    ports: ["127.0.0.1:16686:16686"]
+    mem_limit: 512m  # traces in memory, at most 5000 (jaeger/config.yaml)
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O-", "http://localhost:13133/status"]
+      interval: 2s
+      retries: 30
+
+volumes:
+  pgdata:

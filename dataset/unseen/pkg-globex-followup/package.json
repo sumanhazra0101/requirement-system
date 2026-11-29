@@ -1,0 +1,43 @@
+{
+  "source": "upload",
+  "submitted_by": "u-1042",
+  "submitted_at": "2026-11-26T05:00:00Z",
+  "consent": {
+    "recording_consent": false,
+    "external_model_allowed": true
+  },
+  "classification": "internal",
+  "metadata": {
+    "account": {
+      "account_id": "crm-acc-00731",
+      "company": "Globex",
+      "industry": "Financial services",
+      "region": "EMEA"
+    },
+    "case_type": "customer_requirements",
+    "product_area": "GenAI DLP"
+  },
+  "files": [
+    {
+      "file_name": "call_notes_globex_2026-11-24.md",
+      "author": "u-1042",
+      "created_at": "2026-11-24T11:00:00Z",
+      "declared_type": "text/markdown",
+      "size_bytes": 2587
+    },
+    {
+      "file_name": "email_globex_2026-11-26.md",
+      "author": "u-1042",
+      "created_at": "2026-11-26T03:42:00Z",
+      "declared_type": "text/markdown",
+      "size_bytes": 715
+    },
+    {
+      "file_name": "internal_note_2026-11-25.md",
+      "author": "u-1042",
+      "created_at": "2026-11-25T08:00:00Z",
+      "declared_type": "text/markdown",
+      "size_bytes": 1359
+    }
+  ]
+}

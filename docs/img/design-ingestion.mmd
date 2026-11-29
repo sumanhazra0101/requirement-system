@@ -1,0 +1,18 @@
+flowchart LR
+    S["Submission<br/>upload · folder · email · CRM · drive"] --> G["Gateway<br/>identity · consent · real file type ·<br/>size · malware scan · model policy"]
+    subgraph AD["Format readers"]
+        direction TB
+        A1["Text"] ~~~ A4["Email"] ~~~ A7["Video"]
+        A2["PDF"] ~~~ A5["Chat export"] ~~~ A8["Image"]
+        A3["Office"] ~~~ A6["Audio"] ~~~ A9["Zip"]
+    end
+    G --> AD
+    AD -->|"parts + coverage counts"| X["Buffer<br/>AI-ready parts<br/>coverage check"]
+    X --> GR["Safety check<br/>injection · jailbreak · malicious payload ·<br/>personal data · image check"]
+    GR --> U["Store package<br/>originals · parts · manifest"]
+    U --> E["Tell the orchestrator"]
+    G -->|"refused"| R["Rejection report"]
+    AD -->|"unsafe or unreadable"| R
+    GR -->|"invalid content"| R
+    GR -->|"suspicious part"| Q["Quarantine<br/>agents see only a stub"]
+    GR -->|"personal details"| V[("Token vault<br/>encrypted")]

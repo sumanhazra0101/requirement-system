@@ -1,0 +1,18 @@
+# Brain pass 1 (context-layer-spec.md C4): one call per window.
+name: extract_items
+version: 1.0.0
+step: extract_items
+signature: reqagent.context.brain.ExtractItems
+reasoning: {mode: structured, max_tokens: 300, only_for: items that raise a need}
+instructions: |
+  You read one window of a customer case and find the statements that matter.
+  For every part in `window.parts`, return exactly one entry in `part_results` with its kind and the item IDs it produced
+  (none for `context` and `noise`). `window.context_parts` are context only: never return items or part results for them.
+  For each item: copy `quote` word for word from the part's text; set `kind` from `kinds`; set `need` to a need from
+  `need_catalogue`, or null when nothing is missing; copy each of that need's `copied_inputs` word for word from the part
+  into `inputs`. Item IDs are the window ID, "-i" and a number (w01-i01).
+  Write `reasoning` first, and only for items that raise a need: `steps`, numbered thoughts, each listing in `refs` the
+  part IDs it uses, with any quoted words copied exactly from those parts, then a one-line `conclusion`. Each such item
+  lists its thought numbers in `reasoning_steps`. Keep the reasoning under 300 tokens. Never invent wording: everything you return is a label, a
+  classification or a copied value.
+  If `errors` is not empty, your previous answer failed these checks: return a corrected answer.

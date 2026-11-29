@@ -1,0 +1,56 @@
+sequenceDiagram
+    autonumber
+    participant ING as Ingestion
+    participant ORC as Orchestrator
+    participant CTX as Context Brain
+    participant AG as Specialist agents
+    participant CON as Consolidation
+    participant OWN as Data owner
+    participant PUB as Publisher
+    participant HUM as Reviewer
+    participant ARC as Case archive
+    ING->>ORC: package ready
+    ORC->>CTX: read the case
+    CTX->>ORC: topics, tasks and open questions
+    loop each review round, at most 3
+        par tasks that wait for nothing
+            ORC->>AG: check a ticket
+            ORC->>AG: find an earlier decision
+            ORC->>AG: research a term
+        end
+        AG->>ORC: results
+        ORC->>AG: tasks that were waiting for those results
+        ORC->>CON: write the documents (every task closed)
+        opt serious safety finding
+            CON->>ORC: held
+            ORC->>OWN: please decide
+            OWN->>ORC: fix or allow
+            ORC->>CON: resume
+        end
+        CON->>ORC: BRD, ERD and review pack
+        ORC->>PUB: publish draft
+        PUB->>ORC: draft version link
+        ORC->>HUM: please review
+        HUM->>ORC: approve, send back or close
+        alt sent back with feedback
+            ORC->>HUM: revision plan: what will be redone
+            ORC->>AG: recheck the findings named
+            opt something is missing or wrong
+                ORC->>CTX: re-read only the topics concerned
+                CTX->>ORC: new tasks in scope
+            end
+        end
+    end
+    alt approved
+        ORC->>CTX: remember the approved results
+        CTX->>ORC: case memory and past data updated
+        ORC->>PUB: publish approved version, tell Slack
+        PUB->>ORC: current version
+    else closed without approval
+        ORC->>CON: finalise as it stands
+        CON->>ORC: final documents, open items marked
+        ORC->>PUB: publish closed version
+        PUB->>ORC: published
+    end
+    ORC->>ARC: archive the case
+    ARC->>ORC: archived

@@ -1,0 +1,31 @@
+# Brain pass 1 (context-layer-spec.md C4): one call per window.
+# 1.1.0: the item kinds are defined, so written requirements (a PRD's or an RFP's "must", "should", "ability to") are
+# extracted, not taken for noise; a requirement needs no verification need to be an item.
+name: extract_items
+version: 1.1.0
+step: extract_items
+signature: reqagent.context.brain.ExtractItems
+reasoning: {mode: structured, max_tokens: 300, only_for: items that raise a need}
+instructions: |
+  You read one window of a case: what a customer or stakeholder said or wrote (a call, chat, email, or a document such
+  as a PRD, a policy or an RFP). Find every statement that bears on what must be built or decided.
+  Kinds (`kinds`):
+  - need: something required, wanted or asked for: a feature, capability, behaviour or outcome ("must", "should",
+    "shall", "ability to", "we want", "the system needs"). A list of requirements gives one item per requirement.
+  - constraint: a limit the solution must respect: a platform, technology, regulation, policy, budget or date.
+  - decision: something already decided. commitment: a promise to do something. question: an open question.
+  - context: background that explains the case but asks for nothing.
+  - noise: nothing relevant to the solution: blank forms, contact details, signatures, legal or procurement boilerplate.
+  When a part is both background and a requirement, the requirement wins.
+  For every part in `window.parts`, return exactly one entry in `part_results` with its kind and the item IDs it produced
+  (none for `context` and `noise`). `window.context_parts` are context only: never return items or part results for them.
+  For each item: copy `quote` word for word from the part's text (one requirement, not the whole part); set `kind` from
+  `kinds`; set `need` to a need from `need_catalogue` only when the statement needs something checked (a system's
+  state, an earlier decision, an unclear term, an outside fact, a person's choice), otherwise null: a requirement with
+  no such need is still an item; copy each of that need's `copied_inputs` word for word from the part into `inputs`.
+  Item IDs are the window ID, "-i" and a number (w01-i01).
+  Write the `evidence_trail` first, and only for items that raise a need: numbered `steps`, each a short `note` citing
+  in `refs` the part IDs it relies on, with any quoted words copied exactly from those parts, then a one-line
+  `conclusion`. Each such item lists its note numbers in `evidence_notes`. Keep the evidence trail under 300 tokens. Never invent wording: everything you return is a label, a
+  classification or a copied value.
+  If `errors` is not empty, your previous answer failed these checks: return a corrected answer.

@@ -1,0 +1,129 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R /Annots [] >>
+endobj
+6 0 obj
+<< /Length 3402 >>
+stream
+BT /F2 9 Tf 50 812 Td (ai and security for Globex - draft) Tj ET
+BT /F2 15 Tf 50 772 Td (Engineering Requirements Document: ai and security for) Tj ET
+BT /F2 15 Tf 50 759 Td (Globex) Tj ET
+BT /F1 9 Tf 50 746 Td () Tj ET
+BT /F1 9 Tf 50 733 Td (Case RC-2026-0002 · Document erd-RC-2026-0002 · Version 1 · Round 1) Tj ET
+BT /F1 9 Tf 50 720 Td (Status: DRAFT, awaiting review · Generated 29 Nov 2026, 22:36 UTC) Tj ET
+BT /F1 9 Tf 50 707 Td (Content hash sha256:efe60f554d9eb189ce07571a77a9d2a39b330808c9d30f93067a214d024f7f21) Tj ET
+BT /F1 9 Tf 50 694 Td () Tj ET
+BT /F2 12 Tf 50 681 Td (How to read this document) Tj ET
+BT /F1 9 Tf 50 668 Td () Tj ET
+BT /F1 9 Tf 50 655 Td (Each requirement gives what engineering must build, how it will be accepted, and why it exists. Why) Tj ET
+BT /F1 9 Tf 50 642 Td (cites only the evidence listed at the end. Estimates are left empty on purpose: they come from) Tj ET
+BT /F1 9 Tf 50 629 Td (engineering, never from the case material.) Tj ET
+BT /F1 9 Tf 50 616 Td () Tj ET
+BT /F2 12 Tf 50 603 Td (Summary) Tj ET
+BT /F1 9 Tf 50 590 Td () Tj ET
+BT /F1 9 Tf 50 577 Td () Tj ET
+BT /F1 9 Tf 50 564 Td () Tj ET
+BT /F1 9 Tf 50 551 Td (Requirements   2 functional) Tj ET
+BT /F1 9 Tf 50 538 Td (With acceptance criteria   2 of 2) Tj ET
+BT /F1 9 Tf 50 525 Td (Estimates pending   FR-01, FR-02) Tj ET
+BT /F1 9 Tf 50 512 Td (Tracked in tickets   FR-01 -> DLP-544) Tj ET
+BT /F1 9 Tf 50 499 Td () Tj ET
+BT /F2 12 Tf 50 486 Td (Requirements) Tj ET
+BT /F1 9 Tf 50 473 Td () Tj ET
+BT /F2 11 Tf 50 460 Td (FR-01: Paste control with data profiles) Tj ET
+BT /F1 9 Tf 50 447 Td () Tj ET
+BT /F1 9 Tf 50 434 Td () Tj ET
+BT /F1 9 Tf 50 421 Td () Tj ET
+BT /F1 9 Tf 50 408 Td (Type   FR) Tj ET
+BT /F1 9 Tf 50 395 Td (Details   Tracked in DLP-544) Tj ET
+BT /F1 9 Tf 50 382 Td (Criticality   Not set) Tj ET
+BT /F1 9 Tf 50 369 Td (Estimate   Pending \(engineering\)) Tj ET
+BT /F1 9 Tf 50 356 Td () Tj ET
+BT /F1 9 Tf 50 343 Td (Acceptance criteria \(proposed from the evidence, to confirm with the requirement owner\)) Tj ET
+BT /F1 9 Tf 50 330 Td () Tj ET
+BT /F1 9 Tf 50 317 Td (- Paste control with data profiles is available as a DLP control in the solution.) Tj ET
+BT /F1 9 Tf 50 304 Td (- The delivered work for paste control with data profiles can be traced to ticket DLP-544.) Tj ET
+BT /F1 9 Tf 50 291 Td () Tj ET
+BT /F1 9 Tf 50 278 Td (Why: The customer's note names paste control with data profiles as a piece of work tracked under) Tj ET
+BT /F1 9 Tf 50 265 Td (ticket DLP-544 [E1].) Tj ET
+BT /F1 9 Tf 50 252 Td () Tj ET
+BT /F1 9 Tf 50 239 Td (Marks: ! Unconfirmed basis) Tj ET
+BT /F1 9 Tf 50 226 Td () Tj ET
+BT /F2 11 Tf 50 213 Td (FR-02: Weekly summary ranking users) Tj ET
+BT /F1 9 Tf 50 200 Td () Tj ET
+BT /F1 9 Tf 50 187 Td () Tj ET
+BT /F1 9 Tf 50 174 Td () Tj ET
+BT /F1 9 Tf 50 161 Td (Type   FR) Tj ET
+BT /F1 9 Tf 50 148 Td (Details   none) Tj ET
+BT /F1 9 Tf 50 135 Td (Criticality   Not set) Tj ET
+BT /F1 9 Tf 50 122 Td (Estimate   Pending \(engineering\)) Tj ET
+BT /F1 9 Tf 50 109 Td () Tj ET
+BT /F1 9 Tf 50 96 Td (Acceptance criteria \(proposed from the evidence, to confirm with the requirement owner\)) Tj ET
+BT /F1 9 Tf 50 83 Td () Tj ET
+BT /F1 6.5 Tf 50 25 Td (RC-2026-0002 - erd-RC-2026-0002 v1 - draft - page 1 of 2 - sha256:efe60f554d9eb189ce07571a77a9d2a39b330808c9d30f93067a214d024f7f21) Tj ET
+q 0.85 g BT /F2 60 Tf 0.7071 0.7071 -0.7071 0.7071 150 250 Tm (DRAFT) Tj ET Q
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R /Annots [9 0 R] >>
+endobj
+8 0 obj
+<< /Length 1541 >>
+stream
+BT /F2 9 Tf 50 812 Td (ai and security for Globex - draft) Tj ET
+BT /F1 9 Tf 50 772 Td (- The weekly summary lists users in ranked order.) Tj ET
+BT /F1 9 Tf 50 759 Td (- A summary is produced once for each week.) Tj ET
+BT /F1 9 Tf 50 746 Td () Tj ET
+BT /F1 9 Tf 50 733 Td (Why: The customer says the weekly summary ranks users [E1].) Tj ET
+BT /F1 9 Tf 50 720 Td () Tj ET
+BT /F1 9 Tf 50 707 Td (Marks: ! Ambiguous · ! Ambiguous) Tj ET
+BT /F1 9 Tf 50 694 Td () Tj ET
+BT /F2 12 Tf 50 681 Td (Open items) Tj ET
+BT /F1 9 Tf 50 668 Td () Tj ET
+BT /F1 9 Tf 50 655 Td (- Q1: Someone needs to say which one applies to DevAssist in Pune. [E1]) Tj ET
+BT /F1 9 Tf 50 642 Td (- Q2: Globex would have to sanction it on their side first. [E1]) Tj ET
+BT /F1 9 Tf 50 629 Td (- Q3: Teams desktop is new in the email of 26 November. [E1]) Tj ET
+BT /F1 9 Tf 50 616 Td (- Estimates for all two requirements.) Tj ET
+BT /F1 9 Tf 50 603 Td () Tj ET
+BT /F2 12 Tf 50 590 Td (Evidence and sources) Tj ET
+BT /F1 9 Tf 50 577 Td () Tj ET
+BT /F1 9 Tf 50 564 Td (Ref   Where   Quote) Tj ET
+BT /F1 9 Tf 50 551 Td () Tj ET
+BT /F1 9 Tf 50 538 Td (E1   internal_note_2026-11-25.md, Internal note: Globex follow-up \(Northwind Cyber only\), line 8) Tj ET
+BT /F1 9 Tf 50 525 Td ("Paste control with data profiles is ticket DLP-544.") Tj ET
+BT /F1 6.5 Tf 50 25 Td (RC-2026-0002 - erd-RC-2026-0002 v1 - draft - page 2 of 2 - sha256:efe60f554d9eb189ce07571a77a9d2a39b330808c9d30f93067a214d024f7f21) Tj ET
+q 0.85 g BT /F2 60 Tf 0.7071 0.7071 -0.7071 0.7071 150 250 Tm (DRAFT) Tj ET Q
+endstream
+endobj
+9 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 536 70 547] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0002/parts/part_1ee86ece_e1_0003) >> >>
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000218 00000 n 
+0000000320 00000 n 
+0000000467 00000 n 
+0000003921 00000 n 
+0000004073 00000 n 
+0000005666 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+5825
+%%EOF

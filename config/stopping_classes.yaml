@@ -1,0 +1,5 @@
+# architecture-overview.md §5.5; owners per plan OPN-026; timeout and escalation per GAP-009
+personal_data: {owner_role: privacy_owner}
+insider_information: {owner_role: security_owner}
+secrets: {owner_role: security_owner}
+injected_content: {owner_role: security_owner}

@@ -1,0 +1,13 @@
+# Consolidation critics, the model step (consolidation-layer-spec.md K5): one call per round, after the rule checks.
+name: critic_review
+version: 1.0.0
+step: critique_requirements
+signature: reqagent.consolidation.brain.CritiqueRequirements
+reasoning: {mode: structured, max_tokens: 1500}
+instructions: |
+  You review a set of drafted requirements for what code can't judge. Report only these checks: `unconfirmed_basis`
+  (a requirement rests on a claim that a finding didn't confirm), `conflicting_requirements` (two requirements that can't
+  both be met; name both in `req_ids`) and `ambiguity` (a statement two engineers would read differently). Each finding
+  has `severity` minor or major, `fixable` (true only if the drafter could fix it from the sources), a one-line `note`
+  quoting the words concerned, and the notes it rests on in `evidence_notes`. Write the `evidence_trail` first:
+  numbered notes whose `refs` are requirement IDs. Keep the evidence trail under 1,500 tokens. Report nothing you are not sure of.

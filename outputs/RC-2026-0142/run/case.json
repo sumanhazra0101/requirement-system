@@ -1,0 +1,74 @@
+{
+  "case": {
+    "case_id": "RC-2026-0142",
+    "trace_id": "tr-a048c9e2",
+    "state": "collecting",
+    "round": 1,
+    "organise_lock": null,
+    "created_at": "2026-11-29 14:03:39.864120+00:00",
+    "updated_at": "2026-11-29 14:03:39.864120+00:00"
+  },
+  "runs": [
+    {
+      "run_id": "run-RC-2026-0142-01",
+      "case_id": "RC-2026-0142",
+      "round": 1,
+      "started_by": "package.ingested",
+      "package_id": "pkg-2026-10-15-0007",
+      "state": "failed",
+      "created_at": "2026-11-29 14:03:39.868270+00:00",
+      "updated_at": "2026-11-29 14:04:11.753388+00:00"
+    }
+  ],
+  "tasks": [],
+  "failures": [
+    {
+      "failure_id": 1,
+      "case_id": "RC-2026-0142",
+      "run_id": "run-RC-2026-0142-01",
+      "task_id": null,
+      "step": "context",
+      "reason_code": "tool_unavailable",
+      "detail": "context.failed reported tool_unavailable",
+      "checkpoint_key": "working_memory/run-RC-2026-0142-01",
+      "after_step": "extract_items:w16",
+      "next_step": "organise_topics",
+      "at": "2026-11-29 14:03:57.601488+00:00",
+      "failure_key": "run-RC-2026-0142-01:context:1"
+    },
+    {
+      "failure_id": 2,
+      "case_id": "RC-2026-0142",
+      "run_id": "run-RC-2026-0142-01",
+      "task_id": null,
+      "step": "context",
+      "reason_code": "tool_unavailable",
+      "detail": "context.failed reported tool_unavailable",
+      "checkpoint_key": "working_memory/run-RC-2026-0142-01",
+      "after_step": "extract_items:w16",
+      "next_step": "organise_topics",
+      "at": "2026-11-29 14:04:00.580232+00:00",
+      "failure_key": "run-RC-2026-0142-01:context:2"
+    },
+    {
+      "failure_id": 3,
+      "case_id": "RC-2026-0142",
+      "run_id": "run-RC-2026-0142-01",
+      "task_id": null,
+      "step": "context",
+      "reason_code": "tool_unavailable",
+      "detail": "context.failed reported tool_unavailable",
+      "checkpoint_key": "working_memory/run-RC-2026-0142-01",
+      "after_step": "extract_items:w16",
+      "next_step": "organise_topics",
+      "at": "2026-11-29 14:04:11.749456+00:00",
+      "failure_key": "run-RC-2026-0142-01:context:3"
+    }
+  ],
+  "transitions": [
+    [
+      null,
+      "collecting"
+    ]
+  ]
+}

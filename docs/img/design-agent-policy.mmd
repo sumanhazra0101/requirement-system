@@ -1,0 +1,5 @@
+flowchart LR
+    S1["1 · Read the policies"] --> S2["2 · Pick the policies<br/>for each requirement"] --> S3["3 · Check rule policies<br/>code"]
+    S2 --> S4["4 · Judge text policies<br/>AI, once per requirement"]
+    S3 --> S6["6 · Build the marks"]
+    S4 --> S5["5 · Check the quotes"] --> S6

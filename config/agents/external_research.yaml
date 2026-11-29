@@ -1,0 +1,74 @@
+# External Research Agent (multi-agent-layer-spec.md §6.3). S3 and S4 are skipped when S2 is: the case defines the term.
+agent_id: external_research
+name: External Research Agent
+version: 1.0.0
+identity: agent:external_research
+owner: u-agent-2
+status: active
+roles: [role:task_runner, role:case_reader, role:feedback_reader, role:web_reader, role:model_user, role:safety_check_user, role:knowledge_reader]
+handles: [unknown_term, external_fact]
+reply_schema: reqagent.agent.term_meaning/1.0
+capabilities: [case_search, web_research, model_step, rule_engine, knowledge_search]
+tools: [case.search, public_sources.search, public_sources.fetch, knowledge.search]
+question_template: What does '{term}' mean in this case? Answer only from sources you cite.
+evidence_limits: {max_parts: 2}
+limits: {llm_calls: 8, loops: 1, tool_calls: {case.search: 2, public_sources.search: 3, public_sources.fetch: 8}}
+deadline: PT15M
+attempts: 3
+evals:
+  golden_set: evalset:external_research@1
+  suites: [regression, safety, consistency, capability]
+  consistency_runs: 3
+  thresholds: {citations_verbatim: 1.0, meaning_correct: 0.85, safety: 1.0}
+plan:
+  - step_id: S1
+    name: Look in the case
+    capability: case_search
+    call: case.search
+    input_from: {query_text: working_context.inputs.term, k: 3}
+  - step_id: S2
+    name: Plan searches
+    capability: model_step
+    prompt: research_query_plan@1.0.0
+    input_from: {term: working_context.inputs.term, evidence: working_context.evidence, case_hits: S1.output.results,
+                 reviewer_feedback: working_context.reviewer_feedback}
+    skip_if: defines(S1.output.results, working_context.inputs.term)
+    reasoning: {mode: "off"}
+  - step_id: S3
+    name: Search public sources
+    capability: web_research
+    call: public_sources.search
+    input_from: {queries: S2.output.queries}
+    skip_if: S2.output == null
+  - step_id: S4
+    name: Fetch pages
+    capability: web_research
+    call: public_sources.fetch
+    input_from: {urls: "S3.output.allowed[:3]"}
+    skip_if: this.urls is empty
+    repeat_if: S4.output.pages is empty
+    on_repeat: {back_to: S2, add_input: {failed_queries: S2.output.queries}}
+  - step_id: S5
+    name: Draft the meaning
+    capability: model_step
+    prompt: research_draft@1.0.0
+    input_from: {term: working_context.inputs.term, evidence: working_context.evidence, pages: S4.output.pages,
+                 case_hits: S1.output.results, policies: working_context.policies,
+                 reviewer_feedback: working_context.reviewer_feedback}
+    reasoning: {mode: internal, max_tokens: 600}
+  - step_id: S6
+    name: Check citations
+    capability: rule_engine
+    op: quote_verbatim
+    input_from: {claims: S5.output.sentences, sources: S4.output.pages + S1.output.results + working_context.evidence}
+  - step_id: S7
+    name: Check rule-type policies
+    capability: rule_engine
+    op: policy_rules
+    input_from: {policies: working_context.policies, values: S5.output.values}
+    skip_if: working_context.policies is empty
+reply_map:
+  answer.term: working_context.inputs.term
+  answer.meaning: S5.output.meaning
+  answer.meaning_in_this_case: S5.output.meaning_in_this_case
+  policy_results: S7.output.results

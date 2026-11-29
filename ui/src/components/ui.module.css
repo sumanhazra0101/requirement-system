@@ -1,0 +1,16 @@
+.table { border-collapse: collapse; width: 100%; font-size: 13px; margin: 8px 0 20px; }
+.table th, .table td { border-bottom: 1px solid var(--line); padding: 6px 8px; text-align: left; vertical-align: top; }
+.table th { background: #f5f6f8; font-weight: 600; }
+.num { text-align: right !important; font-variant-numeric: tabular-nums; }
+.button { border: 1px solid #2f6fdb; background: #2f6fdb; color: #fff; border-radius: 4px; padding: 6px 12px; cursor: pointer; font-size: 13px; }
+.button:disabled { opacity: 0.5; cursor: not-allowed; }
+.secondary { background: #fff; color: #2f6fdb; }
+.badge { display: inline-block; border-radius: 10px; padding: 1px 8px; font-size: 12px; background: #eceef1; }
+.error { color: #b3262b; }
+.note { color: #555; font-size: 13px; }
+.pre { background: #f5f6f8; border: 1px solid var(--line); border-radius: 4px; padding: 10px; overflow: auto; font-size: 12px; max-height: 70vh; }
+.tabs { display: flex; gap: 6px; margin: 8px 0; }
+.tab { border: 1px solid var(--line); background: #fff; padding: 4px 10px; border-radius: 4px; cursor: pointer; font-size: 13px; }
+.tabOn { background: #e3edff; border-color: #2f6fdb; }
+.field { display: flex; flex-direction: column; gap: 4px; margin-bottom: 12px; font-size: 13px; max-width: 420px; }
+.row { display: flex; gap: 16px; align-items: flex-start; }

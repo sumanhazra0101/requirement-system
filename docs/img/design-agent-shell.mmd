@@ -1,0 +1,34 @@
+flowchart TB
+    IN["Task from the orchestrator"]
+    DEF[("Agent definition<br/>plan · tools · limits")]
+    IDS[("Identity service<br/>access grant per task")]
+    subgraph SHELL["Agent shell, the same for every agent"]
+        direction TB
+        A1["Task intake<br/>validate · resume from checkpoint"]
+        A2["Working context<br/>evidence · policies · feedback · case facts"]
+        A3["Step runner<br/>runs the fixed plan, step by step"]
+        A6["Reply builder"]
+        A7["Reply check<br/>code checks"]
+        A8["Result writer"]
+        A4[("Budget meter")]
+        A5[("Checkpoints")]
+        A9["Trace"]
+    end
+    subgraph CAPS["Capabilities, called by name"]
+        direction LR
+        K1["AI step"] ~~~ K2["Past data search"] ~~~ K3["Case search"] ~~~ K8["Knowledge search"]
+        K4["Live system read"] ~~~ K5["Web research"] ~~~ K6["Policy read"] ~~~ K7["Rules"]
+    end
+    OUT["Result to the orchestrator"]
+    IN --> A1 --> A2 --> A3
+    A3 -->|"step input"| CAPS
+    CAPS -->|"step output"| A3
+    A3 --> A6 --> A7 --> A8 --> OUT
+    A7 -.->|"fails: repair once"| A3
+    DEF -.-> A1
+    DEF -.-> A3
+    IDS -.->|"grant checked"| A1
+    IDS -.->|"grant on every call"| CAPS
+    A4 -.- A3
+    A5 -.- A3
+    A9 -.- A3

@@ -739,7 +739,7 @@ Every `agent.completed` reports `usage`: model calls, loops and calls per tool. 
 | `edit` | Change a requirement's wording, details or priority | `consolidate_only` | No |
 | `remove` | Drop a requirement | `consolidate_only` | No |
 | `accept_flag` | Accept a policy flag, with a reason | `consolidate_only`: the flag stays, marked accepted with the reason | No |
-| `recheck` | A fact may be wrong or out of date | `rerun_task`: the tasks behind the requirement run again, with the comment attached | No |
+| `recheck` | A fact may be wrong or out of date | `rerun_task`: the tasks behind the requirement run again, with the comment attached. A requirement no agent finding backs (only the case's own words) has no task to re-run: its topic is re-read instead (`revise_context`, scoped to the requirement), so the comment's new needs become new tasks for the agents | No, or yes when nothing backs the requirement |
 | `missing_or_wrong` | The draft missed something, or misread a source | `revise_context`: `context.revise`, scoped to the requirement's topics | Yes, for those topics only |
 | `add` | Something the draft doesn't have at all | `revise_context`, with a new topic | Yes, for the new topic only |
 
@@ -935,11 +935,12 @@ The review request (step 8) then carries these links. The reviewer reads the pub
   "doc_id": "brd-RC-2026-0142",
   "case_id": "RC-2026-0142",
   "title": "GenAI DLP for Globex",
-  "current": 3,
+  "current": 4,
   "versions": [
     { "version": 1, "round": 1, "status": "superseded", "was": "draft", "published_at": "2026-10-16T14:02:40Z", "content_sha256": "3f9a…c41e", "url": "docrepo://RC-2026-0142/brd/v1" },
     { "version": 2, "round": 2, "status": "superseded", "was": "draft", "published_at": "2026-10-17T16:20:05Z", "content_sha256": "a7c0…5e12", "url": "docrepo://RC-2026-0142/brd/v2" },
-    { "version": 3, "round": 3, "status": "approved", "approved_by_role": "requirement_owner", "approved_at": "2026-10-19T10:04:00Z", "published_at": "2026-10-19T10:06:11Z", "content_sha256": "d4e8…91ab", "url": "docrepo://RC-2026-0142/brd/v3" }
+    { "version": 3, "round": 3, "status": "superseded", "was": "draft", "published_at": "2026-10-18T15:40:22Z", "content_sha256": "c2b9…7f04", "url": "docrepo://RC-2026-0142/brd/v3" },
+    { "version": 4, "round": 3, "status": "approved", "approved_by_role": "requirement_owner", "approved_at": "2026-10-19T10:04:00Z", "published_at": "2026-10-19T10:06:11Z", "content_sha256": "d4e8…91ab", "url": "docrepo://RC-2026-0142/brd/v4" }
   ],
   "renditions": ["json", "md", "pdf"]
 }
@@ -949,7 +950,7 @@ The review request (step 8) then carries these links. The reviewer reads the pub
 
 | Rule | Why |
 | --- | --- |
-| A version is written once and never changed. A new round, an approval or a new package creates a new version | History can't be lost or rewritten |
+| A version is written once and never changed. A new round, an approval or a new package creates a new version. The approved version is written from the approved draft without the draft watermark, so it has a hash of its own | History can't be lost or rewritten |
 | Every version keeps its status. Drafts and closed versions carry their status in the document and a watermark in the PDF | Nobody mistakes a draft for the approved version |
 | `current` points to the approved version if there is one, otherwise to the latest draft | Readers land on the right version |
 | The published content hash equals the hash in the case output store and the archive | Anyone can check a published copy is genuine |

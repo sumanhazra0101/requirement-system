@@ -1,0 +1,25 @@
+{
+  "case_id": "RC-2026-0109",
+  "title": "GenAI DLP pilot for Northgate Building Society",
+  "status": "done",
+  "classification": "internal",
+  "metadata": {
+    "account": {
+      "account_id": "crm-acc-00890",
+      "company": "Northgate Building Society",
+      "industry": "Financial services",
+      "region": "EMEA"
+    },
+    "case_type": "customer_requirements",
+    "product_area": "GenAI DLP"
+  },
+  "packages": [
+    "pkg-2026-08-11-0006"
+  ],
+  "approved": {
+    "review_id": "rev-RC-2026-0109-r2",
+    "decided_by_role": "security_owner",
+    "decided_at": "2026-09-03T15:45:00Z"
+  },
+  "past_data": "past_data.json"
+}

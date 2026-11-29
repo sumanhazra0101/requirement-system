@@ -1,0 +1,18 @@
+# A Guardrails hold (architecture-overview.md §4.10, arrows 10-13): consolidation finds personal data in FR-11, the
+# privacy owner decides (fix, with a comment), consolidation resumes and completes; the review approves.
+case_id: RC-2026-0142
+trace_id: tr-4f1c2a9e
+packages: [pkg-2026-10-15-0007]
+rounds:
+  - context:
+      tasks:
+        - {task_id: task-RC-2026-0142-live-0001, topic_id: T4, need_id: T4-n1, agent: live_system_verifier, depends_on: []}
+        - {task_id: task-RC-2026-0142-past-0001, topic_id: T9, need_id: T9-n1, agent: precedent, depends_on: []}
+    agents:
+      task-RC-2026-0142-live-0001: answered
+      task-RC-2026-0142-past-0001: not_found
+    holds:
+      - [{finding_id: gr-r1-01, class: personal_data, req_id: FR-11, location: {field: details, chars: "112-138"}}]
+    hold_decisions:
+      - [{finding_id: gr-r1-01, decision: fix, comment: "Use the person's token, not the address."}]
+    review: {decision: approved}

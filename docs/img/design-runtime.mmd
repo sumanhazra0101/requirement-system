@@ -1,0 +1,8 @@
+flowchart LR
+    UI["Web app<br/>React"] --> API["API<br/>FastAPI"]
+    API --> ORC["Orchestrator<br/>LangGraph"]
+    ORC --> PG[("Postgres<br/>records · memory · checkpoints ·<br/>vector search")]
+    ORC --> S3[("Object store<br/>packages · documents · prompts")]
+    ORC --> MG["Model gateway<br/>DSPy"] --> LLM["AI provider<br/>or mock model"]
+    ORC --> TG["Tool gateway<br/>MCP"] --> TK["Ticket system<br/>mock"]
+    ORC -.-> OT["OpenTelemetry"] -.-> JG["Jaeger"]

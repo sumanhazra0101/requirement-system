@@ -4,9 +4,39 @@ version = "0.1.0"
 description = "Enterprise Requirement Analysis Agent (prototype)"
 requires-python = ">=3.12,<3.13"
 dependencies = [
+    "av>=19.0.2",
+    "boto3>=1.44.13",
+    "cedarpy>=4.12.2",
+    "cryptography>=50.0.2",
+    "dspy[litellm]>=3.5.0",
+    "fastapi>=0.165.0",
+    "httpx>=0.29.0",
     "keyring>=25.7.0",
+    "langchain-text-splitters>=1.2.0",
+    "langgraph>=1.2.24",
+    "langgraph-checkpoint-postgres>=3.2.1",
+    "mcp>=2.3.0",
+    "openinference-instrumentation-dspy>=0.1.58",
+    "openinference-instrumentation-langchain>=0.1.90",
+    "openpyxl>=3.1.5",
+    "opentelemetry-exporter-otlp-proto-http>=1.45.2",
+    "opentelemetry-sdk>=1.45.2",
+    "pdfplumber>=0.11.11",
+    "pgvector>=0.5.1",
+    "pillow>=13.0.0",
+    "psycopg-pool>=3.3.3",
+    "psycopg[binary]>=3.3.9",
     "pydantic>=2.14.4",
     "pydantic-settings>=2.16.3",
+    "pyjwt>=2.15.1",
+    "python-docx>=1.2.0",
+    "python-multipart>=0.0.34",
+    "python-pptx>=1.0.2",
+    "pywhispercpp>=1.5.1",
+    "pyyaml>=6.0.4",
+    "sherpa-onnx>=2.0.3",
+    "trafilatura>=2.4.0",
+    "uvicorn>=0.55.0",
 ]
 
 [project.scripts]
@@ -20,7 +50,11 @@ build-backend = "hatchling.build"
 packages = ["src/reqagent"]
 
 [dependency-groups]
-dev = ["pytest>=9"]
+dev = [
+    "pytest>=9",
+    "pytest-timeout>=2.4.0",
+    "reportlab>=5.1.2",
+]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

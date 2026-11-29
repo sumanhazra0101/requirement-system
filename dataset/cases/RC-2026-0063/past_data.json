@@ -1,0 +1,63 @@
+{
+  "note": "Past data of RC-2026-0063 (Globex group, Microsoft 365 Copilot pilot guardrails), approved 2026-04-16. Same account, different topic: a decoy for the 'last quarter' search.",
+  "index_version": "pd-idx-1",
+  "records": [
+    {
+      "doc_id": "pd-RC-2026-0063-DEC-01",
+      "source_kind": "decision",
+      "text": "Microsoft 365 Copilot pilot users may ground answers on Internal and Confidential content only; Restricted labels are excluded.",
+      "fields": {
+        "case_id": "RC-2026-0063",
+        "account_id": "crm-acc-00731",
+        "product_area": "Microsoft 365 data security",
+        "decided_at": "2026-04-16",
+        "decided_by_role": "security_owner",
+        "approved": true,
+        "entity": "Globex Bank AG (group)",
+        "scope": "Microsoft 365 Copilot pilot, 2,000 seats",
+        "decision_maker": "Priya Nair, Group CISO",
+        "expires": null
+      },
+      "ref": "past_data:RC-2026-0063/decisions/DEC-01",
+      "vector_ref": "vec:pd-RC-2026-0063-DEC-01",
+      "index_version": "pd-idx-1"
+    },
+    {
+      "doc_id": "pd-RC-2026-0063-DEC-02",
+      "source_kind": "decision",
+      "text": "Copilot interactions in the pilot are logged for 90 days and reviewed only on an incident.",
+      "fields": {
+        "case_id": "RC-2026-0063",
+        "account_id": "crm-acc-00731",
+        "product_area": "Microsoft 365 data security",
+        "decided_at": "2026-04-16",
+        "decided_by_role": "security_owner",
+        "approved": true,
+        "entity": "Globex Bank AG (group)",
+        "scope": "Microsoft 365 Copilot pilot",
+        "decision_maker": "Katrin Vogel, Group DPO",
+        "expires": "2026-07-15"
+      },
+      "ref": "past_data:RC-2026-0063/decisions/DEC-02",
+      "vector_ref": "vec:pd-RC-2026-0063-DEC-02",
+      "index_version": "pd-idx-1"
+    },
+    {
+      "doc_id": "pd-RC-2026-0063-FR-03",
+      "source_kind": "requirement",
+      "text": "Apply Purview sensitivity labels to every SharePoint site in the pilot before Copilot is enabled.",
+      "fields": {
+        "case_id": "RC-2026-0063",
+        "account_id": "crm-acc-00731",
+        "product_area": "Microsoft 365 data security",
+        "decided_at": "2026-04-16",
+        "decided_by_role": "security_owner",
+        "approved": true,
+        "entity": "Globex Bank AG (group)"
+      },
+      "ref": "past_data:RC-2026-0063/requirements/FR-03",
+      "vector_ref": "vec:pd-RC-2026-0063-FR-03",
+      "index_version": "pd-idx-1"
+    }
+  ]
+}

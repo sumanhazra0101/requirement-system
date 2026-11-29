@@ -1,0 +1,20 @@
+# A second package arrives while the case waits for review (architecture-overview.md §4.6): the open review is
+# superseded, the package's run collects its tasks, consolidation runs again and a new review is approved.
+case_id: RC-2026-0142
+trace_id: tr-4f1c2a9e
+packages: [pkg-2026-10-15-0007, pkg-2026-10-21-0003]
+rounds:
+  - context:
+      tasks:
+        - {task_id: task-RC-2026-0142-live-0001, topic_id: T4, need_id: T4-n1, agent: live_system_verifier, depends_on: []}
+        - {task_id: task-RC-2026-0142-past-0001, topic_id: T9, need_id: T9-n1, agent: precedent, depends_on: []}
+    agents:
+      task-RC-2026-0142-live-0001: answered
+      task-RC-2026-0142-past-0001: not_found
+    review: {decision: approved}   # never decided: the second package supersedes it
+  - context:
+      tasks:
+        - {task_id: task-RC-2026-0142-live-0002, topic_id: T12, need_id: T12-n1, agent: live_system_verifier, depends_on: []}
+    agents:
+      task-RC-2026-0142-live-0002: answered
+    review: {decision: approved}

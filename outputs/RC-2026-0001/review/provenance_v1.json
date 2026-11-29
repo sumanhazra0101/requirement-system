@@ -1,0 +1,118 @@
+{
+  "case_id": "RC-2026-0001",
+  "version": 1,
+  "requirements": {
+    "FR-01": {
+      "topic_ids": [
+        "T3"
+      ],
+      "task_ids": [],
+      "part_ids": [
+        "part_b7ad6dd7_e1_0006"
+      ],
+      "policy_ids": [],
+      "feedback_ids": []
+    },
+    "FR-02": {
+      "topic_ids": [
+        "T3"
+      ],
+      "task_ids": [],
+      "part_ids": [
+        "part_5ba4fe0c_e1_0004"
+      ],
+      "policy_ids": [],
+      "feedback_ids": []
+    },
+    "FR-03": {
+      "topic_ids": [
+        "T3"
+      ],
+      "task_ids": [],
+      "part_ids": [
+        "part_5ba4fe0c_e1_0005"
+      ],
+      "policy_ids": [],
+      "feedback_ids": []
+    },
+    "FR-04": {
+      "topic_ids": [
+        "T4"
+      ],
+      "task_ids": [],
+      "part_ids": [
+        "part_b7ad6dd7_e1_0007"
+      ],
+      "policy_ids": [],
+      "feedback_ids": []
+    },
+    "FR-05": {
+      "topic_ids": [
+        "T5"
+      ],
+      "task_ids": [],
+      "part_ids": [
+        "part_b7ad6dd7_e1_0009"
+      ],
+      "policy_ids": [],
+      "feedback_ids": []
+    },
+    "FR-06": {
+      "topic_ids": [
+        "T7"
+      ],
+      "task_ids": [],
+      "part_ids": [
+        "part_b7ad6dd7_e1_0012"
+      ],
+      "policy_ids": [],
+      "feedback_ids": []
+    },
+    "FR-07": {
+      "topic_ids": [
+        "T7"
+      ],
+      "task_ids": [],
+      "part_ids": [
+        "part_b7ad6dd7_e1_0012",
+        "part_5ba4fe0c_e1_0007"
+      ],
+      "policy_ids": [],
+      "feedback_ids": []
+    }
+  },
+  "open_questions": {
+    "T3-n2": {
+      "topic_ids": [
+        "T3"
+      ],
+      "part_ids": [
+        "part_5ba4fe0c_e1_0005"
+      ]
+    },
+    "T4-n6": {
+      "topic_ids": [
+        "T4"
+      ],
+      "part_ids": [
+        "part_1ee86ece_e1_0003"
+      ]
+    },
+    "T5-n2": {
+      "topic_ids": [
+        "T5"
+      ],
+      "part_ids": [
+        "part_b7ad6dd7_e1_0009"
+      ]
+    },
+    "T5-n3": {
+      "topic_ids": [
+        "T5"
+      ],
+      "part_ids": [
+        "part_1ee86ece_e1_0003"
+      ]
+    }
+  }
+}

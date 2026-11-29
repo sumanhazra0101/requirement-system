@@ -1,0 +1,1504 @@
+{
+  "case_id": "test15",
+  "round": 1,
+  "review_pack_version": 1,
+  "requirements": [
+    {
+      "req_id": "FR-01",
+      "statement": "The service covers employees and contractors of Globex Bank AG and its Pune and Mumbai units who reach GenAI tools from Globex devices or through Prisma Browser.",
+      "rationale_ref": "FR-01",
+      "marks": [
+        "Critic: no acceptance criteria"
+      ]
+    },
+    {
+      "req_id": "FR-02",
+      "statement": "Contractors on vendor-owned laptops (about 2,800) are covered through Prisma Browser.",
+      "rationale_ref": "FR-02",
+      "marks": [
+        "Critic: no acceptance criteria"
+      ]
+    },
+    {
+      "req_id": "FR-03",
+      "statement": "Linux developer workstations (about 600) are covered through Prisma Browser.",
+      "rationale_ref": "FR-03",
+      "marks": [
+        "Critic: no acceptance criteria"
+      ]
+    },
+    {
+      "req_id": "FR-04",
+      "statement": "Corporate iPhones (about 16,500) and personal phones with Outlook and Teams (about 7,000) are to be assessed.",
+      "rationale_ref": "FR-04",
+      "marks": [
+        "Critic: no acceptance criteria"
+      ]
+    },
+    {
+      "req_id": "FR-05",
+      "statement": "Native desktop apps (ChatGPT for macOS and Windows) are not assessed in v0.3.",
+      "rationale_ref": "FR-05",
+      "marks": []
+    },
+    {
+      "req_id": "FR-06",
+      "statement": "Coverage extends to all GenAI apps.",
+      "rationale_ref": "FR-06",
+      "marks": [
+        "Critic: no acceptance criteria"
+      ]
+    },
+    {
+      "req_id": "FR-07",
+      "statement": "The coding-assistant plugin evaluation is tracked as DLP-517.",
+      "rationale_ref": "FR-07",
+      "marks": [
+        "Critic: no acceptance criteria"
+      ]
+    },
+    {
+      "req_id": "FR-08",
+      "statement": "The system shall detect credentials and keys (API keys, passwords, private keys) in uploads and prompts.",
+      "rationale_ref": "FR-08",
+      "marks": [
+        "Critic: no acceptance criteria"
+      ]
+    },
+    {
+      "req_id": "FR-09",
+      "statement": "The system shall block uploads of source code to GenAI tools, including through Prisma Browser extension upload blocking (DLP-482).",
+      "rationale_ref": "FR-09",
+      "marks": [
+        "Critic: no acceptance criteria"
+      ]
+    },
+    {
+      "req_id": "FR-10",
+      "statement": "The system shall detect customer records by exact data match against a hashed copy of the customer master (9.4 million rows, 14 columns).",
+      "rationale_ref": "FR-10",
+      "marks": [
+        "Critic: no acceptance criteria"
+      ]
+    },
+    {
+      "req_id": "FR-11",
+      "statement": "The system shall detect card numbers (PAN) in uploads and prompts.",
+      "rationale_ref": "FR-11",
+      "marks": [
+        "Critic: no acceptance criteria"
+      ]
+    },
+    {
+      "req_id": "FR-12",
+      "statement": "The system shall detect term sheets and credit-memo templates by document fingerprint.",
+      "rationale_ref": "FR-12",
+      "marks": [
+        "Critic: no acceptance criteria"
+      ]
+    },
+    {
+      "req_id": "FR-13",
+      "statement": "The system shall inspect all uploads, including images inside documents, and shall inspect screenshots in German like any other upload.",
+      "rationale_ref": "FR-13",
+      "marks": [
+        "Critic: no acceptance criteria"
+      ]
+    },
+    {
+      "req_id": "FR-14",
+      "statement": "The system shall detect sensitive data in prompts and answers.",
+      "rationale_ref": "FR-14",
+      "marks": [
+        "Critic: no acceptance criteria"
+      ]
+    },
+    {
+      "req_id": "FR-15",
+      "statement": "When Confidential data is sent to a tolerated tool, the system shows a warning page on which the user enters a justification.",
+      "rationale_ref": "FR-15",
+      "marks": [
+        "Critic: ambiguous",
+        "Critic: no acceptance criteria"
+      ]
+    },
+    {
+      "req_id": "FR-16",
+      "statement": "The action taken on data sent out is set by its Microsoft Purview label (Public, Internal, Confidential, Restricted), following the per-label action table under CP-17 Data Egress Control v4.",
+      "rationale_ref": "FR-16",
+      "marks": [
+        "Critic: ambiguous",
+        "Critic: no acceptance criteria"
+      ]
+    },
+    {
+      "req_id": "FR-17",
+      "statement": "In phase 1 the default action is log only. Blocking is switched on per rule once the pilot teams have reviewed the hits.",
+      "rationale_ref": "FR-17",
+      "marks": [
+        "Critic: no acceptance criteria"
+      ]
+    },
+    {
+      "req_id": "FR-18",
+      "statement": "The business asks to mask sensitive data and let the rest of the prompt through.",
+      "rationale_ref": "FR-18",
+      "marks": []
+    },
+    {
+      "req_id": "FR-19",
+      "statement": "The rules apply to every GenAI tool that Globex has not sanctioned, unless a rule says otherwise.",
+      "rationale_ref": "FR-19",
+      "marks": [
+        "Critic: no acceptance criteria"
+      ]
+    },
+    {
+      "req_id": "FR-20",
+      "statement": "Personal accounts of sanctioned apps are treated as unsanctioned.",
+      "rationale_ref": "FR-20",
+      "marks": [
+        "Critic: no acceptance criteria"
+      ]
+    },
+    {
+      "req_id": "FR-21",
+      "statement": "The ChatGPT Enterprise tenant is allowed and personal ChatGPT accounts are blocked.",
+      "rationale_ref": "FR-21",
+      "marks": [
+        "Critic: no acceptance criteria"
+      ]
+    },
+    {
+      "req_id": "FR-22",
+      "statement": "The same treatment as for ChatGPT, allowing the corporate tenant and blocking personal accounts, applies to Microsoft Copilot, Gemini and Claude, and to other similar apps.",
+      "rationale_ref": "FR-22",
+      "marks": [
+        "Critic: unconfirmed basis",
+        "Critic: no acceptance criteria"
+      ]
+    },
+    {
+      "req_id": "FR-23",
+      "statement": "Enforcement uses Enterprise DLP data profiles behind AI Access Security, Prisma Access and Prisma Browser, managed by Northwind.",
+      "rationale_ref": "FR-23",
+      "marks": [
+        "Critic: no acceptance criteria"
+      ]
+    },
+    {
+      "req_id": "FR-24",
+      "statement": "Managed Windows laptops (Edge) and macOS are inspected inline through Prisma Access, chained behind the existing Blue Coat proxy during the transition.",
+      "rationale_ref": "FR-24",
+      "marks": [
+        "Critic: no acceptance criteria"
+      ]
+    },
+    {
+      "req_id": "FR-25",
+      "statement": "The data-centre firewalls are PA-5400 pairs in Frankfurt and Pune, running PAN-OS 11.1 and managed by Panorama.",
+      "rationale_ref": "FR-25",
+      "marks": []
+    },
+    {
+      "req_id": "FR-26",
+      "statement": "A decryption policy for GenAI traffic is configured with non-file inspection enabled.",
+      "rationale_ref": "FR-26",
+      "marks": [
+        "Critic: no acceptance criteria"
+      ]
+    },
+    {
+      "req_id": "FR-27",
+      "statement": "Directory groups are provided for contractors.",
+      "rationale_ref": "FR-27",
+      "marks": [
+        "Critic: no acceptance criteria"
+      ]
+    },
+    {
+      "req_id": "FR-28",
+      "statement": "PAN-OS is upgraded to 11.2.4 or later to support ChatGPT file inspection. The current version is 11.1.",
+      "rationale_ref": "FR-28",
+      "marks": []
+    },
+    {
+      "req_id": "FR-29",
+      "statement": "Prompts and uploads to internal tools are logged and not blocked.",
+      "rationale_ref": "FR-29",
+      "marks": []
+    },
+    {
+      "req_id": "FR-30",
+      "statement": "Email DLP is out of scope for this case because it is covered by case RC-2026-0098 (Exchange Online outbound inspection).",
+      "rationale_ref": "FR-30",
+      "marks": []
+    },
+    {
+      "req_id": "FR-31",
+      "statement": "USB and printing are out of scope for this case because they are covered by the endpoint DLP project.",
+      "rationale_ref": "FR-31",
+      "marks": []
+    },
+    {
+      "req_id": "FR-32",
+      "statement": "The solution shall be piloted with about 200 developers, half in Frankfurt and half in Pune, from the second half of November 2026.",
+      "rationale_ref": "FR-32",
+      "marks": [
+        "Critic: no acceptance criteria"
+      ]
+    },
+    {
+      "req_id": "FR-33",
+      "statement": "The solution shall be rolled out group-wide in 2027, after the PAN-OS upgrade and before DPDP Phase III (May 2027).",
+      "rationale_ref": "FR-33",
+      "marks": []
+    },
+    {
+      "req_id": "FR-34",
+      "statement": "An AI literacy module shall be provided to every user of a sanctioned tool (EU AI Act Article 4).",
+      "rationale_ref": "FR-34",
+      "marks": [
+        "Critic: no acceptance criteria"
+      ]
+    },
+    {
+      "req_id": "NFR-01",
+      "statement": "The system shall inspect prompts and uploads in real time.",
+      "rationale_ref": "NFR-01",
+      "marks": []
+    },
+    {
+      "req_id": "NFR-04",
+      "statement": "Inspection must be fast.",
+      "rationale_ref": "NFR-04",
+      "marks": [
+        "Critic: vague terms"
+      ]
+    },
+    {
+      "req_id": "NFR-05",
+      "statement": "The block page must be user-friendly.",
+      "rationale_ref": "NFR-05",
+      "marks": [
+        "Critic: vague terms"
+      ]
+    }
+  ],
+  "rationales": {
+    "FR-01": [
+      {
+        "n": 1,
+        "type": "evidence",
+        "text": "The scope statement names the covered users and access paths.",
+        "source": {
+          "quote": "The service covers employees and contractors of Globex Bank AG and its Pune and Mumbai units who reach GenAI tools from Globex devices or through Prisma Browser.",
+          "part_id": "part_760be1dd_e1_0009",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      }
+    ],
+    "FR-02": [
+      {
+        "n": 1,
+        "type": "evidence",
+        "text": "Contractors on vendor-owned laptops are reached through Prisma Browser.",
+        "source": {
+          "quote": "Contractors on vendor-owned laptops (about 2,800): Prisma Browser.",
+          "part_id": "part_760be1dd_e1_0023",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      }
+    ],
+    "FR-03": [
+      {
+        "n": 1,
+        "type": "evidence",
+        "text": "Linux developer workstations are reached through Prisma Browser.",
+        "source": {
+          "quote": "Linux developer workstations (about 600): Prisma Browser.",
+          "part_id": "part_760be1dd_e1_0024",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      }
+    ],
+    "FR-04": [
+      {
+        "n": 1,
+        "type": "evidence",
+        "text": "Mobile devices are listed as to be assessed.",
+        "source": {
+          "quote": "Corporate iPhones (about 16,500) and personal phones with Outlook and Teams (about 7,000): to be assessed.",
+          "part_id": "part_760be1dd_e1_0025",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      }
+    ],
+    "FR-05": [
+      {
+        "n": 1,
+        "type": "evidence",
+        "text": "The member quote excludes native desktop apps from v0.3.",
+        "source": {
+          "quote": "Native desktop apps (ChatGPT for macOS and Windows) are not assessed in v0.3.",
+          "part_id": "part_760be1dd_e1_0030",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      }
+    ],
+    "FR-06": [
+      {
+        "n": 1,
+        "type": "evidence",
+        "text": "Coverage is stated as all GenAI apps.",
+        "source": {
+          "quote": "Coverage: all GenAI apps.",
+          "part_id": "part_760be1dd_e1_0036",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      }
+    ],
+    "FR-07": [
+      {
+        "n": 1,
+        "type": "evidence",
+        "text": "The plugin evaluation carries the tracking ID DLP-517.",
+        "source": {
+          "quote": "coding-assistant plugin evaluation (DLP-517)",
+          "part_id": "part_760be1dd_e1_0057",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      }
+    ],
+    "FR-08": [
+      {
+        "n": 1,
+        "type": "evidence",
+        "text": "The member asks for detection of credentials and keys in uploads and prompts.",
+        "source": {
+          "quote": "Detect credentials and keys (API keys, passwords, private keys) in uploads and prompts.",
+          "part_id": "part_760be1dd_e1_0013",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 2,
+        "type": "finding",
+        "text": "The confirmed result lists credentials as Restricted data.",
+        "source": {
+          "quote": "Stop Restricted data (bulk customer data, card numbers, credentials, payment-service source code, inside information) reaching GenAI tools that Globex has not sanctioned.",
+          "part_id": null,
+          "task_id": "task-test15-past-0001",
+          "source_id": "part_760be1dd_e1_0006",
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 3,
+        "type": "inference",
+        "text": "Detection of credentials and keys in uploads and prompts is required.",
+        "source": null,
+        "from": [
+          1,
+          2
+        ]
+      }
+    ],
+    "FR-09": [
+      {
+        "n": 1,
+        "type": "evidence",
+        "text": "The member asks to block source code uploads to GenAI tools and names the tracking item.",
+        "source": {
+          "quote": "Block uploads of source code to GenAI tools (tracked in DLP-482).",
+          "part_id": "part_760be1dd_e1_0014",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 2,
+        "type": "evidence",
+        "text": "A second member names the Prisma Browser extension upload blocking under the same item.",
+        "source": {
+          "quote": "Prisma Browser extension upload blocking (DLP-482)",
+          "part_id": "part_760be1dd_e1_0057",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 3,
+        "type": "finding",
+        "text": "The confirmed result lists payment-service source code as Restricted data.",
+        "source": {
+          "quote": "Stop Restricted data (bulk customer data, card numbers, credentials, payment-service source code, inside information) reaching GenAI tools that Globex has not sanctioned.",
+          "part_id": null,
+          "task_id": "task-test15-past-0001",
+          "source_id": "part_760be1dd_e1_0006",
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 4,
+        "type": "inference",
+        "text": "Source code uploads are blocked, with DLP-482 as the tracking item and Prisma Browser extension upload blocking as the mechanism.",
+        "source": null,
+        "from": [
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "FR-10": [
+      {
+        "n": 1,
+        "type": "evidence",
+        "text": "The member specifies exact data match against a hashed copy of the customer master, with its size.",
+        "source": {
+          "quote": "Detect customer records by exact data match against a hashed copy of the customer master (9.4 million rows, 14 columns).",
+          "part_id": "part_760be1dd_e1_0015",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 2,
+        "type": "evidence",
+        "text": "A second member confirms the hashed form of the customer master.",
+        "source": {
+          "quote": "hashed customer master",
+          "part_id": "part_760be1dd_e1_0054",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 3,
+        "type": "inference",
+        "text": "Exact data match runs against a hashed copy of the customer master.",
+        "source": null,
+        "from": [
+          1,
+          2
+        ]
+      }
+    ],
+    "FR-11": [
+      {
+        "n": 1,
+        "type": "evidence",
+        "text": "The member asks for detection of card numbers (PAN) in uploads and prompts.",
+        "source": {
+          "quote": "Detect card numbers (PAN) in uploads and prompts.",
+          "part_id": "part_760be1dd_e1_0016",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 2,
+        "type": "finding",
+        "text": "The confirmed result lists card numbers as Restricted data.",
+        "source": {
+          "quote": "Stop Restricted data (bulk customer data, card numbers, credentials, payment-service source code, inside information) reaching GenAI tools that Globex has not sanctioned.",
+          "part_id": null,
+          "task_id": "task-test15-past-0001",
+          "source_id": "part_760be1dd_e1_0006",
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 3,
+        "type": "inference",
+        "text": "Card number (PAN) detection in uploads and prompts is required.",
+        "source": null,
+        "from": [
+          1,
+          2
+        ]
+      }
+    ],
+    "FR-12": [
+      {
+        "n": 1,
+        "type": "evidence",
+        "text": "The member asks for fingerprint-based detection of these documents.",
+        "source": {
+          "quote": "Detect term sheets and credit-memo templates by document fingerprint.",
+          "part_id": "part_760be1dd_e1_0017",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      }
+    ],
+    "FR-13": [
+      {
+        "n": 1,
+        "type": "evidence",
+        "text": "All uploads are inspected, including images inside documents.",
+        "source": {
+          "quote": "Inspect all uploads, including images inside documents.",
+          "part_id": "part_760be1dd_e1_0018",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 2,
+        "type": "evidence",
+        "text": "German screenshots get the same inspection.",
+        "source": {
+          "quote": "Screenshots in German are inspected like any other upload.",
+          "part_id": "part_760be1dd_e1_0029",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 3,
+        "type": "inference",
+        "text": "Upload inspection covers images in documents and German screenshots.",
+        "source": null,
+        "from": [
+          1,
+          2
+        ]
+      }
+    ],
+    "FR-14": [
+      {
+        "n": 1,
+        "type": "evidence",
+        "text": "The member asks for detection in both prompts and answers.",
+        "source": {
+          "quote": "Detect sensitive data in prompts and answers.",
+          "part_id": "part_760be1dd_e1_0039",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      }
+    ],
+    "FR-15": [
+      {
+        "n": 1,
+        "type": "evidence",
+        "text": "The customer describes the warning page and the justification.",
+        "source": {
+          "quote": "Confidential data sent to a tolerated tool shows a warning page; the user enters a justification.",
+          "part_id": "part_760be1dd_e1_0019",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      }
+    ],
+    "FR-16": [
+      {
+        "n": 1,
+        "type": "evidence",
+        "text": "CP-17 and the four Purview labels apply.",
+        "source": {
+          "quote": "CP-17 Data Egress Control v4 and the Microsoft Purview labels (Public, Internal, Confidential, Restricted) apply.",
+          "part_id": "part_760be1dd_e1_0007",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 2,
+        "type": "evidence",
+        "text": "Table row for Restricted.",
+        "source": {
+          "quote": "Restricted | Allow and log | Block | Block",
+          "part_id": "part_760be1dd_e1_0020",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 3,
+        "type": "evidence",
+        "text": "Table row for Confidential.",
+        "source": {
+          "quote": "Confidential | Allow and log | Warn with justification | Block",
+          "part_id": "part_760be1dd_e1_0020",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 4,
+        "type": "evidence",
+        "text": "Table row for Internal.",
+        "source": {
+          "quote": "Internal | Allow | Allow and log | Warn",
+          "part_id": "part_760be1dd_e1_0020",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 5,
+        "type": "evidence",
+        "text": "Table row for Public.",
+        "source": {
+          "quote": "Public | Allow | Allow | Allow",
+          "part_id": "part_760be1dd_e1_0020",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 6,
+        "type": "inference",
+        "text": "The action for each label is taken from the table rows, under the CP-17 control.",
+        "source": null,
+        "from": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    ],
+    "FR-17": [
+      {
+        "n": 1,
+        "type": "evidence",
+        "text": "The customer sets the phase 1 default and how blocking is switched on.",
+        "source": {
+          "quote": "Default action in phase 1: log only. Blocking is switched on per rule once the pilot teams have reviewed the hits.",
+          "part_id": "part_760be1dd_e1_0045",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      }
+    ],
+    "FR-18": [
+      {
+        "n": 1,
+        "type": "evidence",
+        "text": "The business states this ask.",
+        "source": {
+          "quote": "the business asks to mask sensitive data and let the rest of the prompt through",
+          "part_id": "part_760be1dd_e1_0053",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      }
+    ],
+    "FR-19": [
+      {
+        "n": 1,
+        "type": "evidence",
+        "text": "The requester states the scope of the rules.",
+        "source": {
+          "quote": "Rules apply to every GenAI tool that Globex has not sanctioned, unless a rule says otherwise.",
+          "part_id": "part_760be1dd_e1_0011",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      }
+    ],
+    "FR-20": [
+      {
+        "n": 1,
+        "type": "evidence",
+        "text": "The requester states how personal accounts of sanctioned apps are classified.",
+        "source": {
+          "quote": "Personal accounts of sanctioned apps count as unsanctioned.",
+          "part_id": "part_760be1dd_e1_0012",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      }
+    ],
+    "FR-21": [
+      {
+        "n": 1,
+        "type": "evidence",
+        "text": "The requester asks to allow the ChatGPT Enterprise tenant and block personal ChatGPT accounts.",
+        "source": {
+          "quote": "Allow the ChatGPT Enterprise tenant and block personal ChatGPT accounts.",
+          "part_id": "part_760be1dd_e1_0027",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      }
+    ],
+    "FR-22": [
+      {
+        "n": 1,
+        "type": "evidence",
+        "text": "The requirement extends the ChatGPT treatment to other named apps.",
+        "source": {
+          "quote": "The same for Microsoft Copilot, Gemini, Claude, etc.",
+          "part_id": "part_760be1dd_e1_0028",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 2,
+        "type": "evidence",
+        "text": "The ChatGPT treatment it refers to.",
+        "source": {
+          "quote": "Allow the ChatGPT Enterprise tenant and block personal ChatGPT accounts.",
+          "part_id": "part_760be1dd_e1_0027",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 3,
+        "type": "inference",
+        "text": "Joining the two steps: the allow-tenant, block-personal treatment applies to Microsoft Copilot, Gemini, Claude and similar apps.",
+        "source": null,
+        "from": [
+          1,
+          2
+        ]
+      }
+    ],
+    "FR-23": [
+      {
+        "n": 1,
+        "type": "evidence",
+        "text": "The part states the enforcement platform and who manages it.",
+        "source": {
+          "quote": "Enforcement uses Enterprise DLP data profiles behind AI Access Security, Prisma Access and Prisma Browser, managed by Northwind.",
+          "part_id": "part_760be1dd_e1_0010",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      }
+    ],
+    "FR-24": [
+      {
+        "n": 1,
+        "type": "evidence",
+        "text": "The part states the inline inspection path for managed endpoints.",
+        "source": {
+          "quote": "Managed Windows laptops (Edge) and macOS: inline inspection through Prisma Access, chained behind the existing Blue Coat proxy during the transition.",
+          "part_id": "part_760be1dd_e1_0021",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 2,
+        "type": "finding",
+        "text": "The research result confirms the same source.",
+        "source": {
+          "quote": "Managed Windows laptops (Edge) and macOS: inline inspection through Prisma Access, chained behind the existing Blue Coat proxy during the transition.",
+          "part_id": null,
+          "task_id": "task-test15-research-0002",
+          "source_id": "part_760be1dd_e1_0021",
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      }
+    ],
+    "FR-25": [
+      {
+        "n": 1,
+        "type": "evidence",
+        "text": "The source describes the existing firewall estate.",
+        "source": {
+          "quote": "Data-centre firewalls: PA-5400 pairs in Frankfurt and Pune, PAN-OS 11.1, Panorama-managed.",
+          "part_id": "part_760be1dd_e1_0022",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      }
+    ],
+    "FR-26": [
+      {
+        "n": 1,
+        "type": "evidence",
+        "text": "The part lists this decryption policy.",
+        "source": {
+          "quote": "decryption policy for GenAI traffic with non-file inspection enabled",
+          "part_id": "part_760be1dd_e1_0054",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      }
+    ],
+    "FR-27": [
+      {
+        "n": 1,
+        "type": "evidence",
+        "text": "The part lists directory groups for contractors.",
+        "source": {
+          "quote": "directory groups for contractors",
+          "part_id": "part_760be1dd_e1_0054",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      }
+    ],
+    "FR-28": [
+      {
+        "n": 1,
+        "type": "evidence",
+        "text": "The source names the required upgrade and its purpose.",
+        "source": {
+          "quote": "PAN-OS upgrade to 11.2.4 or later (ChatGPT file inspection)",
+          "part_id": "part_760be1dd_e1_0056",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 2,
+        "type": "evidence",
+        "text": "The source gives the current version.",
+        "source": {
+          "quote": "Data-centre firewalls: PA-5400 pairs in Frankfurt and Pune, PAN-OS 11.1, Panorama-managed.",
+          "part_id": "part_760be1dd_e1_0022",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 3,
+        "type": "inference",
+        "text": "The firewalls run 11.1 today, so reaching 11.2.4 or later requires an upgrade.",
+        "source": null,
+        "from": [
+          1,
+          2
+        ]
+      }
+    ],
+    "FR-29": [
+      {
+        "n": 1,
+        "type": "evidence",
+        "text": "The customer states how prompts and uploads to internal tools are handled.",
+        "source": {
+          "quote": "Prompts and uploads to internal tools are logged and not blocked.",
+          "part_id": "part_760be1dd_e1_0033",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      }
+    ],
+    "FR-30": [
+      {
+        "n": 1,
+        "type": "evidence",
+        "text": "The customer states that email DLP is covered by another case.",
+        "source": {
+          "quote": "Email DLP: covered by case RC-2026-0098 (Exchange Online outbound inspection).",
+          "part_id": "part_760be1dd_e1_0042",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      }
+    ],
+    "FR-31": [
+      {
+        "n": 1,
+        "type": "evidence",
+        "text": "The customer states that USB and printing are covered by another project.",
+        "source": {
+          "quote": "USB and printing: covered by the endpoint DLP project.",
+          "part_id": "part_760be1dd_e1_0043",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      }
+    ],
+    "FR-32": [
+      {
+        "n": 1,
+        "type": "evidence",
+        "text": "The pilot size, locations and start are stated in the source.",
+        "source": {
+          "quote": "Pilot: about 200 developers, half in Frankfurt and half in Pune, from the second half of November 2026.",
+          "part_id": "part_760be1dd_e1_0044",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      }
+    ],
+    "FR-33": [
+      {
+        "n": 1,
+        "type": "evidence",
+        "text": "The source states the rollout year and its two sequencing constraints.",
+        "source": {
+          "quote": "Group-wide rollout in 2027, after the PAN-OS upgrade and before DPDP Phase III (May 2027).",
+          "part_id": "part_760be1dd_e1_0046",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      }
+    ],
+    "FR-34": [
+      {
+        "n": 1,
+        "type": "evidence",
+        "text": "The training scope and the EU AI Act Article 4 basis are stated in the source.",
+        "source": {
+          "quote": "Training: an AI literacy module for every user of a sanctioned tool (EU AI Act Article 4).",
+          "part_id": "part_760be1dd_e1_0047",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      }
+    ],
+    "NFR-01": [
+      {
+        "n": 1,
+        "type": "evidence",
+        "text": "The member requires real-time inspection of prompts and uploads. No latency figure is stated.",
+        "source": {
+          "quote": "Real-time inspection of prompts and uploads.",
+          "part_id": "part_760be1dd_e1_0035",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      }
+    ],
+    "NFR-04": [
+      {
+        "n": 1,
+        "type": "evidence",
+        "text": "The source states speed as a must. No target value is given.",
+        "source": {
+          "quote": "Inspection must be fast, and the block page must be user-friendly.",
+          "part_id": "part_760be1dd_e1_0040",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      }
+    ],
+    "NFR-05": [
+      {
+        "n": 1,
+        "type": "evidence",
+        "text": "The source states a user-friendly block page as a must. No measure of 'user-friendly' is given.",
+        "source": {
+          "quote": "Inspection must be fast, and the block page must be user-friendly.",
+          "part_id": "part_760be1dd_e1_0040",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      }
+    ]
+  },
+  "open_questions": [
+    {
+      "question_id": "T2-n1",
+      "question": "Corporate iPhones (about 16,500) and personal phones with Outlook and Teams (about 7,000): to be assessed.",
+      "source_quote": "Corporate iPhones (about 16,500) and personal phones with Outlook and Teams (about 7,000): to be assessed.",
+      "part_id": "part_760be1dd_e1_0025"
+    },
+    {
+      "question_id": "T2-n2",
+      "question": "Contractors on vendor laptops: block or warn?",
+      "source_quote": "Contractors on vendor laptops: block or warn?",
+      "part_id": "part_760be1dd_e1_0048"
+    },
+    {
+      "question_id": "T2-n3",
+      "question": "Coding-assistant plugins in the IDE: in scope?",
+      "source_quote": "Coding-assistant plugins in the IDE: in scope?",
+      "part_id": "part_760be1dd_e1_0052"
+    },
+    {
+      "question_id": "T3-n3",
+      "question": "Prompts longer than the inspection limit are handled as needed.",
+      "source_quote": "Prompts longer than the inspection limit are handled as needed.",
+      "part_id": "part_760be1dd_e1_0026"
+    },
+    {
+      "question_id": "T7-n1",
+      "question": "Works council: is a works agreement needed before the pilot?",
+      "source_quote": "Works council: is a works agreement needed before the pilot?",
+      "part_id": "part_760be1dd_e1_0049"
+    },
+    {
+      "question_id": "T7-n2",
+      "question": "Retention of logs and snippets: DPO and Legal to agree.",
+      "source_quote": "Retention of logs and snippets: DPO and Legal to agree.",
+      "part_id": "part_760be1dd_e1_0050"
+    }
+  ],
+  "policy_marks": [],
+  "critic_notes": [
+    {
+      "finding_id": "cr-r1-30",
+      "req_id": null,
+      "req_ids": [
+        "FR-05",
+        "FR-06"
+      ],
+      "note": "FR-06 'Coverage extends to all GenAI apps' vs FR-05 'Native desktop apps (ChatGPT for macOS and Windows) are not assessed in v0.3'."
+    },
+    {
+      "finding_id": "cr-r1-31",
+      "req_id": "FR-16",
+      "req_ids": null,
+      "note": "FR-16 'following the per-label action table': the table's three action columns are never defined in the sources, so which column applies to which tool or channel is unclear."
+    },
+    {
+      "finding_id": "cr-r1-32",
+      "req_id": null,
+      "req_ids": [
+        "FR-09",
+        "FR-17"
+      ],
+      "note": "FR-09 'shall block uploads of source code' (and FR-21 'personal ChatGPT accounts are blocked') vs FR-17 'In phase 1 the default action is log only'. FR-09 and FR-21 do not say they apply only after blocking is switched on."
+    },
+    {
+      "finding_id": "cr-r1-33",
+      "req_id": "FR-22",
+      "req_ids": null,
+      "note": "FR-22 'applies to Microsoft Copilot, Gemini and Claude, and to other similar apps': no finding confirms these apps can allow the corporate tenant while blocking personal accounts."
+    },
+    {
+      "finding_id": "cr-r1-34",
+      "req_id": "FR-15",
+      "req_ids": null,
+      "note": "FR-15 'sent to a tolerated tool': 'tolerated' is not defined and is not tied to sanctioned or unsanctioned."
+    },
+    {
+      "finding_id": "cr-r1-01",
+      "req_id": "NFR-04",
+      "req_ids": null,
+      "note": "NFR-04 uses vague terms: \"fast\""
+    },
+    {
+      "finding_id": "cr-r1-02",
+      "req_id": "NFR-05",
+      "req_ids": null,
+      "note": "NFR-05 uses vague terms: \"user-friendly\""
+    },
+    {
+      "finding_id": "cr-r1-03",
+      "req_id": "FR-01",
+      "req_ids": null,
+      "note": "No acceptance criteria: no source states the expected behaviour."
+    },
+    {
+      "finding_id": "cr-r1-04",
+      "req_id": "FR-02",
+      "req_ids": null,
+      "note": "No acceptance criteria: no source states the expected behaviour."
+    },
+    {
+      "finding_id": "cr-r1-05",
+      "req_id": "FR-03",
+      "req_ids": null,
+      "note": "No acceptance criteria: no source states the expected behaviour."
+    },
+    {
+      "finding_id": "cr-r1-06",
+      "req_id": "FR-04",
+      "req_ids": null,
+      "note": "No acceptance criteria: no source states the expected behaviour."
+    },
+    {
+      "finding_id": "cr-r1-07",
+      "req_id": "FR-06",
+      "req_ids": null,
+      "note": "No acceptance criteria: no source states the expected behaviour."
+    },
+    {
+      "finding_id": "cr-r1-08",
+      "req_id": "FR-07",
+      "req_ids": null,
+      "note": "No acceptance criteria: no source states the expected behaviour."
+    },
+    {
+      "finding_id": "cr-r1-09",
+      "req_id": "FR-08",
+      "req_ids": null,
+      "note": "No acceptance criteria: no source states the expected behaviour."
+    },
+    {
+      "finding_id": "cr-r1-10",
+      "req_id": "FR-09",
+      "req_ids": null,
+      "note": "No acceptance criteria: no source states the expected behaviour."
+    },
+    {
+      "finding_id": "cr-r1-11",
+      "req_id": "FR-10",
+      "req_ids": null,
+      "note": "No acceptance criteria: no source states the expected behaviour."
+    },
+    {
+      "finding_id": "cr-r1-12",
+      "req_id": "FR-11",
+      "req_ids": null,
+      "note": "No acceptance criteria: no source states the expected behaviour."
+    },
+    {
+      "finding_id": "cr-r1-13",
+      "req_id": "FR-12",
+      "req_ids": null,
+      "note": "No acceptance criteria: no source states the expected behaviour."
+    },
+    {
+      "finding_id": "cr-r1-14",
+      "req_id": "FR-13",
+      "req_ids": null,
+      "note": "No acceptance criteria: no source states the expected behaviour."
+    },
+    {
+      "finding_id": "cr-r1-15",
+      "req_id": "FR-14",
+      "req_ids": null,
+      "note": "No acceptance criteria: no source states the expected behaviour."
+    },
+    {
+      "finding_id": "cr-r1-16",
+      "req_id": "FR-15",
+      "req_ids": null,
+      "note": "No acceptance criteria: no source states the expected behaviour."
+    },
+    {
+      "finding_id": "cr-r1-17",
+      "req_id": "FR-16",
+      "req_ids": null,
+      "note": "No acceptance criteria: no source states the expected behaviour."
+    },
+    {
+      "finding_id": "cr-r1-18",
+      "req_id": "FR-17",
+      "req_ids": null,
+      "note": "No acceptance criteria: no source states the expected behaviour."
+    },
+    {
+      "finding_id": "cr-r1-19",
+      "req_id": "FR-19",
+      "req_ids": null,
+      "note": "No acceptance criteria: no source states the expected behaviour."
+    },
+    {
+      "finding_id": "cr-r1-20",
+      "req_id": "FR-20",
+      "req_ids": null,
+      "note": "No acceptance criteria: no source states the expected behaviour."
+    },
+    {
+      "finding_id": "cr-r1-21",
+      "req_id": "FR-21",
+      "req_ids": null,
+      "note": "No acceptance criteria: no source states the expected behaviour."
+    },
+    {
+      "finding_id": "cr-r1-22",
+      "req_id": "FR-22",
+      "req_ids": null,
+      "note": "No acceptance criteria: the re-drafted requirement failed the checks: no_new_facts_in_inference."
+    },
+    {
+      "finding_id": "cr-r1-23",
+      "req_id": "FR-23",
+      "req_ids": null,
+      "note": "No acceptance criteria: no source states the expected behaviour."
+    },
+    {
+      "finding_id": "cr-r1-24",
+      "req_id": "FR-24",
+      "req_ids": null,
+      "note": "No acceptance criteria: no source states the expected behaviour."
+    },
+    {
+      "finding_id": "cr-r1-25",
+      "req_id": "FR-26",
+      "req_ids": null,
+      "note": "No acceptance criteria: no source states the expected behaviour."
+    },
+    {
+      "finding_id": "cr-r1-26",
+      "req_id": "FR-27",
+      "req_ids": null,
+      "note": "No acceptance criteria: no source states the expected behaviour."
+    },
+    {
+      "finding_id": "cr-r1-27",
+      "req_id": "FR-32",
+      "req_ids": null,
+      "note": "No acceptance criteria: no source states the expected behaviour."
+    },
+    {
+      "finding_id": "cr-r1-28",
+      "req_id": "FR-34",
+      "req_ids": null,
+      "note": "No acceptance criteria: no source states the expected behaviour."
+    },
+    {
+      "finding_id": "cr-r1-29",
+      "req_id": null,
+      "req_ids": null,
+      "note": "Topic T1 has neither a requirement nor an open question."
+    }
+  ],
+  "unverified": [],
+  "pending_estimates": [
+    "FR-01",
+    "FR-02",
+    "FR-03",
+    "FR-04",
+    "FR-05",
+    "FR-06",
+    "FR-07",
+    "FR-08",
+    "FR-09",
+    "FR-10",
+    "FR-11",
+    "FR-12",
+    "FR-13",
+    "FR-14",
+    "FR-15",
+    "FR-16",
+    "FR-17",
+    "FR-18",
+    "FR-19",
+    "FR-20",
+    "FR-21",
+    "FR-22",
+    "FR-23",
+    "FR-24",
+    "FR-25",
+    "FR-26",
+    "FR-27",
+    "FR-28",
+    "FR-29",
+    "FR-30",
+    "FR-31",
+    "FR-32",
+    "FR-33",
+    "FR-34",
+    "NFR-01",
+    "NFR-04",
+    "NFR-05"
+  ],
+  "feedback_resolution": [],
+  "changes_since_last_round": null,
+  "feedback_types": [
+    "answer",
+    "edit",
+    "remove",
+    "accept_flag",
+    "recheck",
+    "missing_or_wrong",
+    "add"
+  ],
+  "not_drafted": [],
+  "rules_only": [],
+  "policy_unchecked": [],
+  "allowed_findings": []
+}

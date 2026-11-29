@@ -1,0 +1,37 @@
+flowchart LR
+    SRC["Customer material<br/>calls · documents · chat · email · images"]
+    subgraph ING["1 · Ingestion"]
+        GW["Gateway"] --> AD["Format readers"] --> TB["Buffer"] --> GS["Safety check"] --> ST["Package store"]
+    end
+    ORC{{"Orchestrator<br/>rule-based coordinator"}}
+    subgraph CTX["2 · Context Brain"]
+        CB["Load → Warm up → Prepare →<br/>Extract (AI) → Organise (AI) → Build tasks"]
+    end
+    subgraph AG["3 · Specialist agents"]
+        PA["Precedent"] ~~~ LV["Live system checker"] ~~~ ER["Researcher"]
+    end
+    subgraph CON["4 · Consolidation"]
+        CO["Draft → Check → Critics → Policy → Safety →<br/>BRD and ERD"]
+    end
+    HUM(["Human review<br/>web app · Slack"])
+    subgraph STORES["Stores"]
+        direction TB
+        M1[("Case memory")] ~~~ M2[("Past data")] ~~~ M6[("Handbook")]
+        PR[("Policy registry")] ~~~ DR[("Document repository")] ~~~ AR[("Case archive")]
+    end
+    subgraph SVC["Shared services"]
+        direction TB
+        MG["Model gateway"] ~~~ TG["Tool gateway"] ~~~ IDS["Identity and access"] ~~~ OBS["Traces and metrics"]
+    end
+    SRC --> GW
+    ST -->|"package ready"| ORC
+    ORC <-->|"run · revise · update"| CTX
+    ORC <-->|"tasks · results"| AG
+    ORC <-->|"draft · held · done"| CON
+    ORC <-->|"review · decision"| HUM
+    ORC -->|"publish"| DR
+    ORC -->|"archive"| AR
+    classDef orch fill:#ffe8cc,stroke:#d9480f,color:#1c1c1c,font-weight:bold
+    classDef store fill:#dbe4ff,stroke:#364fc7,color:#1c1c1c
+    class ORC orch
+    class M1,M2,M6,PR,DR,AR store

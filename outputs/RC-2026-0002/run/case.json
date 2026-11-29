@@ -1,0 +1,199 @@
+{
+  "case": {
+    "case_id": "RC-2026-0002",
+    "trace_id": "tr-9f9a7bef",
+    "state": "awaiting_review",
+    "round": 1,
+    "organise_lock": null,
+    "created_at": "2026-11-29 22:32:56.556999+00:00",
+    "updated_at": "2026-11-29 22:36:41.942829+00:00"
+  },
+  "runs": [
+    {
+      "run_id": "run-RC-2026-0002-01",
+      "case_id": "RC-2026-0002",
+      "round": 1,
+      "started_by": "package.ingested",
+      "package_id": "pkg-2026-11-29-0002",
+      "state": "tasks_closed",
+      "created_at": "2026-11-29 22:32:56.562091+00:00",
+      "updated_at": "2026-11-29 22:34:51.358086+00:00"
+    }
+  ],
+  "tasks": [
+    {
+      "task_id": "task-RC-2026-0002-live-0001",
+      "run_id": "run-RC-2026-0002-01",
+      "agent": "live_system_verifier",
+      "depends_on": [],
+      "state": "failed",
+      "attempts": 3,
+      "result_key": null,
+      "reason_code": "invalid_reply"
+    },
+    {
+      "task_id": "task-RC-2026-0002-live-0002",
+      "run_id": "run-RC-2026-0002-01",
+      "agent": "live_system_verifier",
+      "depends_on": [],
+      "state": "answered",
+      "attempts": 1,
+      "result_key": "case/RC-2026-0002/results/task-RC-2026-0002-live-0002.json",
+      "reason_code": null
+    },
+    {
+      "task_id": "task-RC-2026-0002-past-0001",
+      "run_id": "run-RC-2026-0002-01",
+      "agent": "precedent",
+      "depends_on": [],
+      "state": "not_found",
+      "attempts": 1,
+      "result_key": "case/RC-2026-0002/results/task-RC-2026-0002-past-0001.json",
+      "reason_code": null
+    },
+    {
+      "task_id": "task-RC-2026-0002-past-0002",
+      "run_id": "run-RC-2026-0002-01",
+      "agent": "precedent",
+      "depends_on": [],
+      "state": "not_found",
+      "attempts": 1,
+      "result_key": "case/RC-2026-0002/results/task-RC-2026-0002-past-0002.json",
+      "reason_code": null
+    },
+    {
+      "task_id": "task-RC-2026-0002-past-0003",
+      "run_id": "run-RC-2026-0002-01",
+      "agent": "precedent",
+      "depends_on": [],
+      "state": "not_found",
+      "attempts": 1,
+      "result_key": "case/RC-2026-0002/results/task-RC-2026-0002-past-0003.json",
+      "reason_code": null
+    },
+    {
+      "task_id": "task-RC-2026-0002-past-0004",
+      "run_id": "run-RC-2026-0002-01",
+      "agent": "precedent",
+      "depends_on": [],
+      "state": "not_found",
+      "attempts": 1,
+      "result_key": "case/RC-2026-0002/results/task-RC-2026-0002-past-0004.json",
+      "reason_code": null
+    },
+    {
+      "task_id": "task-RC-2026-0002-research-0001",
+      "run_id": "run-RC-2026-0002-01",
+      "agent": "external_research",
+      "depends_on": [],
+      "state": "failed",
+      "attempts": 3,
+      "result_key": null,
+      "reason_code": "invalid_reply"
+    }
+  ],
+  "failures": [
+    {
+      "failure_id": 7,
+      "case_id": "RC-2026-0002",
+      "run_id": "run-RC-2026-0002-01",
+      "task_id": "task-RC-2026-0002-research-0001",
+      "step": "agents",
+      "reason_code": "invalid_reply",
+      "detail": "the agent reported a failure",
+      "checkpoint_key": "case/RC-2026-0002/checkpoints/task-RC-2026-0002-research-0001/1-S7-2.json",
+      "after_step": "S7",
+      "next_step": "reply_builder",
+      "at": "2026-11-29 22:34:24.660243+00:00",
+      "failure_key": "task-RC-2026-0002-research-0001:1"
+    },
+    {
+      "failure_id": 8,
+      "case_id": "RC-2026-0002",
+      "run_id": "run-RC-2026-0002-01",
+      "task_id": "task-RC-2026-0002-research-0001",
+      "step": "agents",
+      "reason_code": "invalid_reply",
+      "detail": "the agent reported a failure",
+      "checkpoint_key": "case/RC-2026-0002/checkpoints/task-RC-2026-0002-research-0001/2-S7.json",
+      "after_step": "S7",
+      "next_step": "reply_builder",
+      "at": "2026-11-29 22:34:24.896005+00:00",
+      "failure_key": "task-RC-2026-0002-research-0001:2"
+    },
+    {
+      "failure_id": 9,
+      "case_id": "RC-2026-0002",
+      "run_id": "run-RC-2026-0002-01",
+      "task_id": "task-RC-2026-0002-research-0001",
+      "step": "agents",
+      "reason_code": "invalid_reply",
+      "detail": "the agent reported a failure",
+      "checkpoint_key": "case/RC-2026-0002/checkpoints/task-RC-2026-0002-research-0001/3-S7.json",
+      "after_step": "S7",
+      "next_step": "reply_builder",
+      "at": "2026-11-29 22:34:25.220684+00:00",
+      "failure_key": "task-RC-2026-0002-research-0001:3"
+    },
+    {
+      "failure_id": 10,
+      "case_id": "RC-2026-0002",
+      "run_id": "run-RC-2026-0002-01",
+      "task_id": "task-RC-2026-0002-live-0001",
+      "step": "agents",
+      "reason_code": "invalid_reply",
+      "detail": "the agent reported a failure",
+      "checkpoint_key": "case/RC-2026-0002/checkpoints/task-RC-2026-0002-live-0001/1-S1.json",
+      "after_step": "S1",
+      "next_step": "S2",
+      "at": "2026-11-29 22:34:28.828670+00:00",
+      "failure_key": "task-RC-2026-0002-live-0001:1"
+    },
+    {
+      "failure_id": 11,
+      "case_id": "RC-2026-0002",
+      "run_id": "run-RC-2026-0002-01",
+      "task_id": "task-RC-2026-0002-live-0001",
+      "step": "agents",
+      "reason_code": "invalid_reply",
+      "detail": "the agent reported a failure",
+      "checkpoint_key": "case/RC-2026-0002/checkpoints/task-RC-2026-0002-live-0001/1-S1.json",
+      "after_step": "S1",
+      "next_step": "S2",
+      "at": "2026-11-29 22:34:51.169071+00:00",
+      "failure_key": "task-RC-2026-0002-live-0001:2"
+    },
+    {
+      "failure_id": 12,
+      "case_id": "RC-2026-0002",
+      "run_id": "run-RC-2026-0002-01",
+      "task_id": "task-RC-2026-0002-live-0001",
+      "step": "agents",
+      "reason_code": "invalid_reply",
+      "detail": "the agent reported a failure",
+      "checkpoint_key": "case/RC-2026-0002/checkpoints/task-RC-2026-0002-live-0001/1-S1.json",
+      "after_step": "S1",
+      "next_step": "S2",
+      "at": "2026-11-29 22:34:51.351645+00:00",
+      "failure_key": "task-RC-2026-0002-live-0001:3"
+    }
+  ],
+  "transitions": [
+    [
+      null,
+      "collecting"
+    ],
+    [
+      "collecting",
+      "consolidating"
+    ],
+    [
+      "consolidating",
+      "publishing_draft"
+    ],
+    [
+      "publishing_draft",
+      "awaiting_review"
+    ]
+  ]
+}

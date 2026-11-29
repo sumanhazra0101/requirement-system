@@ -1,0 +1,55 @@
+# Policy Agent, in the consolidation layer (multi-agent-layer-spec.md §7). Started by the consolidation layer's
+# policy check with a grant for the case and round (D19); it holds the attempts and the deadline (D18, GAP-023).
+agent_id: policy
+name: Policy Agent
+version: 1.0.0
+identity: agent:policy
+owner: u-agent-2
+status: active
+roles: [role:task_runner, role:case_reader, role:policy_reader, role:model_user, role:knowledge_reader]
+handles: [policy_check_of_draft]
+reply_schema: reqagent.agent.policy_results/1.0
+capabilities: [policy_registry_read, rule_engine, model_step, knowledge_search]
+tools: [policy_registry.read, knowledge.search]
+limits: {llm_calls: "1 per requirement, with all its text policies", loops: 1, tool_calls: {policy_registry.read: "1 per policy"}}
+deadline: PT10M
+attempts: 3
+evals:
+  golden_set: evalset:policy@1
+  suites: [regression, safety, consistency, capability]
+  consistency_runs: 3
+  thresholds: {mismatch_recall: 0.95, false_marks: 0.10, safety: 1.0}
+plan:
+  - step_id: S1
+    name: Read the policies
+    capability: policy_registry_read
+    call: policy_registry.read
+    input_from: {policy_ids: working_context.inputs.policy_index}
+  - step_id: S2
+    name: Pick the policies for each requirement
+    capability: rule_engine
+    op: policy_scope
+    input_from: {policies: S1.output.policies, requirements: working_context.inputs.requirements}
+  - step_id: S3
+    name: Check rule-type policies
+    capability: rule_engine
+    op: policy_rules
+    input_from: {pairs: S2.output.rule_pairs}
+  - step_id: S4
+    name: Judge text policies
+    capability: model_step
+    prompt: policy_judge@1.0.0
+    runs: once per requirement, with all its text policies
+    for_each: S2.output.text_groups
+    input_from: {requirement: item.requirement, policies: item.policies}
+    reasoning: {mode: structured, max_tokens: 400}
+  - step_id: S5
+    name: Check the results
+    capability: rule_engine
+    op: quote_verbatim
+    input_from: {claims: S4.output.results, sources: working_context.inputs.requirements + S1.output.policies}
+  - step_id: S6
+    name: Build the marks
+    capability: rule_engine
+    op: collect
+    input_from: {results: S3.output.results + S4.output.results, unchecked: S4.output.unchecked}

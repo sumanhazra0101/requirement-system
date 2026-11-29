@@ -1,0 +1,14 @@
+{
+  "event": "review.decided",
+  "run_id": "run-RC-2026-0142-01",
+  "case_id": "RC-2026-0142",
+  "review_id": "rev-RC-2026-0142-r1",
+  "round": 1,
+  "decision": "approved",
+  "decided_by": "u-1007",
+  "role": "requirement_owner",
+  "channel": "slack",
+  "feedback": [],
+  "feedback_key": null,
+  "decided_at": "2026-10-22T11:30:00Z"
+}

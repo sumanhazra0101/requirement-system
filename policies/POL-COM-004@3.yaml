@@ -1,0 +1,11 @@
+# architecture-overview.md §5.1
+policy_id: POL-COM-004
+version: "3"
+kind: commercial
+title: Maximum discount
+statement: Discounts above 20% are not offered without written VP Sales approval.
+scope: {case_types: [customer_requirements], product_areas: ["*"], regions: ["*"]}
+check: {type: numeric_limit, field: discount_percent, max: 20}
+exception: {approver_role: vp_sales}
+owner: finance
+effective_from: 2026-01-01

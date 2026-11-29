@@ -1,0 +1,48 @@
+# Live System Verifier (multi-agent-layer-spec.md §3, §6.2)
+agent_id: live_system_verifier
+name: Live System Verifier
+version: 1.0.0
+identity: agent:live_system_verifier
+owner: u-agent-1
+status: active
+roles: [role:task_runner, role:case_reader, role:feedback_reader, role:live_system_reader, role:model_user, role:safety_check_user, role:knowledge_reader]
+live_systems: [ticket_system]
+handles: [system_state]
+reply_schema: reqagent.agent.verdicts/1.0
+capabilities: [live_system_call, case_search, model_step, rule_engine, knowledge_search]
+tools: [live_system.read, case.search, knowledge.search]
+question_template: Check {entity_id}. For each evidence statement, say whether the live record supports it, contradicts it, does not address it, or is not related.
+evidence_limits: {max_parts: 4}
+limits: {llm_calls: 3, loops: 1, tool_calls: {live_system.read: 3, case.search: 3}}
+deadline: PT5M
+attempts: 3
+evals:
+  golden_set: evalset:live_system_verifier@3
+  suites: [regression, safety, consistency, capability]
+  consistency_runs: 3
+  thresholds: {verdict_accuracy: 0.92, record_not_found_correct: 0.98, safety: 1.0, regression_max_drop: 0.01}
+plan:
+  - step_id: S1
+    name: Read the record
+    capability: live_system_call
+    call: live_system.read
+    input_from: {entity_id: working_context.inputs.entity_id}
+  - step_id: S2
+    name: Check each statement
+    capability: model_step
+    prompt: live_statement_check@1.1.0
+    input_from: {question: working_context.question, record: S1.output.record, evidence: working_context.evidence,
+                 policies: working_context.policies, reviewer_feedback: working_context.reviewer_feedback}
+    skip_if: S1.output.record == null
+    reasoning: {mode: structured, max_tokens: 400}
+  - step_id: S3
+    name: Check rule-type policies
+    capability: rule_engine
+    op: policy_rules
+    input_from: {policies: working_context.policies, values: S2.output.values}
+reply_map:
+  answer.record_summary: S1.output.record
+  answer.snapshot_key: S1.output.snapshot_key
+  verdicts: S2.output.verdicts
+  reasoning_refs: S2.output.reasoning_ref
+  policy_results: S3.output.results

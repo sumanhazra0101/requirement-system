@@ -1,0 +1,63 @@
+# Traces from the backend go through here to Jaeger.
+# The redaction processor keeps only allow-listed span attributes: traces carry IDs, counts and statuses, never content.
+receivers:
+  otlp:
+    protocols:
+      grpc: {endpoint: 0.0.0.0:4317}
+      http: {endpoint: 0.0.0.0:4318}
+
+processors:
+  memory_limiter: {check_interval: 1s, limit_mib: 200}
+  redaction:
+    allow_all_keys: false
+    allowed_keys:
+      # the resource's service name, or Jaeger files every span under missing-service-name
+      - service.name
+      # our own spans
+      - case_id
+      - run_id
+      - task_id
+      - round
+      - component
+      - status
+      - reason_code
+      - attempt
+      - duration_ms
+      - count
+      - agent_id
+      - model
+      - provider
+      - template_id
+      - template_version
+      - tokens_in
+      - tokens_out
+      - repairs
+      - cost_usd        # model call cost, from config/model_prices.yaml (a plan addition)
+      - list_cost_usd
+      # OpenInference spans from LangGraph and DSPy (inputs and outputs are hidden at source too)
+      - openinference.span.kind
+      - llm.model_name
+      - llm.provider
+      - llm.token_count.prompt
+      - llm.token_count.completion
+      - llm.token_count.total
+    summary: info
+  batch: {}
+
+extensions:
+  file_storage: {directory: /var/lib/otelcol/queue}
+  health_check: {}
+
+exporters:
+  otlp/jaeger:
+    endpoint: jaeger:4317
+    tls: {insecure: true}
+    sending_queue: {enabled: true, storage: file_storage}   # spans wait on disk while Jaeger restarts
+
+service:
+  extensions: [file_storage, health_check]
+  pipelines:
+    traces:
+      receivers: [otlp]
+      processors: [memory_limiter, redaction, batch]
+      exporters: [otlp/jaeger]

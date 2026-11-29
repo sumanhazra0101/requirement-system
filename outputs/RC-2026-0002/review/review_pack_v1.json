@@ -1,0 +1,148 @@
+{
+  "case_id": "RC-2026-0002",
+  "round": 1,
+  "review_pack_version": 1,
+  "requirements": [
+    {
+      "req_id": "FR-01",
+      "statement": "The solution shall provide paste control with data profiles, tracked as ticket DLP-544.",
+      "rationale_ref": "FR-01",
+      "marks": [
+        "Critic: unconfirmed basis"
+      ]
+    },
+    {
+      "req_id": "FR-02",
+      "statement": "The solution shall provide a weekly summary that ranks users.",
+      "rationale_ref": "FR-02",
+      "marks": [
+        "Critic: ambiguous",
+        "Critic: ambiguous"
+      ]
+    }
+  ],
+  "rationales": {
+    "FR-01": [
+      {
+        "n": 1,
+        "type": "evidence",
+        "text": "The customer's note names paste control with data profiles as a piece of work tracked under ticket DLP-544.",
+        "source": {
+          "quote": "Paste control with data profiles is ticket DLP-544.",
+          "part_id": "part_1ee86ece_e1_0003",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 2,
+        "type": "inference",
+        "text": "The topic is about DLP controls, and the ticket names paste control with data profiles as a control to deliver. So the solution is expected to provide it, with DLP-544 as its tracking reference.",
+        "source": null,
+        "from": [
+          1
+        ]
+      }
+    ],
+    "FR-02": [
+      {
+        "n": 1,
+        "type": "evidence",
+        "text": "The customer says the weekly summary ranks users.",
+        "source": {
+          "quote": "The weekly summary Priya asked for ranks users.",
+          "part_id": "part_1ee86ece_e1_0003",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 2,
+        "type": "inference",
+        "text": "A summary that ranks users must be produced every week, so the solution shall provide it. The past-case lookup found no record, so nothing more about the ranking is assumed.",
+        "source": null,
+        "from": [
+          1
+        ]
+      }
+    ]
+  },
+  "open_questions": [
+    {
+      "question_id": "T1-n4",
+      "question": "Someone needs to say which one applies to DevAssist in Pune.",
+      "source_quote": "Someone needs to say which one applies to DevAssist in Pune.",
+      "part_id": "part_1ee86ece_e1_0003"
+    },
+    {
+      "question_id": "T3-n2",
+      "question": "Globex would have to sanction it on their side first.",
+      "source_quote": "Globex would have to sanction it on their side first.",
+      "part_id": "part_1ee86ece_e1_0003"
+    },
+    {
+      "question_id": "T6-n1",
+      "question": "Teams desktop is new in the email of 26 November.",
+      "source_quote": "Teams desktop is new in the email of 26 November.",
+      "part_id": "part_1ee86ece_e1_0003"
+    }
+  ],
+  "policy_marks": [],
+  "critic_notes": [
+    {
+      "finding_id": "cr-r1-02",
+      "req_id": "FR-01",
+      "req_ids": null,
+      "note": "FR-01 'shall provide paste control with data profiles' rests on 'the solution is expected to provide it', inferred from 'Paste control with data profiles is ticket DLP-544.'"
+    },
+    {
+      "finding_id": "cr-r1-03",
+      "req_id": "FR-02",
+      "req_ids": null,
+      "note": "FR-02 'ranks users' gives no ranking basis, and the acceptance criterion 'lists users in ranked order' gives no sort key or direction."
+    },
+    {
+      "finding_id": "cr-r1-04",
+      "req_id": "FR-02",
+      "req_ids": null,
+      "note": "FR-02 'A summary is produced once for each week' does not define a week boundary or time zone."
+    },
+    {
+      "finding_id": "cr-r1-01",
+      "req_id": null,
+      "req_ids": null,
+      "note": "Topic T5 has neither a requirement nor an open question."
+    }
+  ],
+  "unverified": [],
+  "pending_estimates": [
+    "FR-01",
+    "FR-02"
+  ],
+  "feedback_resolution": [],
+  "changes_since_last_round": null,
+  "feedback_types": [
+    "answer",
+    "edit",
+    "remove",
+    "accept_flag",
+    "recheck",
+    "missing_or_wrong",
+    "add"
+  ],
+  "not_drafted": [
+    "T1",
+    "T3"
+  ],
+  "rules_only": [],
+  "policy_unchecked": [],
+  "allowed_findings": []
+}

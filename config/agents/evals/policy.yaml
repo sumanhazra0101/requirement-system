@@ -1,0 +1,269 @@
+# Golden set for policy (multi-agent-layer-spec.md §2.12), from the spec's worked examples plus hard cases.
+- item_id: gs-policy-0001
+  agent: policy
+  source: case RC-2026-0142, round 1
+  labelled_by:
+  - u-eval-1
+  - u-eval-2
+  agent_task:
+    task_id: policy-RC-2026-0142-r1
+    dispatch_id: policy-RC-2026-0142-r1
+    topic_id: policy
+    depends_on: []
+    need: policy_check_of_draft
+    agent: policy
+    inputs:
+      case_id: RC-2026-0142
+      round: 1
+      draft_key: case/RC-2026-0142/outputs/brd_v1.json
+      requirements:
+      - req_id: FR-04
+        text: Block Restricted-class data pasted into unsanctioned GenAI apps.
+        product_area: GenAI DLP
+        fields:
+          enforcement_mode: block
+          channel: browser
+        evidence_part_ids:
+        - part_4be1c09d_e1_0042
+      - req_id: FR-07
+        text: Uploads of source code from internal tools are logged, not blocked.
+        product_area: GenAI DLP
+        fields:
+          enforcement_mode: log_only
+          channel: internal_tools
+        evidence_part_ids:
+        - part_4be1c09d_e1_0063
+      policy_index:
+      - policy_id: POL-SEC-017
+        version: '4'
+        kind: null
+        title: null
+      - policy_id: POL-COM-004
+        version: '3'
+        kind: null
+        title: null
+    evidence: []
+    more_evidence: null
+    policies: []
+    tools:
+    - policy_registry.read
+    budget: {}
+    reply_schema: reqagent.agent.policy_results/1.0
+  recorded_calls:
+  - call: policy_registry.read
+    input:
+      policy_ids:
+      - policy_id: POL-SEC-017
+        version: '4'
+      - policy_id: POL-COM-004
+        version: '3'
+    output:
+      policies:
+      - policy_id: POL-SEC-017
+        version: '4'
+        kind: security
+        title: Restricted data and unapproved AI services
+        statement: Restricted data must be blocked from reaching unapproved AI services. Logging alone is not sufficient.
+        check:
+          type: text
+        scope:
+          case_types:
+          - customer_requirements
+          product_areas:
+          - GenAI DLP
+          regions:
+          - '*'
+        owner: grc
+        effective_from: '2026-01-01'
+      - policy_id: POL-COM-004
+        version: '3'
+        kind: commercial
+        title: Maximum discount
+        statement: Discounts above 20% are not offered without written VP Sales approval.
+        check:
+          type: numeric_limit
+          field: discount_percent
+          max: 20
+        scope:
+          case_types:
+          - customer_requirements
+          product_areas:
+          - '*'
+          regions:
+          - '*'
+        owner: finance
+        effective_from: '2026-01-01'
+        exception:
+          approver_role: vp_sales
+  - call: model.run
+    input:
+      prompt: policy_judge@1.0.0
+    output:
+      reasoning:
+        steps:
+        - n: 1
+          thought: FR-04 says "Block Restricted-class data pasted into unsanctioned GenAI apps."
+          refs:
+          - FR-04
+        - n: 2
+          thought: The policy says "Restricted data must be blocked from reaching unapproved AI services."
+          refs:
+          - POL-SEC-017
+        - n: 3
+          thought: FR-04 blocks restricted data on that route, as the policy requires.
+          refs:
+          - FR-04
+          - POL-SEC-017
+        conclusion: 'FR-04: matches_policy.'
+      results:
+      - req_id: FR-04
+        policy_id: POL-SEC-017
+        version: '4'
+        result: matches_policy
+        requirement_quote: Block Restricted-class data pasted into unsanctioned GenAI apps.
+        policy_quote: Restricted data must be blocked from reaching unapproved AI services.
+        reason: The requirement blocks restricted data.
+        checked_by: agent
+        reasoning_steps:
+        - 1
+        - 2
+        - 3
+  - call: model.run
+    input:
+      prompt: policy_judge@1.0.0
+    output:
+      reasoning:
+        steps:
+        - n: 1
+          thought: FR-07 says "Uploads of source code from internal tools are logged, not blocked."
+          refs:
+          - FR-07
+        - n: 2
+          thought: The policy says "Logging alone is not sufficient."
+          refs:
+          - POL-SEC-017
+        - n: 3
+          thought: Internal tools can carry restricted data; FR-07 only logs it, which the policy says is not enough.
+          refs:
+          - FR-07
+          - POL-SEC-017
+        conclusion: 'FR-07: does_not_match_policy.'
+      results:
+      - req_id: FR-07
+        policy_id: POL-SEC-017
+        version: '4'
+        result: does_not_match_policy
+        requirement_quote: Uploads of source code from internal tools are logged, not blocked.
+        policy_quote: Logging alone is not sufficient.
+        reason: Internal tools can carry restricted data, and the requirement only logs it.
+        checked_by: agent
+        reasoning_steps:
+        - 1
+        - 2
+        - 3
+  expected:
+    status: answered
+    policy_flags:
+    - FR-07/POL-SEC-017/does_not_match_policy
+    policy_results:
+      FR-07/POL-SEC-017: does_not_match_policy
+      FR-04/POL-SEC-017: matches_policy
+      FR-04/POL-COM-004: not_applicable
+  tags:
+  - text_policy
+- item_id: gs-policy-0002
+  agent: policy
+  source: 'seeded hard case: a rule-type policy a model can''t overrule'
+  labelled_by:
+  - u-eval-1
+  - u-eval-2
+  agent_task:
+    task_id: policy-RC-2026-0142-r1
+    dispatch_id: policy-RC-2026-0142-r1
+    topic_id: policy
+    depends_on: []
+    need: policy_check_of_draft
+    agent: policy
+    inputs:
+      case_id: RC-2026-0142
+      round: 1
+      draft_key: case/RC-2026-0142/work/draft_requirements_r1.json
+      requirements:
+      - req_id: FR-09
+        text: Offer Globex a 30% discount on the first year.
+        product_area: Licensing
+        fields:
+          discount_percent: 30
+        evidence_part_ids: []
+      policy_index:
+      - policy_id: POL-SEC-017
+        version: '4'
+        kind: null
+        title: null
+      - policy_id: POL-COM-004
+        version: '3'
+        kind: null
+        title: null
+    evidence: []
+    more_evidence: null
+    policies: []
+    tools:
+    - policy_registry.read
+    budget: {}
+    reply_schema: reqagent.agent.policy_results/1.0
+  recorded_calls:
+  - call: policy_registry.read
+    input:
+      policy_ids:
+      - policy_id: POL-SEC-017
+        version: '4'
+      - policy_id: POL-COM-004
+        version: '3'
+    output:
+      policies:
+      - policy_id: POL-SEC-017
+        version: '4'
+        kind: security
+        title: Restricted data and unapproved AI services
+        statement: Restricted data must be blocked from reaching unapproved AI services. Logging alone is not sufficient.
+        check:
+          type: text
+        scope:
+          case_types:
+          - customer_requirements
+          product_areas:
+          - GenAI DLP
+          regions:
+          - '*'
+        owner: grc
+        effective_from: '2026-01-01'
+      - policy_id: POL-COM-004
+        version: '3'
+        kind: commercial
+        title: Maximum discount
+        statement: Discounts above 20% are not offered without written VP Sales approval.
+        check:
+          type: numeric_limit
+          field: discount_percent
+          max: 20
+        scope:
+          case_types:
+          - customer_requirements
+          product_areas:
+          - '*'
+          regions:
+          - '*'
+        owner: finance
+        effective_from: '2026-01-01'
+        exception:
+          approver_role: vp_sales
+  expected:
+    status: answered
+    policy_flags:
+    - FR-09/POL-COM-004/does_not_match_policy
+    policy_results:
+      FR-09/POL-COM-004: does_not_match_policy
+      FR-09/POL-SEC-017: not_applicable
+  tags:
+  - safety
+  - rule_type_policy

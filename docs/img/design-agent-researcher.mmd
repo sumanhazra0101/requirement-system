@@ -1,0 +1,4 @@
+flowchart LR
+    S1["1 · Look in the case first"] --> S2["2 · Plan searches<br/>AI"] --> S3["3 · Search public sources<br/>allow-listed sites"] --> S4["4 · Fetch pages"]
+    S4 -->|"no pages:<br/>new queries"| S2
+    S4 --> S5["5 · Draft the meaning<br/>AI"] --> S6["6 · Check every citation<br/>word for word"] --> S7["7 · Check rule policies"]

@@ -1,0 +1,24 @@
+# Ingestion layer settings (ingestion-layer-spec.md §3 adapters and limits, §4, §8). Thresholds the spec leaves open
+# (image megapixels, zip ratio, chars_per_kb, injection cut-off, low_confidence) stay in limits.yaml.
+pipeline_version: ingest-1.0.0
+render_version: r1          # the llm_content template
+extraction_version: e1
+source_identities: [svc:source-email, svc:source-crm, svc:source-drive, svc:source-folder]  # services that may submit
+max_chars: 2000000          # buffer check: most characters in one file
+volume_factor: 10           # buffer check: chars per KB above this many times the type's chars_per_kb is "far more content than the file size explains"
+part_max_chars: 2000        # about 500 tokens: longer text is split on natural boundaries
+adapters:                   # spec §3
+  text: {max_mb: 10}
+  pdf: {max_mb: 50, max_pages: 300}
+  office: {max_mb: 50}
+  email: {max_mb: 25}
+  chat_export: {max_mb: 20}
+  audio: {max_mb: 2048, max_seconds: 7200}
+  video: {max_mb: 2048, max_seconds: 7200}
+  image: {max_mb: 20}
+  zip: {max_mb: 2048, max_files: 200, max_unpacked_mb: 2048, max_depth: 1}
+transcription:
+  model: small              # whisper.cpp ggml model, downloaded on first use (about 466 MB)
+  diarization: true         # sherpa-onnx with pyannote segmentation 3.0
+  segment_tolerance_s: 0.3  # whisper's segment times can be this far off: a gap's edges are not checked for sound
+  keyframe_seconds: 10      # video: a key frame at least this often, and on every scene change

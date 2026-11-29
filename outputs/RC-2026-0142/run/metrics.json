@@ -1,0 +1,64 @@
+{
+  "case_id": "RC-2026-0142",
+  "trace_id": "tr-a048c9e2",
+  "runs": [
+    {
+      "run_id": "run-RC-2026-0142-01",
+      "round": 1,
+      "state": "failed",
+      "elapsed_s": 31.860789,
+      "waiting_s": 0,
+      "working_s": 31.860789,
+      "llm_calls": 16,
+      "tool_calls": 0,
+      "repairs": 0,
+      "tokens_in": null,
+      "tokens_out": null,
+      "cost_usd": null,
+      "list_cost_usd": null,
+      "failures": 3,
+      "steps": [
+        {
+          "step": "context.run",
+          "run_id": "run-RC-2026-0142-01",
+          "task_id": null,
+          "agent": null,
+          "kind": "work",
+          "started_at": "2026-11-29 14:03:39.883835+00:00",
+          "ended_at": "2026-11-29 14:04:11.744624+00:00",
+          "status": "failed",
+          "attempts": 3,
+          "deadline": "2026-11-29T14:19:00.586726Z",
+          "failures": [
+            "tool_unavailable",
+            "tool_unavailable",
+            "tool_unavailable"
+          ],
+          "llm_calls": 16,
+          "tool_calls": 0,
+          "repairs": 0,
+          "tokens_in": null,
+          "tokens_out": null,
+          "models": [],
+          "cost_usd": null,
+          "list_cost_usd": null,
+          "duration_s": 31.860789,
+          "retries": 2,
+          "working_s": 31.860789,
+          "waiting_s": 0
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "llm_calls": 16,
+    "tool_calls": 0,
+    "repairs": 0,
+    "tokens_in": null,
+    "tokens_out": null,
+    "cost_usd": null,
+    "list_cost_usd": null,
+    "failures": 3
+  },
+  "unmatched_failures": []
+}

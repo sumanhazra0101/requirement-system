@@ -1,0 +1,57 @@
+{
+  "package_id": "pkg-2026-10-21-0003",
+  "case_id": "RC-2026-0142",
+  "source": "upload",
+  "submitted_by": "u-1042",
+  "submitted_at": "2026-10-21T07:45:00Z",
+  "consent": {
+    "recording_consent": false,
+    "external_model_allowed": true
+  },
+  "classification": "internal",
+  "metadata": {
+    "account": {
+      "account_id": "crm-acc-00731",
+      "company": "Globex",
+      "industry": "Financial services",
+      "region": "EMEA"
+    },
+    "case_type": "customer_requirements",
+    "product_area": "GenAI DLP",
+    "participants": [
+      {
+        "name": "Priya Nair",
+        "email": "priya.n@globex.example",
+        "org": "Globex",
+        "side": "customer",
+        "role": "CISO",
+        "source": "form"
+      }
+    ]
+  },
+  "files": [
+    {
+      "file_name": "email_thread_globex_2026-10-20.eml",
+      "declared_type": "message/rfc822",
+      "source_uri": "email://20261020154200.7731@mail.globex.example",
+      "author": "priya.n@globex.example",
+      "created_at": "2026-10-20T15:42:00Z",
+      "size_bytes": 5639
+    },
+    {
+      "file_name": "sizing_inventory_v1.xlsx",
+      "declared_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "author": "hannah.fischer@globex.example",
+      "created_at": "2026-10-19T12:00:00Z",
+      "size_bytes": 8565
+    },
+    {
+      "file_name": "prd_v0.4.md",
+      "declared_type": "text/markdown",
+      "source_uri": "drive://GenAI-DLP/prd_v0.4.md",
+      "author": "u-1042",
+      "created_at": "2026-10-20T16:30:00Z",
+      "size_bytes": 8893
+    }
+  ]
+}

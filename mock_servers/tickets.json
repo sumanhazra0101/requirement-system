@@ -1,0 +1,104 @@
+{
+  "DLP-482": {
+    "key": "DLP-482",
+    "fields": {
+      "summary": "Block file uploads containing source code to unsanctioned GenAI tools",
+      "status": {
+        "name": "In progress"
+      },
+      "description": "Scope: file uploads to GenAI tools from managed browsers. Out of scope: text pasted into prompts.",
+      "components": [
+        {
+          "name": "browser-extension"
+        }
+      ],
+      "assignee_role": "engineering",
+      "links": [],
+      "updated": "2026-10-12T16:40:00.000+0000",
+      "reporter_email": "dev.lead@northwind.example",
+      "created": "2026-09-08T09:20:00.000+0000",
+      "priority": {
+        "name": "High"
+      },
+      "reporter": {
+        "displayName": "Ines Carvalho"
+      },
+      "fixVersions": [
+        {
+          "name": "Browser extension 3.4"
+        }
+      ],
+      "comment": {
+        "comments": [
+          {
+            "author": {
+              "displayName": "Ines Carvalho"
+            },
+            "created": "2026-09-24T10:05:00.000+0000",
+            "body": "Starting with the Prisma Browser extension on Edge and Chrome. Upload rule uses the source code data profile."
+          },
+          {
+            "author": {
+              "displayName": "Raj Patel"
+            },
+            "created": "2026-10-02T14:31:00.000+0000",
+            "body": "Lab: ChatGPT web and Gemini uploads blocked on Edge. Claude web missed one zipped repo; the zip was password protected, so the encrypted-file rule applies."
+          },
+          {
+            "author": {
+              "displayName": "Ines Carvalho"
+            },
+            "created": "2026-10-12T16:40:00.000+0000",
+            "body": "PR in review. Pasted prompts are a different path (Prisma Browser or inline inspection) and stay out of this ticket."
+          }
+        ],
+        "total": 3
+      }
+    }
+  },
+  "DLP-517": {
+    "key": "DLP-517",
+    "fields": {
+      "summary": "Evaluate blocking for coding-assistant plugins",
+      "status": {
+        "name": "Open"
+      },
+      "description": "Assess endpoint and proxy controls, to evaluate blocking for coding-assistant plugins: IDE extensions that send repository-wide context to an assistant service.",
+      "components": [
+        {
+          "name": "endpoint-agent"
+        }
+      ],
+      "assignee_role": "engineering",
+      "links": [],
+      "updated": "2026-10-13T11:05:00.000+0000",
+      "created": "2026-09-30T14:00:00.000+0000",
+      "priority": {
+        "name": "High"
+      },
+      "reporter": {
+        "displayName": "Daniel Ortiz"
+      },
+      "fixVersions": [],
+      "comment": {
+        "comments": [
+          {
+            "author": {
+              "displayName": "Daniel Ortiz"
+            },
+            "created": "2026-09-30T14:00:00.000+0000",
+            "body": "Several customers report editor extensions that send whole repositories to an assistant service. Can we tell them apart from GitHub Copilot and block them?"
+          },
+          {
+            "author": {
+              "displayName": "Ines Carvalho"
+            },
+            "created": "2026-10-13T11:05:00.000+0000",
+            "body": "Status for the account teams: DLP-517 is open, to evaluate blocking for coding-assistant plugins. No decision yet. Need the extensions' endpoints first; the supported apps table only covers GitHub Copilot, for non-file inspection."
+          }
+        ],
+        "total": 2
+      }
+    }
+  }
+}

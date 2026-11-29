@@ -1,0 +1,12 @@
+# Which model each model step uses. "primary" and "strong" are set in .env (REQAGENT_LLM_PRIMARY, REQAGENT_LLM_STRONG).
+providers: [primary, fallback, offline]   # order tried when a provider's rate limit is hit
+steps:
+  extract_items: primary          # context layer, first Brain pass
+  organise_topics: strong         # context layer, second Brain pass
+  precedent_match: primary
+  live_statement_check: primary
+  research_query_plan: primary
+  research_draft: primary
+  draft_requirements: strong      # consolidation, requirement drafter
+  critique_requirements: strong   # consolidation, critics
+  policy_judge: strong

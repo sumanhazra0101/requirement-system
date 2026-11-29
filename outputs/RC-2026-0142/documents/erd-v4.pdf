@@ -1,0 +1,1919 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R 19 0 R 21 0 R 23 0 R 27 0 R 47 0 R 60 0 R 72 0 R 94 0 R 122 0 R 147 0 R 174 0 R 203 0 R] /Count 19 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R /Annots [] >>
+endobj
+6 0 obj
+<< /Length 4288 >>
+stream
+BT /F2 9 Tf 50 812 Td (GenAI DLP for Globex - approved) Tj ET
+BT /F2 15 Tf 50 772 Td (Engineering Requirements Document: GenAI DLP for Globex) Tj ET
+BT /F1 9 Tf 50 759 Td () Tj ET
+BT /F1 9 Tf 50 746 Td (Case RC-2026-0142 · Document erd-RC-2026-0142 · Version 4 · Round 3) Tj ET
+BT /F1 9 Tf 50 733 Td (Status: APPROVED by Requirement owner in round 3, 29 Nov 2026, 13:41 UTC · Generated 29 Nov 2026,) Tj ET
+BT /F1 9 Tf 50 720 Td (13:41 UTC) Tj ET
+BT /F1 9 Tf 50 707 Td (Content hash sha256:a08bb9baf7b32a30d50f02878df5164ff61d330802a9fc529033dc86ddb08758) Tj ET
+BT /F1 9 Tf 50 694 Td () Tj ET
+BT /F2 12 Tf 50 681 Td (How to read this document) Tj ET
+BT /F1 9 Tf 50 668 Td () Tj ET
+BT /F1 9 Tf 50 655 Td (Each requirement gives what engineering must build, how it will be accepted, and why it exists. Why) Tj ET
+BT /F1 9 Tf 50 642 Td (cites only the evidence listed at the end. Estimates are left empty on purpose: they come from) Tj ET
+BT /F1 9 Tf 50 629 Td (engineering, never from the case material.) Tj ET
+BT /F1 9 Tf 50 616 Td () Tj ET
+BT /F2 12 Tf 50 603 Td (Summary) Tj ET
+BT /F1 9 Tf 50 590 Td () Tj ET
+BT /F1 9 Tf 50 577 Td () Tj ET
+BT /F1 9 Tf 50 564 Td () Tj ET
+BT /F1 9 Tf 50 551 Td (Requirements   23 functional) Tj ET
+BT /F1 9 Tf 50 538 Td (With acceptance criteria   0 of 23 \(FR-01, FR-02, FR-03, FR-05, FR-06, FR-07, FR-08, FR-09, FR-10,) Tj ET
+BT /F1 9 Tf 50 525 Td (FR-11, FR-12, FR-13, FR-14, FR-16, FR-17, FR-19, FR-20, FR-21, FR-22, FR-23, FR-24, FR-25, FR-26) Tj ET
+BT /F1 9 Tf 50 512 Td (have none: no source states the expected behaviour\)) Tj ET
+BT /F1 9 Tf 50 499 Td (Estimates pending   FR-01, FR-02, FR-03, FR-05, FR-06, FR-07, FR-08, FR-09, FR-10, FR-11, FR-12,) Tj ET
+BT /F1 9 Tf 50 486 Td (FR-13, FR-14, FR-16, FR-17, FR-19, FR-20, FR-21, FR-22, FR-23, FR-24, FR-25, FR-26) Tj ET
+BT /F1 9 Tf 50 473 Td (Tracked in tickets   none) Tj ET
+BT /F1 9 Tf 50 460 Td () Tj ET
+BT /F2 12 Tf 50 447 Td (Requirements) Tj ET
+BT /F1 9 Tf 50 434 Td () Tj ET
+BT /F2 11 Tf 50 421 Td (FR-01: About 5,200 developers, and more than 3,000 of them are in Pune, we have) Tj ET
+BT /F2 11 Tf 50 408 Td (close to 7,000 repositories in GitHub Enterprise, including card authorization) Tj ET
+BT /F2 11 Tf 50 395 Td (and the payment services, that code is the bank, in a very real sense, if it) Tj ET
+BT /F2 11 Tf 50 382 Td (leaks, it's not only a security problem, it's a competitive one, and our customer) Tj ET
+BT /F2 11 Tf 50 369 Td (data is held in the same estate, so a developer debugging a payment service is) Tj ET
+BT /F2 11 Tf 50 356 Td (often one copy and paste away from customer records, that's the scenario that) Tj ET
+BT /F2 11 Tf 50 343 Td (keeps me up at night) Tj ET
+BT /F1 9 Tf 50 330 Td () Tj ET
+BT /F1 9 Tf 50 317 Td () Tj ET
+BT /F1 9 Tf 50 304 Td () Tj ET
+BT /F1 9 Tf 50 291 Td (Type   FR) Tj ET
+BT /F1 9 Tf 50 278 Td (Details   none) Tj ET
+BT /F1 9 Tf 50 265 Td (Criticality   Not set) Tj ET
+BT /F1 9 Tf 50 252 Td (Estimate   Pending \(engineering\)) Tj ET
+BT /F1 9 Tf 50 239 Td () Tj ET
+BT /F1 9 Tf 50 226 Td (Acceptance criteria: none yet \(no source states the expected behaviour\).) Tj ET
+BT /F1 9 Tf 50 213 Td () Tj ET
+BT /F1 9 Tf 50 200 Td (Why: The case says this [E1]. The case says this [E2]. The case says this [E3]. The case says this) Tj ET
+BT /F1 9 Tf 50 187 Td ([E4]. The case says this [E5]. The case says this [E6]. The case says this [E7]. The case says this) Tj ET
+BT /F1 9 Tf 50 174 Td ([E8]. The case says this [E9]. The case says this [E10]. The case says this [E11]. The case says) Tj ET
+BT /F1 9 Tf 50 161 Td (this [E12]. The case says this [E13]. The case says this [E14]. The case says this [E15]. The case) Tj ET
+BT /F1 9 Tf 50 148 Td (says this [E16]. The case says this [E17]. task-RC-2026-0142-research-0001 found this [F2].) Tj ET
+BT /F1 9 Tf 50 135 Td () Tj ET
+BT /F1 9 Tf 50 122 Td (Marks: ! No acceptance criteria) Tj ET
+BT /F1 9 Tf 50 109 Td () Tj ET
+BT /F2 11 Tf 50 96 Td (FR-02: All of it at once, Dora has applied since January last year, so our) Tj ET
+BT /F2 11 Tf 50 83 Td (supervisors look at every third party that touches our data, we issue cards, so) Tj ET
+BT /F1 6.5 Tf 50 25 Td (RC-2026-0142 - erd-RC-2026-0142 v4 - approved - page 1 of 19 - sha256:a08bb9baf7b32a30d50f02878df5164ff61d330802a9fc529033dc86ddb08758) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R /Annots [] >>
+endobj
+8 0 obj
+<< /Length 4357 >>
+stream
+BT /F2 9 Tf 50 812 Td (GenAI DLP for Globex - approved) Tj ET
+BT /F2 11 Tf 50 772 Td (PCI DSS, GDPR, obviously, and the Pune Center falls under India's DPDP Act, with) Tj ET
+BT /F2 11 Tf 50 759 Td (its next phase in May next year, and the AI Act's literacy duty is already in) Tj ET
+BT /F2 11 Tf 50 746 Td (force, so every employee who uses these tools needs training, our general) Tj ET
+BT /F2 11 Tf 50 733 Td (counsel, Elena, has a spreadsheet of deadlines that is longer than my arm, our) Tj ET
+BT /F2 11 Tf 50 720 Td (data protection officer, Katrin, will want a data protection impact assessment) Tj ET
+BT /F2 11 Tf 50 707 Td (before we inspect anything employees type, and in Germany the works counsel has a) Tj ET
+BT /F2 11 Tf 50 694 Td (say in anything that can monitor employees, so they will be involved too) Tj ET
+BT /F1 9 Tf 50 681 Td () Tj ET
+BT /F1 9 Tf 50 668 Td () Tj ET
+BT /F1 9 Tf 50 655 Td () Tj ET
+BT /F1 9 Tf 50 642 Td (Type   FR) Tj ET
+BT /F1 9 Tf 50 629 Td (Details   none) Tj ET
+BT /F1 9 Tf 50 616 Td (Criticality   Not set) Tj ET
+BT /F1 9 Tf 50 603 Td (Estimate   Pending \(engineering\)) Tj ET
+BT /F1 9 Tf 50 590 Td () Tj ET
+BT /F1 9 Tf 50 577 Td (Acceptance criteria: none yet \(no source states the expected behaviour\).) Tj ET
+BT /F1 9 Tf 50 564 Td () Tj ET
+BT /F1 9 Tf 50 551 Td (Why: The case says this [E18]. The case says this [E19].) Tj ET
+BT /F1 9 Tf 50 538 Td () Tj ET
+BT /F1 9 Tf 50 525 Td (Marks: ! No acceptance criteria) Tj ET
+BT /F1 9 Tf 50 512 Td () Tj ET
+BT /F2 11 Tf 50 499 Td (FR-03: As in the normal range, industry reports put the average organization at) Tj ET
+BT /F2 11 Tf 50 486 Td (around 66, the catalog on the Palo Alto side is large, but the documentation and) Tj ET
+BT /F2 11 Tf 50 473 Td (the product page give different numbers for how many apps it knows, 501 and 4000) Tj ET
+BT /F2 11 Tf 50 460 Td (in the other, so I'd treat all gen REE tools with some care as a phrase in a) Tj ET
+BT /F2 11 Tf 50 447 Td (requirement) Tj ET
+BT /F1 9 Tf 50 434 Td () Tj ET
+BT /F1 9 Tf 50 421 Td () Tj ET
+BT /F1 9 Tf 50 408 Td () Tj ET
+BT /F1 9 Tf 50 395 Td (Type   FR) Tj ET
+BT /F1 9 Tf 50 382 Td (Details   none) Tj ET
+BT /F1 9 Tf 50 369 Td (Criticality   Not set) Tj ET
+BT /F1 9 Tf 50 356 Td (Estimate   Pending \(engineering\)) Tj ET
+BT /F1 9 Tf 50 343 Td () Tj ET
+BT /F1 9 Tf 50 330 Td (Acceptance criteria: none yet \(no source states the expected behaviour\).) Tj ET
+BT /F1 9 Tf 50 317 Td () Tj ET
+BT /F1 9 Tf 50 304 Td (Why: The case says this [E20]. The case says this [E21]. The case says this [E22]. task-) Tj ET
+BT /F1 9 Tf 50 291 Td (RC-2026-0142-research-0003 found this [F3].) Tj ET
+BT /F1 9 Tf 50 278 Td () Tj ET
+BT /F1 9 Tf 50 265 Td (Marks: ! No acceptance criteria) Tj ET
+BT /F1 9 Tf 50 252 Td () Tj ET
+BT /F2 11 Tf 50 239 Td (FR-05: Then let me be honest back, all gen ai apps depends on the app, some are) Tj ET
+BT /F2 11 Tf 50 226 Td (supported for file inspection only, some for pasted text only, deep seek, for) Tj ET
+BT /F2 11 Tf 50 213 Td (example, is file only, jid hub copilot is the other way round, text only, no file) Tj ET
+BT /F2 11 Tf 50 200 Td (inspection, and for some apps, Microsoft Copilot and perplexity among them,) Tj ET
+BT /F2 11 Tf 50 187 Td (prompt inspection needs a newer firewall release with web socket inspection, on) Tj ET
+BT /F2 11 Tf 50 174 Td (real time, Palo Alto doesn't publish a typical latency, only the maximum) Tj ET
+BT /F2 11 Tf 50 161 Td (thresholds you can set, in the browser, a cloud assisted scan can be allowed to) Tj ET
+BT /F2 11 Tf 50 148 Td (take up to 4 minutes before the timeout action applies, in practice it's usually) Tj ET
+BT /F2 11 Tf 50 135 Td (quick, but I can't write real time into a contract without measuring it in your) Tj ET
+BT /F2 11 Tf 50 122 Td (network first, what I can do is measure the added delay per app and per office) Tj ET
+BT /F2 11 Tf 50 109 Td (during the pilot, and put those numbers on the dashboard next to the blocked) Tj ET
+BT /F2 11 Tf 50 96 Td (events, so the committee sees both sides, if one office is slow, we can look at) Tj ET
+BT /F2 11 Tf 50 83 Td (which checks run in the cloud and which run on the device, because exact matching) Tj ET
+BT /F1 6.5 Tf 50 25 Td (RC-2026-0142 - erd-RC-2026-0142 v4 - approved - page 2 of 19 - sha256:a08bb9baf7b32a30d50f02878df5164ff61d330802a9fc529033dc86ddb08758) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R /Annots [] >>
+endobj
+10 0 obj
+<< /Length 4944 >>
+stream
+BT /F2 9 Tf 50 812 Td (GenAI DLP for Globex - approved) Tj ET
+BT /F2 11 Tf 50 772 Td (and fingerprint always go to the cloud, while simple patterns can be checked) Tj ET
+BT /F2 11 Tf 50 759 Td (locally in the browser) Tj ET
+BT /F1 9 Tf 50 746 Td () Tj ET
+BT /F1 9 Tf 50 733 Td () Tj ET
+BT /F1 9 Tf 50 720 Td () Tj ET
+BT /F1 9 Tf 50 707 Td (Type   FR) Tj ET
+BT /F1 9 Tf 50 694 Td (Details   none) Tj ET
+BT /F1 9 Tf 50 681 Td (Criticality   Not set) Tj ET
+BT /F1 9 Tf 50 668 Td (Estimate   Pending \(engineering\)) Tj ET
+BT /F1 9 Tf 50 655 Td () Tj ET
+BT /F1 9 Tf 50 642 Td (Acceptance criteria: none yet \(no source states the expected behaviour\).) Tj ET
+BT /F1 9 Tf 50 629 Td () Tj ET
+BT /F1 9 Tf 50 616 Td (Why: The case says this [E23]. The case says this [E24]. The case says this [E25]. The case says) Tj ET
+BT /F1 9 Tf 50 603 Td (this [E26]. The case says this [E27]. The case says this [E28]. The case says this [E29]. The case) Tj ET
+BT /F1 9 Tf 50 590 Td (says this [E30]. The case says this [E31]. The case says this [E32]. The case says this [E33]. The) Tj ET
+BT /F1 9 Tf 50 577 Td (case says this [E34]. The case says this [E35]. The case says this [E36]. The case says this [E37].) Tj ET
+BT /F1 9 Tf 50 564 Td (The case says this [E38]. The case says this [E39]. The case says this [E40]. The case says this) Tj ET
+BT /F1 9 Tf 50 551 Td ([E41]. The case says this [E42]. The case says this [E43]. The case says this [E44]. The case says) Tj ET
+BT /F1 9 Tf 50 538 Td (this [E45]. The case says this [E46]. The case says this [E47]. The case says this [E48]. The case) Tj ET
+BT /F1 9 Tf 50 525 Td (says this [E49]. The case says this [E50]. The case says this [E51]. The case says this [E52]. The) Tj ET
+BT /F1 9 Tf 50 512 Td (case says this [E53]. The case says this [E54]. The case says this [E55]. The case says this [E56].) Tj ET
+BT /F1 9 Tf 50 499 Td (The case says this [E57]. The case says this [E58]. The case says this [E59]. The case says this) Tj ET
+BT /F1 9 Tf 50 486 Td ([E60]. The case says this [E61]. The case says this [E62]. The case says this [E63]. The case says) Tj ET
+BT /F1 9 Tf 50 473 Td (this [E64]. The case says this [E65]. The case says this [E66]. The case says this [E67]. The case) Tj ET
+BT /F1 9 Tf 50 460 Td (says this [E68]. The case says this [E69]. The case says this [E70]. The case says this [E71]. The) Tj ET
+BT /F1 9 Tf 50 447 Td (case says this [E72]. The case says this [E73]. The case says this [E74]. The case says this [E75].) Tj ET
+BT /F1 9 Tf 50 434 Td (The case says this [E76]. The case says this [E77]. The case says this [E78]. The case says this) Tj ET
+BT /F1 9 Tf 50 421 Td ([E79]. The case says this [E80]. The case says this [E81]. The case says this [E82]. The case says) Tj ET
+BT /F1 9 Tf 50 408 Td (this [E83]. The case says this [E84]. The case says this [E85]. The case says this [E86]. The case) Tj ET
+BT /F1 9 Tf 50 395 Td (says this [E87]. The case says this [E88]. The case says this [E89]. The case says this [E90]. The) Tj ET
+BT /F1 9 Tf 50 382 Td (case says this [E91]. The case says this [E92]. The case says this [E93]. The case says this [E94].) Tj ET
+BT /F1 9 Tf 50 369 Td (The case says this [E95]. The case says this [E96]. The case says this [E97]. The case says this) Tj ET
+BT /F1 9 Tf 50 356 Td ([E98]. The case says this [E99]. The case says this [E100]. The case says this [E101]. The case says) Tj ET
+BT /F1 9 Tf 50 343 Td (this [E102]. task-RC-2026-0142-research-0004 found this [F4].) Tj ET
+BT /F1 9 Tf 50 330 Td () Tj ET
+BT /F1 9 Tf 50 317 Td (Marks: ! No acceptance criteria) Tj ET
+BT /F1 9 Tf 50 304 Td () Tj ET
+BT /F2 11 Tf 50 291 Td (FR-06: That GPT file inspection needs PAN OS 11.2.4 or later, copilot and) Tj ET
+BT /F2 11 Tf 50 278 Td (perplexity prompts need 12.1.7, your firewalls in Frankfurt and Puna run 11.1, if) Tj ET
+BT /F2 11 Tf 50 265 Td (I remember the sizing sheet correctly, so either the firewalls are upgraded) Tj ET
+BT /F2 11 Tf 50 252 Td (first, or the pilot traffic goes through Prisma Access, which takes the upgrade) Tj ET
+BT /F2 11 Tf 50 239 Td (off the critical path for the pilot, Leo and Tomasz should agree that together,) Tj ET
+BT /F2 11 Tf 50 226 Td (because it also touches your blue coat proxy) Tj ET
+BT /F1 9 Tf 50 213 Td () Tj ET
+BT /F1 9 Tf 50 200 Td () Tj ET
+BT /F1 9 Tf 50 187 Td () Tj ET
+BT /F1 9 Tf 50 174 Td (Type   FR) Tj ET
+BT /F1 9 Tf 50 161 Td (Details   none) Tj ET
+BT /F1 9 Tf 50 148 Td (Criticality   Not set) Tj ET
+BT /F1 9 Tf 50 135 Td (Estimate   Pending \(engineering\)) Tj ET
+BT /F1 9 Tf 50 122 Td () Tj ET
+BT /F1 9 Tf 50 109 Td (Acceptance criteria: none yet \(no source states the expected behaviour\).) Tj ET
+BT /F1 9 Tf 50 96 Td () Tj ET
+BT /F1 9 Tf 50 83 Td (Why: The case says this [E103]. The case says this [E104].) Tj ET
+BT /F1 6.5 Tf 50 25 Td (RC-2026-0142 - erd-RC-2026-0142 v4 - approved - page 3 of 19 - sha256:a08bb9baf7b32a30d50f02878df5164ff61d330802a9fc529033dc86ddb08758) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 12 0 R /Annots [] >>
+endobj
+12 0 obj
+<< /Length 3484 >>
+stream
+BT /F2 9 Tf 50 812 Td (GenAI DLP for Globex - approved) Tj ET
+BT /F1 9 Tf 50 772 Td () Tj ET
+BT /F1 9 Tf 50 759 Td (Marks: ! No acceptance criteria) Tj ET
+BT /F1 9 Tf 50 746 Td () Tj ET
+BT /F2 11 Tf 50 733 Td (FR-07: Answer the customer's question: The next one is internal tools, you) Tj ET
+BT /F2 11 Tf 50 720 Td (mentioned Globux GPT and Dev Assist earlier, how do you want the rules to apply) Tj ET
+BT /F2 11 Tf 50 707 Td (to those two, compared with the public tools?) Tj ET
+BT /F1 9 Tf 50 694 Td () Tj ET
+BT /F1 9 Tf 50 681 Td () Tj ET
+BT /F1 9 Tf 50 668 Td () Tj ET
+BT /F1 9 Tf 50 655 Td (Type   FR) Tj ET
+BT /F1 9 Tf 50 642 Td (Details   none) Tj ET
+BT /F1 9 Tf 50 629 Td (Criticality   Not set) Tj ET
+BT /F1 9 Tf 50 616 Td (Estimate   Pending \(engineering\)) Tj ET
+BT /F1 9 Tf 50 603 Td () Tj ET
+BT /F1 9 Tf 50 590 Td (Acceptance criteria: none yet \(no source states the expected behaviour\).) Tj ET
+BT /F1 9 Tf 50 577 Td () Tj ET
+BT /F1 9 Tf 50 564 Td (Why: The case says this [E105]. task-RC-2026-0142-research-0006 found this [F5].) Tj ET
+BT /F1 9 Tf 50 551 Td () Tj ET
+BT /F1 9 Tf 50 538 Td (Marks: ! No acceptance criteria) Tj ET
+BT /F1 9 Tf 50 525 Td () Tj ET
+BT /F2 11 Tf 50 512 Td (FR-08: Globux GPT runs on a cloud model service under our own contract, Dev) Tj ET
+BT /F2 11 Tf 50 499 Td (Assist is newer and calls a model API directly, today we only log what goes into) Tj ET
+BT /F2 11 Tf 50 486 Td (both, and I haven't decided whether we block there, Marco, who runs the developer) Tj ET
+BT /F2 11 Tf 50 473 Td (platform, will fight hard for logging finally, his argument is that the data) Tj ET
+BT /F2 11 Tf 50 460 Td (never leaves our contracts, and that any delay in the editor costs him developer) Tj ET
+BT /F2 11 Tf 50 447 Td (hours he has to report every month) Tj ET
+BT /F1 9 Tf 50 434 Td () Tj ET
+BT /F1 9 Tf 50 421 Td () Tj ET
+BT /F1 9 Tf 50 408 Td () Tj ET
+BT /F1 9 Tf 50 395 Td (Type   FR) Tj ET
+BT /F1 9 Tf 50 382 Td (Details   none) Tj ET
+BT /F1 9 Tf 50 369 Td (Criticality   Not set) Tj ET
+BT /F1 9 Tf 50 356 Td (Estimate   Pending \(engineering\)) Tj ET
+BT /F1 9 Tf 50 343 Td () Tj ET
+BT /F1 9 Tf 50 330 Td (Acceptance criteria: none yet \(no source states the expected behaviour\).) Tj ET
+BT /F1 9 Tf 50 317 Td () Tj ET
+BT /F1 9 Tf 50 304 Td (Why: The case says this [E106]. The case says this [E107]. task-RC-2026-0142-research-0007 found) Tj ET
+BT /F1 9 Tf 50 291 Td (this [F6].) Tj ET
+BT /F1 9 Tf 50 278 Td () Tj ET
+BT /F1 9 Tf 50 265 Td (Marks: ! No acceptance criteria) Tj ET
+BT /F1 9 Tf 50 252 Td () Tj ET
+BT /F2 11 Tf 50 239 Td (FR-09: As we agreed last quarter, logging is fine for internal tools) Tj ET
+BT /F1 9 Tf 50 226 Td () Tj ET
+BT /F1 9 Tf 50 213 Td () Tj ET
+BT /F1 9 Tf 50 200 Td () Tj ET
+BT /F1 9 Tf 50 187 Td (Type   FR) Tj ET
+BT /F1 9 Tf 50 174 Td (Details   none) Tj ET
+BT /F1 9 Tf 50 161 Td (Criticality   Not set) Tj ET
+BT /F1 9 Tf 50 148 Td (Estimate   Pending \(engineering\)) Tj ET
+BT /F1 9 Tf 50 135 Td () Tj ET
+BT /F1 9 Tf 50 122 Td (Acceptance criteria: none yet \(no source states the expected behaviour\).) Tj ET
+BT /F1 9 Tf 50 109 Td () Tj ET
+BT /F1 9 Tf 50 96 Td (Why: The case says this [E108]. task-RC-2026-0142-past-0001 found this [F7]. task-) Tj ET
+BT /F1 9 Tf 50 83 Td (RC-2026-0142-past-0001 found this [F8]. The reviewer decided this.) Tj ET
+BT /F1 6.5 Tf 50 25 Td (RC-2026-0142 - erd-RC-2026-0142 v4 - approved - page 4 of 19 - sha256:a08bb9baf7b32a30d50f02878df5164ff61d330802a9fc529033dc86ddb08758) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 14 0 R /Annots [] >>
+endobj
+14 0 obj
+<< /Length 3369 >>
+stream
+BT /F2 9 Tf 50 812 Td (GenAI DLP for Globex - approved) Tj ET
+BT /F1 9 Tf 50 772 Td () Tj ET
+BT /F1 9 Tf 50 759 Td (Marks: ! No acceptance criteria) Tj ET
+BT /F1 9 Tf 50 746 Td () Tj ET
+BT /F2 11 Tf 50 733 Td (FR-10: Answer the customer's question: Jonas is the Works Council?) Tj ET
+BT /F1 9 Tf 50 720 Td () Tj ET
+BT /F1 9 Tf 50 707 Td () Tj ET
+BT /F1 9 Tf 50 694 Td () Tj ET
+BT /F1 9 Tf 50 681 Td (Type   FR) Tj ET
+BT /F1 9 Tf 50 668 Td (Details   none) Tj ET
+BT /F1 9 Tf 50 655 Td (Criticality   Not set) Tj ET
+BT /F1 9 Tf 50 642 Td (Estimate   Pending \(engineering\)) Tj ET
+BT /F1 9 Tf 50 629 Td () Tj ET
+BT /F1 9 Tf 50 616 Td (Acceptance criteria: none yet \(no source states the expected behaviour\).) Tj ET
+BT /F1 9 Tf 50 603 Td () Tj ET
+BT /F1 9 Tf 50 590 Td (Why: The case says this [E109]. task-RC-2026-0142-research-0008 found this [F9].) Tj ET
+BT /F1 9 Tf 50 577 Td () Tj ET
+BT /F1 9 Tf 50 564 Td (Marks: ! No acceptance criteria) Tj ET
+BT /F1 9 Tf 50 551 Td () Tj ET
+BT /F2 11 Tf 50 538 Td (FR-11: --- title: "PRD: GenAI data loss prevention for Globex Bank" version: 0.3) Tj ET
+BT /F2 11 Tf 50 525 Td (\(draft\) status: Draft for discussion, not approved author: <PERSON:p_3bb8b7>,) Tj ET
+BT /F2 11 Tf 50 512 Td (Solutions Engineer, Northwind Cyber \(u-1042\) owner: <PERSON:p_d36b0e>, Director) Tj ET
+BT /F2 11 Tf 50 499 Td (of Product, Northwind Cyber requester: Sophie Laurent, COO Retail Banking, Globex) Tj ET
+BT /F2 11 Tf 50 486 Td (Bank AG customer: Globex Bank AG \(account crm-acc-00731\) created: 2026-10-02 ---) Tj ET
+BT /F1 9 Tf 50 473 Td () Tj ET
+BT /F1 9 Tf 50 460 Td () Tj ET
+BT /F1 9 Tf 50 447 Td () Tj ET
+BT /F1 9 Tf 50 434 Td (Type   FR) Tj ET
+BT /F1 9 Tf 50 421 Td (Details   none) Tj ET
+BT /F1 9 Tf 50 408 Td (Criticality   Not set) Tj ET
+BT /F1 9 Tf 50 395 Td (Estimate   Pending \(engineering\)) Tj ET
+BT /F1 9 Tf 50 382 Td () Tj ET
+BT /F1 9 Tf 50 369 Td (Acceptance criteria: none yet \(no source states the expected behaviour\).) Tj ET
+BT /F1 9 Tf 50 356 Td () Tj ET
+BT /F1 9 Tf 50 343 Td (Why: The case says this [E110]. task-RC-2026-0142-research-0009 found this [F10].) Tj ET
+BT /F1 9 Tf 50 330 Td () Tj ET
+BT /F1 9 Tf 50 317 Td (Marks: ! No acceptance criteria) Tj ET
+BT /F1 9 Tf 50 304 Td () Tj ET
+BT /F2 11 Tf 50 291 Td (FR-12: The ChatGPT URL category has been blocked on the proxy since March 2023,) Tj ET
+BT /F2 11 Tf 50 278 Td (with an exception group of 1,900 users) Tj ET
+BT /F1 9 Tf 50 265 Td () Tj ET
+BT /F1 9 Tf 50 252 Td () Tj ET
+BT /F1 9 Tf 50 239 Td () Tj ET
+BT /F1 9 Tf 50 226 Td (Type   FR) Tj ET
+BT /F1 9 Tf 50 213 Td (Details   none) Tj ET
+BT /F1 9 Tf 50 200 Td (Criticality   Not set) Tj ET
+BT /F1 9 Tf 50 187 Td (Estimate   Pending \(engineering\)) Tj ET
+BT /F1 9 Tf 50 174 Td () Tj ET
+BT /F1 9 Tf 50 161 Td (Acceptance criteria: none yet \(no source states the expected behaviour\).) Tj ET
+BT /F1 9 Tf 50 148 Td () Tj ET
+BT /F1 9 Tf 50 135 Td (Why: The case says this [E111]. The case says this [E112]. The case says this [E113]. task-) Tj ET
+BT /F1 9 Tf 50 122 Td (RC-2026-0142-research-0010 found this [F11].) Tj ET
+BT /F1 9 Tf 50 109 Td () Tj ET
+BT /F1 9 Tf 50 96 Td (Marks: ! No acceptance criteria) Tj ET
+BT /F1 9 Tf 50 83 Td () Tj ET
+BT /F1 6.5 Tf 50 25 Td (RC-2026-0142 - erd-RC-2026-0142 v4 - approved - page 5 of 19 - sha256:a08bb9baf7b32a30d50f02878df5164ff61d330802a9fc529033dc86ddb08758) Tj ET
+endstream
+endobj
+15 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 16 0 R /Annots [] >>
+endobj
+16 0 obj
+<< /Length 4136 >>
+stream
+BT /F2 9 Tf 50 812 Td (GenAI DLP for Globex - approved) Tj ET
+BT /F2 11 Tf 50 772 Td (FR-13: Block uploads of source code to GenAI tools \(tracked in DLP-482\)) Tj ET
+BT /F1 9 Tf 50 759 Td () Tj ET
+BT /F1 9 Tf 50 746 Td () Tj ET
+BT /F1 9 Tf 50 733 Td () Tj ET
+BT /F1 9 Tf 50 720 Td (Type   FR) Tj ET
+BT /F1 9 Tf 50 707 Td (Details   none) Tj ET
+BT /F1 9 Tf 50 694 Td (Criticality   Not set) Tj ET
+BT /F1 9 Tf 50 681 Td (Estimate   Pending \(engineering\)) Tj ET
+BT /F1 9 Tf 50 668 Td () Tj ET
+BT /F1 9 Tf 50 655 Td (Acceptance criteria: none yet \(no source states the expected behaviour\).) Tj ET
+BT /F1 9 Tf 50 642 Td () Tj ET
+BT /F1 9 Tf 50 629 Td (Why: The case says this [E114]. The case says this [E115]. The case says this [E116]. The case says) Tj ET
+BT /F1 9 Tf 50 616 Td (this [E117]. The case says this [E118]. The case says this [E119]. The case says this [E120]. The) Tj ET
+BT /F1 9 Tf 50 603 Td (case says this [E121]. The case says this [E122]. The case says this [E123]. The case says this) Tj ET
+BT /F1 9 Tf 50 590 Td ([E124]. The case says this [E125]. The case says this [E126]. The case says this [E127]. The case) Tj ET
+BT /F1 9 Tf 50 577 Td (says this [E128]. The case says this [E129]. The case says this [E130]. The case says this [E131].) Tj ET
+BT /F1 9 Tf 50 564 Td (The case says this [E132]. The case says this [E133]. The case says this [E134]. task-) Tj ET
+BT /F1 9 Tf 50 551 Td (RC-2026-0142-live-0008 found this [F1]. task-RC-2026-0142-live-0001 found this [F12]. task-) Tj ET
+BT /F1 9 Tf 50 538 Td (RC-2026-0142-live-0001 found this [F13]. task-RC-2026-0142-live-0005 found this [F23]. task-) Tj ET
+BT /F1 9 Tf 50 525 Td (RC-2026-0142-live-0005 found this [F24]. The reviewer decided this.) Tj ET
+BT /F1 9 Tf 50 512 Td () Tj ET
+BT /F1 9 Tf 50 499 Td (Marks: ! No acceptance criteria) Tj ET
+BT /F1 9 Tf 50 486 Td () Tj ET
+BT /F2 11 Tf 50 473 Td (FR-14: ## Accounts and tenants Allow the ChatGPT Enterprise tenant and block) Tj ET
+BT /F2 11 Tf 50 460 Td (personal ChatGPT accounts) Tj ET
+BT /F1 9 Tf 50 447 Td () Tj ET
+BT /F1 9 Tf 50 434 Td () Tj ET
+BT /F1 9 Tf 50 421 Td () Tj ET
+BT /F1 9 Tf 50 408 Td (Type   FR) Tj ET
+BT /F1 9 Tf 50 395 Td (Details   none) Tj ET
+BT /F1 9 Tf 50 382 Td (Criticality   Not set) Tj ET
+BT /F1 9 Tf 50 369 Td (Estimate   Pending \(engineering\)) Tj ET
+BT /F1 9 Tf 50 356 Td () Tj ET
+BT /F1 9 Tf 50 343 Td (Acceptance criteria: none yet \(no source states the expected behaviour\).) Tj ET
+BT /F1 9 Tf 50 330 Td () Tj ET
+BT /F1 9 Tf 50 317 Td (Why: The case says this [E135]. task-RC-2026-0142-research-0011 found this [F14].) Tj ET
+BT /F1 9 Tf 50 304 Td () Tj ET
+BT /F1 9 Tf 50 291 Td (Marks: ! No acceptance criteria) Tj ET
+BT /F1 9 Tf 50 278 Td () Tj ET
+BT /F2 11 Tf 50 265 Td (FR-16: | Control | Legal basis | Applies to | Evidence | | --- | --- | --- | ---) Tj ET
+BT /F2 11 Tf 50 252 Td (| | 3.2 | GDPR Art 5\(1\)\(f\), Art 32; DORA Art 9\(2\), 9\(3\)\(a\)-\(b\); PCI DSS v4.0.1) Tj ET
+BT /F2 11 Tf 50 239 Td (Req 3.4.2 and 4.2.2 | All channels | Block events in the incident log | | 3.3 |) Tj ET
+BT /F2 11 Tf 50 226 Td (GDPR Art 25; PCI DSS v4.0.1 Req 4.2.2 \(end-user messaging\) | Generative AI) Tj ET
+BT /F2 11 Tf 50 213 Td (services | Inspection records for prompts and responses | | 3.4 | DORA Art) Tj ET
+BT /F2 11 Tf 50 200 Td (9\(3\)\(b\) | All channels | Fail-closed configuration | | 3.5 | DPDP Act 2023 s.8\(5\)) Tj ET
+BT /F2 11 Tf 50 187 Td (and s.8\(6\); DPDP Rules 2025 | Globex Technology & Operations India | Detection of) Tj ET
+BT /F2 11 Tf 50 174 Td (Aadhaar and Indian PAN \(tax\) numbers | | 3.6 | DORA Art 28 and Art 30\(2\)\(b\)-\(c\) |) Tj ET
+BT /F2 11 Tf 50 161 Td (Third-party providers of inspection services | Contract names the locations where) Tj ET
+BT /F2 11 Tf 50 148 Td (data is processed |) Tj ET
+BT /F1 9 Tf 50 135 Td () Tj ET
+BT /F1 9 Tf 50 122 Td () Tj ET
+BT /F1 9 Tf 50 109 Td () Tj ET
+BT /F1 9 Tf 50 96 Td (Type   FR) Tj ET
+BT /F1 9 Tf 50 83 Td (Details   none) Tj ET
+BT /F1 6.5 Tf 50 25 Td (RC-2026-0142 - erd-RC-2026-0142 v4 - approved - page 6 of 19 - sha256:a08bb9baf7b32a30d50f02878df5164ff61d330802a9fc529033dc86ddb08758) Tj ET
+endstream
+endobj
+17 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 18 0 R /Annots [] >>
+endobj
+18 0 obj
+<< /Length 3625 >>
+stream
+BT /F2 9 Tf 50 812 Td (GenAI DLP for Globex - approved) Tj ET
+BT /F1 9 Tf 50 772 Td (Criticality   Not set) Tj ET
+BT /F1 9 Tf 50 759 Td (Estimate   Pending \(engineering\)) Tj ET
+BT /F1 9 Tf 50 746 Td () Tj ET
+BT /F1 9 Tf 50 733 Td (Acceptance criteria: none yet \(no source states the expected behaviour\).) Tj ET
+BT /F1 9 Tf 50 720 Td () Tj ET
+BT /F1 9 Tf 50 707 Td (Why: The case says this [E136]. task-RC-2026-0142-research-0012 found this [F15].) Tj ET
+BT /F1 9 Tf 50 694 Td () Tj ET
+BT /F1 9 Tf 50 681 Td (Marks: ! No acceptance criteria) Tj ET
+BT /F1 9 Tf 50 668 Td () Tj ET
+BT /F2 11 Tf 50 655 Td (FR-17: | Event | Logged fields | Retention | Forwarded to | | --- | --- | --- |) Tj ET
+BT /F2 11 Tf 50 642 Td (--- | | Block | user \(pseudonymised\), destination, rule, time | To be agreed) Tj ET
+BT /F2 11 Tf 50 629 Td (under 4.3 | Group SOC | | Warning | user \(pseudonymised\), destination, rule,) Tj ET
+BT /F2 11 Tf 50 616 Td (justification, time | 1 year | Group SOC | | Failed inspection | user) Tj ET
+BT /F2 11 Tf 50 603 Td (\(pseudonymised\), destination, reason, time | 1 year | Group SOC |) Tj ET
+BT /F1 9 Tf 50 590 Td () Tj ET
+BT /F1 9 Tf 50 577 Td () Tj ET
+BT /F1 9 Tf 50 564 Td () Tj ET
+BT /F1 9 Tf 50 551 Td (Type   FR) Tj ET
+BT /F1 9 Tf 50 538 Td (Details   none) Tj ET
+BT /F1 9 Tf 50 525 Td (Criticality   Not set) Tj ET
+BT /F1 9 Tf 50 512 Td (Estimate   Pending \(engineering\)) Tj ET
+BT /F1 9 Tf 50 499 Td () Tj ET
+BT /F1 9 Tf 50 486 Td (Acceptance criteria: none yet \(no source states the expected behaviour\).) Tj ET
+BT /F1 9 Tf 50 473 Td () Tj ET
+BT /F1 9 Tf 50 460 Td (Why: The case says this [E137]. The case says this [E138]. task-RC-2026-0142-research-0013 found) Tj ET
+BT /F1 9 Tf 50 447 Td (this [F16].) Tj ET
+BT /F1 9 Tf 50 434 Td () Tj ET
+BT /F1 9 Tf 50 421 Td (Marks: ! No acceptance criteria) Tj ET
+BT /F1 9 Tf 50 408 Td () Tj ET
+BT /F2 11 Tf 50 395 Td (FR-19: DLP-503 Block notification text per user group: moved from To do to In) Tj ET
+BT /F2 11 Tf 50 382 Td (progress) Tj ET
+BT /F1 9 Tf 50 369 Td () Tj ET
+BT /F1 9 Tf 50 356 Td () Tj ET
+BT /F1 9 Tf 50 343 Td () Tj ET
+BT /F1 9 Tf 50 330 Td (Type   FR) Tj ET
+BT /F1 9 Tf 50 317 Td (Details   none) Tj ET
+BT /F1 9 Tf 50 304 Td (Criticality   Not set) Tj ET
+BT /F1 9 Tf 50 291 Td (Estimate   Pending \(engineering\)) Tj ET
+BT /F1 9 Tf 50 278 Td () Tj ET
+BT /F1 9 Tf 50 265 Td (Acceptance criteria: none yet \(no source states the expected behaviour\).) Tj ET
+BT /F1 9 Tf 50 252 Td () Tj ET
+BT /F1 9 Tf 50 239 Td (Why: The case says this [E139]. The case says this [E140]. The case says this [E141]. The case says) Tj ET
+BT /F1 9 Tf 50 226 Td (this [E142]. The case says this [E143]. The case says this [E144]. The case says this [E145]. The) Tj ET
+BT /F1 9 Tf 50 213 Td (case says this [E146]. The case says this [E147]. The case says this [E148]. The case says this) Tj ET
+BT /F1 9 Tf 50 200 Td ([E149]. The case says this [E150]. The case says this [E151]. The case says this [E152]. The case) Tj ET
+BT /F1 9 Tf 50 187 Td (says this [E153]. task-RC-2026-0142-live-0002 found no source [F17].) Tj ET
+BT /F1 9 Tf 50 174 Td () Tj ET
+BT /F1 9 Tf 50 161 Td (Marks: ! No acceptance criteria) Tj ET
+BT /F1 9 Tf 50 148 Td () Tj ET
+BT /F2 11 Tf 50 135 Td (FR-20: Answer the customer's question: Which Prisma Access locations support) Tj ET
+BT /F2 11 Tf 50 122 Td (explicit proxy?) Tj ET
+BT /F1 9 Tf 50 109 Td () Tj ET
+BT /F1 9 Tf 50 96 Td () Tj ET
+BT /F1 9 Tf 50 83 Td () Tj ET
+BT /F1 6.5 Tf 50 25 Td (RC-2026-0142 - erd-RC-2026-0142 v4 - approved - page 7 of 19 - sha256:a08bb9baf7b32a30d50f02878df5164ff61d330802a9fc529033dc86ddb08758) Tj ET
+endstream
+endobj
+19 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 20 0 R /Annots [] >>
+endobj
+20 0 obj
+<< /Length 3121 >>
+stream
+BT /F2 9 Tf 50 812 Td (GenAI DLP for Globex - approved) Tj ET
+BT /F1 9 Tf 50 772 Td (Type   FR) Tj ET
+BT /F1 9 Tf 50 759 Td (Details   none) Tj ET
+BT /F1 9 Tf 50 746 Td (Criticality   Not set) Tj ET
+BT /F1 9 Tf 50 733 Td (Estimate   Pending \(engineering\)) Tj ET
+BT /F1 9 Tf 50 720 Td () Tj ET
+BT /F1 9 Tf 50 707 Td (Acceptance criteria: none yet \(no source states the expected behaviour\).) Tj ET
+BT /F1 9 Tf 50 694 Td () Tj ET
+BT /F1 9 Tf 50 681 Td (Why: The case says this [E154]. task-RC-2026-0142-research-0014 found this [F18].) Tj ET
+BT /F1 9 Tf 50 668 Td () Tj ET
+BT /F1 9 Tf 50 655 Td (Marks: ! No acceptance criteria) Tj ET
+BT /F1 9 Tf 50 642 Td () Tj ET
+BT /F2 11 Tf 50 629 Td (FR-21: DLP-509 SIEM forwarding of block events: moved from To do to In progress) Tj ET
+BT /F1 9 Tf 50 616 Td () Tj ET
+BT /F1 9 Tf 50 603 Td () Tj ET
+BT /F1 9 Tf 50 590 Td () Tj ET
+BT /F1 9 Tf 50 577 Td (Type   FR) Tj ET
+BT /F1 9 Tf 50 564 Td (Details   none) Tj ET
+BT /F1 9 Tf 50 551 Td (Criticality   Not set) Tj ET
+BT /F1 9 Tf 50 538 Td (Estimate   Pending \(engineering\)) Tj ET
+BT /F1 9 Tf 50 525 Td () Tj ET
+BT /F1 9 Tf 50 512 Td (Acceptance criteria: none yet \(no source states the expected behaviour\).) Tj ET
+BT /F1 9 Tf 50 499 Td () Tj ET
+BT /F1 9 Tf 50 486 Td (Why: The case says this [E155]. task-RC-2026-0142-live-0003 found no source [F19].) Tj ET
+BT /F1 9 Tf 50 473 Td () Tj ET
+BT /F1 9 Tf 50 460 Td (Marks: ! No acceptance criteria) Tj ET
+BT /F1 9 Tf 50 447 Td () Tj ET
+BT /F2 11 Tf 50 434 Td (FR-22: That needs Prisma Browser itself or inline inspection) Tj ET
+BT /F1 9 Tf 50 421 Td () Tj ET
+BT /F1 9 Tf 50 408 Td () Tj ET
+BT /F1 9 Tf 50 395 Td () Tj ET
+BT /F1 9 Tf 50 382 Td (Type   FR) Tj ET
+BT /F1 9 Tf 50 369 Td (Details   none) Tj ET
+BT /F1 9 Tf 50 356 Td (Criticality   Not set) Tj ET
+BT /F1 9 Tf 50 343 Td (Estimate   Pending \(engineering\)) Tj ET
+BT /F1 9 Tf 50 330 Td () Tj ET
+BT /F1 9 Tf 50 317 Td (Acceptance criteria: none yet \(no source states the expected behaviour\).) Tj ET
+BT /F1 9 Tf 50 304 Td () Tj ET
+BT /F1 9 Tf 50 291 Td (Why: The case says this [E156]. task-RC-2026-0142-research-0015 found this [F20].) Tj ET
+BT /F1 9 Tf 50 278 Td () Tj ET
+BT /F1 9 Tf 50 265 Td (Marks: ! No acceptance criteria) Tj ET
+BT /F1 9 Tf 50 252 Td () Tj ET
+BT /F2 11 Tf 50 239 Td (FR-23: Answer the customer's question: Custom block page with our wording and a) Tj ET
+BT /F2 11 Tf 50 226 Td (link to CP-17: possible?) Tj ET
+BT /F1 9 Tf 50 213 Td () Tj ET
+BT /F1 9 Tf 50 200 Td () Tj ET
+BT /F1 9 Tf 50 187 Td () Tj ET
+BT /F1 9 Tf 50 174 Td (Type   FR) Tj ET
+BT /F1 9 Tf 50 161 Td (Details   none) Tj ET
+BT /F1 9 Tf 50 148 Td (Criticality   Not set) Tj ET
+BT /F1 9 Tf 50 135 Td (Estimate   Pending \(engineering\)) Tj ET
+BT /F1 9 Tf 50 122 Td () Tj ET
+BT /F1 9 Tf 50 109 Td (Acceptance criteria: none yet \(no source states the expected behaviour\).) Tj ET
+BT /F1 9 Tf 50 96 Td () Tj ET
+BT /F1 9 Tf 50 83 Td (Why: The case says this [E157].) Tj ET
+BT /F1 6.5 Tf 50 25 Td (RC-2026-0142 - erd-RC-2026-0142 v4 - approved - page 8 of 19 - sha256:a08bb9baf7b32a30d50f02878df5164ff61d330802a9fc529033dc86ddb08758) Tj ET
+endstream
+endobj
+21 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 22 0 R /Annots [] >>
+endobj
+22 0 obj
+<< /Length 3135 >>
+stream
+BT /F2 9 Tf 50 812 Td (GenAI DLP for Globex - approved) Tj ET
+BT /F1 9 Tf 50 772 Td () Tj ET
+BT /F1 9 Tf 50 759 Td (Marks: ! No acceptance criteria) Tj ET
+BT /F1 9 Tf 50 746 Td () Tj ET
+BT /F2 11 Tf 50 733 Td (FR-24: Answer the customer's question: Aadhaar and Indian PAN: is there a) Tj ET
+BT /F2 11 Tf 50 720 Td (predefined profile?) Tj ET
+BT /F1 9 Tf 50 707 Td () Tj ET
+BT /F1 9 Tf 50 694 Td () Tj ET
+BT /F1 9 Tf 50 681 Td () Tj ET
+BT /F1 9 Tf 50 668 Td (Type   FR) Tj ET
+BT /F1 9 Tf 50 655 Td (Details   none) Tj ET
+BT /F1 9 Tf 50 642 Td (Criticality   Not set) Tj ET
+BT /F1 9 Tf 50 629 Td (Estimate   Pending \(engineering\)) Tj ET
+BT /F1 9 Tf 50 616 Td () Tj ET
+BT /F1 9 Tf 50 603 Td (Acceptance criteria: none yet \(no source states the expected behaviour\).) Tj ET
+BT /F1 9 Tf 50 590 Td () Tj ET
+BT /F1 9 Tf 50 577 Td (Why: The case says this [E158]. task-RC-2026-0142-research-0016 found this [F21].) Tj ET
+BT /F1 9 Tf 50 564 Td () Tj ET
+BT /F1 9 Tf 50 551 Td (Marks: ! No acceptance criteria) Tj ET
+BT /F1 9 Tf 50 538 Td () Tj ET
+BT /F2 11 Tf 50 525 Td (FR-25: Weekly summary: version gates \(11.2.4, 12.1.7\), extension can't scan) Tj ET
+BT /F2 11 Tf 50 512 Td (prompts, fail-open defaults to change, OCR English and Japanese only, EDM over) Tj ET
+BT /F2 11 Tf 50 499 Td (the cell limit, desktop and mobile not covered, responses not inspected) Tj ET
+BT /F1 9 Tf 50 486 Td () Tj ET
+BT /F1 9 Tf 50 473 Td () Tj ET
+BT /F1 9 Tf 50 460 Td () Tj ET
+BT /F1 9 Tf 50 447 Td (Type   FR) Tj ET
+BT /F1 9 Tf 50 434 Td (Details   none) Tj ET
+BT /F1 9 Tf 50 421 Td (Criticality   Not set) Tj ET
+BT /F1 9 Tf 50 408 Td (Estimate   Pending \(engineering\)) Tj ET
+BT /F1 9 Tf 50 395 Td () Tj ET
+BT /F1 9 Tf 50 382 Td (Acceptance criteria: none yet \(no source states the expected behaviour\).) Tj ET
+BT /F1 9 Tf 50 369 Td () Tj ET
+BT /F1 9 Tf 50 356 Td (Why: The case says this [E159]. task-RC-2026-0142-research-0017 found this [F22].) Tj ET
+BT /F1 9 Tf 50 343 Td () Tj ET
+BT /F1 9 Tf 50 330 Td (Marks: ! No acceptance criteria) Tj ET
+BT /F1 9 Tf 50 317 Td () Tj ET
+BT /F2 11 Tf 50 304 Td (FR-26: Answer the customer's question: # Open questions Contractors on vendor) Tj ET
+BT /F2 11 Tf 50 291 Td (laptops: block or warn?) Tj ET
+BT /F1 9 Tf 50 278 Td () Tj ET
+BT /F1 9 Tf 50 265 Td () Tj ET
+BT /F1 9 Tf 50 252 Td () Tj ET
+BT /F1 9 Tf 50 239 Td (Type   FR) Tj ET
+BT /F1 9 Tf 50 226 Td (Details   none) Tj ET
+BT /F1 9 Tf 50 213 Td (Criticality   Not set) Tj ET
+BT /F1 9 Tf 50 200 Td (Estimate   Pending \(engineering\)) Tj ET
+BT /F1 9 Tf 50 187 Td () Tj ET
+BT /F1 9 Tf 50 174 Td (Acceptance criteria: none yet \(no source states the expected behaviour\).) Tj ET
+BT /F1 9 Tf 50 161 Td () Tj ET
+BT /F1 9 Tf 50 148 Td (Why: The case says this [E160]. The reviewer decided this.) Tj ET
+BT /F1 9 Tf 50 135 Td () Tj ET
+BT /F1 9 Tf 50 122 Td (Marks: ! No acceptance criteria) Tj ET
+BT /F1 9 Tf 50 109 Td () Tj ET
+BT /F2 12 Tf 50 96 Td (Open items) Tj ET
+BT /F1 9 Tf 50 83 Td () Tj ET
+BT /F1 6.5 Tf 50 25 Td (RC-2026-0142 - erd-RC-2026-0142 v4 - approved - page 9 of 19 - sha256:a08bb9baf7b32a30d50f02878df5164ff61d330802a9fc529033dc86ddb08758) Tj ET
+endstream
+endobj
+23 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 24 0 R /Annots [25 0 R 26 0 R] >>
+endobj
+24 0 obj
+<< /Length 4292 >>
+stream
+BT /F2 9 Tf 50 812 Td (GenAI DLP for Globex - approved) Tj ET
+BT /F1 9 Tf 50 772 Td (- Q1: What happens when a scan is slow, or fails? [E161]) Tj ET
+BT /F1 9 Tf 50 759 Td (- Q2: # Open questions Contractors on vendor laptops: block or warn? [E160]) Tj ET
+BT /F1 9 Tf 50 746 Td (- Q3: Question on decryption: do you need all GenAI traffic decrypted, or only the apps in the) Tj ET
+BT /F1 9 Tf 50 733 Td (policy? [E162]) Tj ET
+BT /F1 9 Tf 50 720 Td (- Estimates for all 23 requirements.) Tj ET
+BT /F1 9 Tf 50 707 Td (- FR-01: acceptance criteria.) Tj ET
+BT /F1 9 Tf 50 694 Td (- FR-02: acceptance criteria.) Tj ET
+BT /F1 9 Tf 50 681 Td (- FR-03: acceptance criteria.) Tj ET
+BT /F1 9 Tf 50 668 Td (- FR-05: acceptance criteria.) Tj ET
+BT /F1 9 Tf 50 655 Td (- FR-06: acceptance criteria.) Tj ET
+BT /F1 9 Tf 50 642 Td (- FR-07: acceptance criteria.) Tj ET
+BT /F1 9 Tf 50 629 Td (- FR-08: acceptance criteria.) Tj ET
+BT /F1 9 Tf 50 616 Td (- FR-09: acceptance criteria.) Tj ET
+BT /F1 9 Tf 50 603 Td (- FR-10: acceptance criteria.) Tj ET
+BT /F1 9 Tf 50 590 Td (- FR-11: acceptance criteria.) Tj ET
+BT /F1 9 Tf 50 577 Td (- FR-12: acceptance criteria.) Tj ET
+BT /F1 9 Tf 50 564 Td (- FR-13: acceptance criteria.) Tj ET
+BT /F1 9 Tf 50 551 Td (- FR-14: acceptance criteria.) Tj ET
+BT /F1 9 Tf 50 538 Td (- FR-16: acceptance criteria.) Tj ET
+BT /F1 9 Tf 50 525 Td (- FR-17: acceptance criteria.) Tj ET
+BT /F1 9 Tf 50 512 Td (- FR-19: acceptance criteria.) Tj ET
+BT /F1 9 Tf 50 499 Td (- FR-20: acceptance criteria.) Tj ET
+BT /F1 9 Tf 50 486 Td (- FR-21: acceptance criteria.) Tj ET
+BT /F1 9 Tf 50 473 Td (- FR-22: acceptance criteria.) Tj ET
+BT /F1 9 Tf 50 460 Td (- FR-23: acceptance criteria.) Tj ET
+BT /F1 9 Tf 50 447 Td (- FR-24: acceptance criteria.) Tj ET
+BT /F1 9 Tf 50 434 Td (- FR-25: acceptance criteria.) Tj ET
+BT /F1 9 Tf 50 421 Td (- FR-26: acceptance criteria.) Tj ET
+BT /F1 9 Tf 50 408 Td () Tj ET
+BT /F2 12 Tf 50 395 Td (Decisions made in review) Tj ET
+BT /F1 9 Tf 50 382 Td () Tj ET
+BT /F1 9 Tf 50 369 Td (Round   Decision   By   Applied to   How) Tj ET
+BT /F1 9 Tf 50 356 Td () Tj ET
+BT /F1 9 Tf 50 343 Td (1   "Block for contractors too. They are covered like employees."   Requirement owner   FR-26) Tj ET
+BT /F1 9 Tf 50 330 Td (FR-26 each have a decision step citing fb-r1-01. Open question T15-n1 is answered.) Tj ET
+BT /F1 9 Tf 50 317 Td (1   "Internal tools must block restricted data as well. Logging only is not acceptable.") Tj ET
+BT /F1 9 Tf 50 304 Td (Requirement owner   FR-09   FR-09 each have a decision step citing fb-r1-02.) Tj ET
+BT /F1 9 Tf 50 291 Td (1   "Check DLP-517 again. I think it was closed last week."   Requirement owner   FR-13   FR-13 now) Tj ET
+BT /F1 9 Tf 50 278 Td (cite the re-run task.) Tj ET
+BT /F1 9 Tf 50 265 Td (2   "FR-04 only covers the browser. The customer said the desktop app too. Check whether DLP-482) Tj ET
+BT /F1 9 Tf 50 252 Td (includes it."   Requirement owner   FR-13   FR-13 each have a decision step citing fb-r2-01.) Tj ET
+BT /F1 9 Tf 50 239 Td () Tj ET
+BT /F2 12 Tf 50 226 Td (Evidence and sources) Tj ET
+BT /F1 9 Tf 50 213 Td () Tj ET
+BT /F1 9 Tf 50 200 Td (Ref   Where   Quote) Tj ET
+BT /F1 9 Tf 50 187 Td () Tj ET
+BT /F1 9 Tf 50 174 Td (E1   Call with Globex, 14 Oct 2026, 00:03:26 — Globex CISO \(speaker proposed by transcription, not) Tj ET
+BT /F1 9 Tf 50 161 Td (confirmed\)   "About 5,200 developers, and more than 3,000 of them are in Pune, we have close to) Tj ET
+BT /F1 9 Tf 50 148 Td (7,000 repositories in GitHub Enterprise, including card authorization and the payment services, that) Tj ET
+BT /F1 9 Tf 50 135 Td (code is the bank, in a very real sense, if it leaks, it's not only a security problem, it's a) Tj ET
+BT /F1 9 Tf 50 122 Td (competitive one, and our customer data is held in the same estate, so a developer debugging a) Tj ET
+BT /F1 9 Tf 50 109 Td (payment service is often one copy and paste away from customer records, that's the scenario that) Tj ET
+BT /F1 9 Tf 50 96 Td (keeps me up at night.") Tj ET
+BT /F1 9 Tf 50 83 Td (E2   Call with Globex, 14 Oct 2026, 00:04:13 — Globex CISO \(speaker proposed by transcription, not) Tj ET
+BT /F1 6.5 Tf 50 25 Td (RC-2026-0142 - erd-RC-2026-0142 v4 - approved - page 10 of 19 - sha256:a08bb9baf7b32a30d50f02878df5164ff61d330802a9fc529033dc86ddb08758) Tj ET
+endstream
+endobj
+25 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 172 70 183] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_2878e5f4_e1_0010) >> >>
+endobj
+26 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 81 70 92] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_2878e5f4_e1_0012) >> >>
+endobj
+27 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 28 0 R /Annots [29 0 R 30 0 R 31 0 R 32 0 R 33 0 R 34 0 R 35 0 R 36 0 R 37 0 R 38 0 R 39 0 R 40 0 R 41 0 R 42 0 R 43 0 R 44 0 R 45 0 R 46 0 R] >>
+endobj
+28 0 obj
+<< /Length 6514 >>
+stream
+BT /F2 9 Tf 50 812 Td (GenAI DLP for Globex - approved) Tj ET
+BT /F1 9 Tf 50 772 Td (confirmed\)   "A near-miss in September, a developer in Pune pasted a configuration file from one of) Tj ET
+BT /F1 9 Tf 50 759 Td (the payment services into his personal chat GPT account, to ask why a connection kept timing out,) Tj ET
+BT /F1 9 Tf 50 746 Td (the file contained an API key, we only found it days later, by accident, in the blue code proxy) Tj ET
+BT /F1 9 Tf 50 733 Td (logs, nothing was abused as far as we know, but we rotated the keys over a weekend and it went to) Tj ET
+BT /F1 9 Tf 50 720 Td (the board, the developer wasn't careless, by the way, he was under pressure during an incident and) Tj ET
+BT /F1 9 Tf 50 707 Td (used the fastest tool he had.") Tj ET
+BT /F1 9 Tf 50 694 Td (E3   Call with Globex, 14 Oct 2026, 00:07:20 — Globex CISO \(speaker proposed by transcription, not) Tj ET
+BT /F1 9 Tf 50 681 Td (confirmed\)   "No, we tried a ban in 2023, when the American banks restricted chat GPT, and people) Tj ET
+BT /F1 9 Tf 50 668 Td (simply went around it, the goal is that the sanctioned tools are easy to use, and that restricted) Tj ET
+BT /F1 9 Tf 50 655 Td (data can't go anywhere else, if people have a good tool that the bank pays for, most of them will) Tj ET
+BT /F1 9 Tf 50 642 Td (use it, the rules are for the rest, and for the bad day when someone is in a hurry.") Tj ET
+BT /F1 9 Tf 50 629 Td (E4   Call with Globex, 14 Oct 2026, 00:07:51 — Northwind Cyber Director of Product \(speaker proposed) Tj ET
+BT /F1 9 Tf 50 616 Td (by transcription, not confirmed\)   "Which tools are sanctioned today?") Tj ET
+BT /F1 9 Tf 50 603 Td (E5   Call with Globex, 14 Oct 2026, 00:11:45 — Northwind Cyber Director of Product \(speaker proposed) Tj ET
+BT /F1 9 Tf 50 590 Td (by transcription, not confirmed\)   "Block stops the upload or the prompt and shows a notification,) Tj ET
+BT /F1 9 Tf 50 577 Td (log only lets it through and records it, detection is enterprise DLP underneath, so patterns,) Tj ET
+BT /F1 9 Tf 50 564 Td (machine learning, exact data matching for your customer records, and document fingerprints for) Tj ET
+BT /F1 9 Tf 50 551 Td (templates and contracts, the same detection engine sits behind every enforcement point, so a rule) Tj ET
+BT /F1 9 Tf 50 538 Td (means the same thing in the browser, in Prisma access and on the firewalls, what differs between) Tj ET
+BT /F1 9 Tf 50 525 Td (them is what each one can see.") Tj ET
+BT /F1 9 Tf 50 512 Td (E6   Call with Globex, 14 Oct 2026, 00:14:54 — Northwind Cyber Director of Product \(speaker proposed) Tj ET
+BT /F1 9 Tf 50 499 Td (by transcription, not confirmed\)   "So for source code the action is block, not log only, on every) Tj ET
+BT /F1 9 Tf 50 486 Td (gen i tool that isn't sanctioned.") Tj ET
+BT /F1 9 Tf 50 473 Td (E7   Call with Globex, 14 Oct 2026, 00:33:39 — Northwind Cyber Director of Product \(speaker proposed) Tj ET
+BT /F1 9 Tf 50 460 Td (by transcription, not confirmed\)   "Did it go through your architecture board?") Tj ET
+BT /F1 9 Tf 50 447 Td (E8   Call with Globex, 14 Oct 2026, 00:39:03 — Northwind Cyber Director of Product \(speaker proposed) Tj ET
+BT /F1 9 Tf 50 434 Td (by transcription, not confirmed\)   "Source code is blocked, not logged.") Tj ET
+BT /F1 9 Tf 50 421 Td (E9   PRD v0.3, Internal tools, line 97   "Prompts and uploads to internal tools are logged and not) Tj ET
+BT /F1 9 Tf 50 408 Td (blocked.") Tj ET
+BT /F1 9 Tf 50 395 Td (E10   PRD v0.3, Non-functional requirements, line 101   "# Non-functional requirements Real-time) Tj ET
+BT /F1 9 Tf 50 382 Td (inspection of prompts and uploads.") Tj ET
+BT /F1 9 Tf 50 369 Td (E11   Slack #proj-genai-dlp, message 1790332421.311476   "How do you detect source code?") Tj ET
+BT /F1 9 Tf 50 356 Td (E12   Slack #proj-genai-dlp, message 1790875844.262295   "Will inspection go through Europe?") Tj ET
+BT /F1 9 Tf 50 343 Td (E13   Slack #proj-genai-dlp, message 1791317375.409836   "Will developers see their pasted code in) Tj ET
+BT /F1 9 Tf 50 330 Td (the incident log?") Tj ET
+BT /F1 9 Tf 50 317 Td (E14   Slack #proj-genai-dlp, message 1791690978.688524   "And pasted prompts?") Tj ET
+BT /F1 9 Tf 50 304 Td (E15   Slack #proj-genai-dlp, message 1791877780.327869   "DeepSeek: file inspection only?") Tj ET
+BT /F1 9 Tf 50 291 Td (E16   Slack #proj-genai-dlp, message 1791911744.262295   "Then block DeepSeek outright.") Tj ET
+BT /F1 9 Tf 50 278 Td (E17   Slack #proj-genai-dlp, message 1792013636.065574   "Every requirement will cite its source.") Tj ET
+BT /F1 9 Tf 50 265 Td (E18   Call with Globex, 14 Oct 2026, 00:08:36 — Globex CISO \(speaker proposed by transcription, not) Tj ET
+BT /F1 9 Tf 50 252 Td (confirmed\)   "All of it at once, Dora has applied since January last year, so our supervisors look) Tj ET
+BT /F1 9 Tf 50 239 Td (at every third party that touches our data, we issue cards, so PCI DSS, GDPR, obviously, and the) Tj ET
+BT /F1 9 Tf 50 226 Td (Pune Center falls under India's DPDP Act, with its next phase in May next year, and the AI Act's) Tj ET
+BT /F1 9 Tf 50 213 Td (literacy duty is already in force, so every employee who uses these tools needs training, our) Tj ET
+BT /F1 9 Tf 50 200 Td (general counsel, Elena, has a spreadsheet of deadlines that is longer than my arm, our data) Tj ET
+BT /F1 9 Tf 50 187 Td (protection officer, Katrin, will want a data protection impact assessment before we inspect anything) Tj ET
+BT /F1 9 Tf 50 174 Td (employees type, and in Germany the works counsel has a say in anything that can monitor employees,) Tj ET
+BT /F1 9 Tf 50 161 Td (so they will be involved too.") Tj ET
+BT /F1 9 Tf 50 148 Td (E19   Call with Globex, 14 Oct 2026, 00:36:19 — Globex CISO \(speaker proposed by transcription, not) Tj ET
+BT /F1 9 Tf 50 135 Td (confirmed\)   "It might work, I'll ask Lucas, he owns third party risk.") Tj ET
+BT /F1 9 Tf 50 122 Td (E20   Call with Globex, 14 Oct 2026, 00:10:33 — Northwind Cyber Director of Product \(speaker) Tj ET
+BT /F1 9 Tf 50 109 Td (proposed by transcription, not confirmed\)   "As in the normal range, industry reports put the) Tj ET
+BT /F1 9 Tf 50 96 Td (average organization at around 66, the catalog on the Palo Alto side is large, but the documentation) Tj ET
+BT /F1 9 Tf 50 83 Td (and the product page give different numbers for how many apps it knows, 501 and 4000 in the other,) Tj ET
+BT /F1 6.5 Tf 50 25 Td (RC-2026-0142 - erd-RC-2026-0142 v4 - approved - page 11 of 19 - sha256:a08bb9baf7b32a30d50f02878df5164ff61d330802a9fc529033dc86ddb08758) Tj ET
+endstream
+endobj
+29 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 692 70 703] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_2878e5f4_e1_0020) >> >>
+endobj
+30 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 627 70 638] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_2878e5f4_e1_0021) >> >>
+endobj
+31 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 601 70 612] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_2878e5f4_e1_0029) >> >>
+endobj
+32 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 510 70 521] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_2878e5f4_e1_0039) >> >>
+endobj
+33 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 471 70 482] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_2878e5f4_e1_0099) >> >>
+endobj
+34 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 445 70 456] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_2878e5f4_e1_0155) >> >>
+endobj
+35 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 419 70 430] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_760be1dd_e1_0033) >> >>
+endobj
+36 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 393 70 404] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_760be1dd_e1_0035) >> >>
+endobj
+37 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 367 70 378] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_01832a2b_e1_0223) >> >>
+endobj
+38 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 354 70 365] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_01832a2b_e1_0276) >> >>
+endobj
+39 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 341 70 352] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_01832a2b_e1_0317) >> >>
+endobj
+40 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 315 70 326] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_01832a2b_e1_0354) >> >>
+endobj
+41 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 302 70 313] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_01832a2b_e1_0374) >> >>
+endobj
+42 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 289 70 300] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_01832a2b_e1_0376) >> >>
+endobj
+43 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 276 70 287] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_01832a2b_e1_0387) >> >>
+endobj
+44 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 263 70 274] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_2878e5f4_e1_0024) >> >>
+endobj
+45 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 146 70 157] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_2878e5f4_e1_0124) >> >>
+endobj
+46 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 120 70 131] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_2878e5f4_e1_0027) >> >>
+endobj
+47 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 48 0 R /Annots [49 0 R 50 0 R 51 0 R 52 0 R 53 0 R 54 0 R 55 0 R 56 0 R 57 0 R 58 0 R 59 0 R] >>
+endobj
+48 0 obj
+<< /Length 6829 >>
+stream
+BT /F2 9 Tf 50 812 Td (GenAI DLP for Globex - approved) Tj ET
+BT /F1 9 Tf 50 772 Td (so I'd treat all gen REE tools with some care as a phrase in a requirement.") Tj ET
+BT /F1 9 Tf 50 759 Td (E21   Call with Globex, 14 Oct 2026, 00:36:55 — Northwind Cyber Director of Product \(speaker) Tj ET
+BT /F1 9 Tf 50 746 Td (proposed by transcription, not confirmed\)   "I'll get you the exact wording from Palo Alto's) Tj ET
+BT /F1 9 Tf 50 733 Td (documentation.") Tj ET
+BT /F1 9 Tf 50 720 Td (E22   Call with Globex, 14 Oct 2026, 00:10:23 — Globex CISO \(speaker proposed by transcription, not) Tj ET
+BT /F1 9 Tf 50 707 Td (confirmed\)   "We saw 71 different gen AI apps on our proxy in September, is that a normal number?") Tj ET
+BT /F1 9 Tf 50 694 Td (E23   Call with Globex, 14 Oct 2026, 00:17:14 — Northwind Cyber Director of Product \(speaker) Tj ET
+BT /F1 9 Tf 50 681 Td (proposed by transcription, not confirmed\)   "Then let me be honest back, all gen ai apps depends on) Tj ET
+BT /F1 9 Tf 50 668 Td (the app, some are supported for file inspection only, some for pasted text only, deep seek, for) Tj ET
+BT /F1 9 Tf 50 655 Td (example, is file only, jid hub copilot is the other way round, text only, no file inspection, and) Tj ET
+BT /F1 9 Tf 50 642 Td (for some apps, Microsoft Copilot and perplexity among them, prompt inspection needs a newer firewall) Tj ET
+BT /F1 9 Tf 50 629 Td (release with web socket inspection, on real time, Palo Alto doesn't publish a typical latency, only) Tj ET
+BT /F1 9 Tf 50 616 Td (the maximum thresholds you can set, in the browser, a cloud assisted scan can be allowed to take up) Tj ET
+BT /F1 9 Tf 50 603 Td (to 4 minutes before the timeout action applies, in practice it's usually quick, but I can't write) Tj ET
+BT /F1 9 Tf 50 590 Td (real time into a contract without measuring it in your network first, what I can do is measure the) Tj ET
+BT /F1 9 Tf 50 577 Td (added delay per app and per office during the pilot, and put those numbers on the dashboard next to) Tj ET
+BT /F1 9 Tf 50 564 Td (the blocked events, so the committee sees both sides, if one office is slow, we can look at which) Tj ET
+BT /F1 9 Tf 50 551 Td (checks run in the cloud and which run on the device, because exact matching and fingerprint always) Tj ET
+BT /F1 9 Tf 50 538 Td (go to the cloud, while simple patterns can be checked locally in the browser.") Tj ET
+BT /F1 9 Tf 50 525 Td (E24   Call with Globex, 14 Oct 2026, 00:00:43 — Northwind Cyber Director of Product \(speaker) Tj ET
+BT /F1 9 Tf 50 512 Td (proposed by transcription, not confirmed\)   "No problem, we'll send him the notes, before we start,) Tj ET
+BT /F1 9 Tf 50 499 Td (are you happy for us to record this call, we use the recording to write up the requirements, and it) Tj ET
+BT /F1 9 Tf 50 486 Td (stays inside our requirements workspace.") Tj ET
+BT /F1 9 Tf 50 473 Td (E25   Call with Globex, 14 Oct 2026, 00:00:58 — Globex CISO \(speaker proposed by transcription, not) Tj ET
+BT /F1 9 Tf 50 460 Td (confirmed\)   "Yes, that's fine, please record it, our legal team agreed to recording when we signed) Tj ET
+BT /F1 9 Tf 50 447 Td (the evaluation agreement, as long as the recording is only used for this project.") Tj ET
+BT /F1 9 Tf 50 434 Td (E26   Call with Globex, 14 Oct 2026, 00:12:31 — Northwind Cyber Director of Product \(speaker) Tj ET
+BT /F1 9 Tf 50 421 Td (proposed by transcription, not confirmed\)   "That's the part customers usually miss, by default, the) Tj ET
+BT /F1 9 Tf 50 408 Td (actions on maximum latency, on maximum file or data size, and on any inspection error are all said) Tj ET
+BT /F1 9 Tf 50 395 Td (to allow, pasted text is inspected up to a size you can figure, at most 500 kilobytes, anything) Tj ET
+BT /F1 9 Tf 50 382 Td (larger passes uninspected unless you change the setting, and inspections that fail create a log) Tj ET
+BT /F1 9 Tf 50 369 Td (entry, not an incident, unless you switch that on.") Tj ET
+BT /F1 9 Tf 50 356 Td (E27   Call with Globex, 14 Oct 2026, 00:13:16 — Northwind Cyber Director of Product \(speaker) Tj ET
+BT /F1 9 Tf 50 343 Td (proposed by transcription, not confirmed\)   "By default, yes, we'd change those actions to block for) Tj ET
+BT /F1 9 Tf 50 330 Td (restricted data, and switch on the incidents, but that's a direct trade off with no impact on users,) Tj ET
+BT /F1 9 Tf 50 317 Td (because a slow scan then means a blocked prompt for someone.") Tj ET
+BT /F1 9 Tf 50 304 Td (E28   Call with Globex, 14 Oct 2026, 00:13:35 — Globex CISO \(speaker proposed by transcription, not) Tj ET
+BT /F1 9 Tf 50 291 Td (confirmed\)   "I understand the trade off, we'd still change it, a blocked prompt is an) Tj ET
+BT /F1 9 Tf 50 278 Td (inconvenience, a leaked key is an incident.") Tj ET
+BT /F1 9 Tf 50 265 Td (E29   Call with Globex, 14 Oct 2026, 00:15:16 — Northwind Cyber Director of Product \(speaker) Tj ET
+BT /F1 9 Tf 50 252 Td (proposed by transcription, not confirmed\)   "I'll write it down separately, the supported apps table) Tj ET
+BT /F1 9 Tf 50 239 Td (we work from lists chat GPT on the web, there are no desktop app rows in it, and some desktop apps) Tj ET
+BT /F1 9 Tf 50 226 Td (pin their certificates, which stops in line inspection, so I can't promise the desktop app today.") Tj ET
+BT /F1 9 Tf 50 213 Td (E30   Call with Globex, 14 Oct 2026, 00:15:39 — Globex CISO \(speaker proposed by transcription, not) Tj ET
+BT /F1 9 Tf 50 200 Td (confirmed\)   "Then that needs to be an explicit requirement, with a clear answer before the pilot,) Tj ET
+BT /F1 9 Tf 50 187 Td (our auditors tested the proxy from the desktop apps last year and found it bypassed completely.") Tj ET
+BT /F1 9 Tf 50 174 Td (E31   Call with Globex, 14 Oct 2026, 00:16:12 — Globex CISO \(speaker proposed by transcription, not) Tj ET
+BT /F1 9 Tf 50 161 Td (confirmed\)   "Please do, while you look, let me give you our scope in plain words, the way our) Tj ET
+BT /F1 9 Tf 50 148 Td (executive committee would put it, we want all gen ai apps covered, not just the famous five, we want) Tj ET
+BT /F1 9 Tf 50 135 Td (real time inspection, so the developer sees the decision while they're typing, not an email the next) Tj ET
+BT /F1 9 Tf 50 122 Td (day, and so fees condition, no impact on users, I know those three pull against each other, but) Tj ET
+BT /F1 9 Tf 50 109 Td (that's honestly the brief I have, I'd rather you tell me now where it breaks than in the middle of) Tj ET
+BT /F1 9 Tf 50 96 Td (the pilot, our executive committee has been promised a pilot that proves the concept, not a pilot) Tj ET
+BT /F1 9 Tf 50 83 Td (that discovers the limits, and honestly, they will read your requirements document, so it has to be) Tj ET
+BT /F1 6.5 Tf 50 25 Td (RC-2026-0142 - erd-RC-2026-0142 v4 - approved - page 12 of 19 - sha256:a08bb9baf7b32a30d50f02878df5164ff61d330802a9fc529033dc86ddb08758) Tj ET
+endstream
+endobj
+49 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 757 70 768] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_2878e5f4_e1_0129) >> >>
+endobj
+50 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 718 70 729] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_2878e5f4_e1_0026) >> >>
+endobj
+51 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 692 70 703] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_2878e5f4_e1_0045) >> >>
+endobj
+52 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 523 70 534] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_2878e5f4_e1_0003) >> >>
+endobj
+53 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 471 70 482] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_2878e5f4_e1_0004) >> >>
+endobj
+54 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 432 70 443] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_2878e5f4_e1_0031) >> >>
+endobj
+55 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 354 70 365] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_2878e5f4_e1_0033) >> >>
+endobj
+56 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 302 70 313] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_2878e5f4_e1_0034) >> >>
+endobj
+57 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 263 70 274] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_2878e5f4_e1_0041) >> >>
+endobj
+58 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 211 70 222] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_2878e5f4_e1_0042) >> >>
+endobj
+59 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 172 70 183] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_2878e5f4_e1_0044) >> >>
+endobj
+60 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 61 0 R /Annots [62 0 R 63 0 R 64 0 R 65 0 R 66 0 R 67 0 R 68 0 R 69 0 R 70 0 R 71 0 R] >>
+endobj
+61 0 obj
+<< /Length 6729 >>
+stream
+BT /F2 9 Tf 50 812 Td (GenAI DLP for Globex - approved) Tj ET
+BT /F1 9 Tf 50 772 Td (straight with them, two of them come from the business side and will only read the summary, so the) Tj ET
+BT /F1 9 Tf 50 759 Td (limits have to be in the summary too, not on page 40.") Tj ET
+BT /F1 9 Tf 50 746 Td (E32   Call with Globex, 14 Oct 2026, 00:20:38 — Globex CISO \(speaker proposed by transcription, not) Tj ET
+BT /F1 9 Tf 50 733 Td (confirmed\)   "Next, accounts, we want our chat GPT enterprise tenant allowed and personal chat GPT) Tj ET
+BT /F1 9 Tf 50 720 Td (accounts blocked, a good part of what we saw in the proxy logs was personal accounts, and then) Tj ET
+BT /F1 9 Tf 50 707 Td (mobile, and on phones, obviously, we have 16 and a half thousand corporate iPhones, and staff use) Tj ET
+BT /F1 9 Tf 50 694 Td (the chat GPT app on them, the executive committee will assume phones are covered unless I tell them) Tj ET
+BT /F1 9 Tf 50 681 Td (otherwise, half of them use chat GPT on their own phones to draft speeches, I'm fairly sure, and) Tj ET
+BT /F1 9 Tf 50 668 Td (bring your own devices allowed for outlook and teams, about 7000 people, those devices are only) Tj ET
+BT /F1 9 Tf 50 655 Td (managed at the app level, so I doubt we can put anything on them.") Tj ET
+BT /F1 9 Tf 50 642 Td (E33   Call with Globex, 14 Oct 2026, 00:21:35 — Northwind Cyber Director of Product \(speaker) Tj ET
+BT /F1 9 Tf 50 629 Td (proposed by transcription, not confirmed\)   "Prompt control, allowing the corporate tenant and) Tj ET
+BT /F1 9 Tf 50 616 Td (blocking personal accounts of the same app, is documented for Prisma browser, for AI access security) Tj ET
+BT /F1 9 Tf 50 603 Td (I'd want to confirm app by app before we promise it, on phones I have to be direct, the Gen R e) Tj ET
+BT /F1 9 Tf 50 590 Td (prompt control in Prisma browser doesn't support mobile, and coverage of native mobile apps isn't) Tj ET
+BT /F1 9 Tf 50 577 Td (documented at all, if phones are in scope, that's a gap we write down, not something we can) Tj ET
+BT /F1 9 Tf 50 564 Td (configure, I'd rather you tell the committee that now, for the managed iPhones, the honest position) Tj ET
+BT /F1 9 Tf 50 551 Td (is that we restrict which apps can be installed, which is a device management decision on your side,) Tj ET
+BT /F1 9 Tf 50 538 Td (not a DLP rule on ours.") Tj ET
+BT /F1 9 Tf 50 525 Td (E34   Call with Globex, 14 Oct 2026, 00:22:30 — Globex CISO \(speaker proposed by transcription, not) Tj ET
+BT /F1 9 Tf 50 512 Td (confirmed\)   "Write it down then, I'd rather know, it's better that the committee hears it from me) Tj ET
+BT /F1 9 Tf 50 499 Td (than from the auditors, and the business has asked whether we could mask instead of block, so the) Tj ET
+BT /F1 9 Tf 50 486 Td (sensitive part is removed and the rest of the prompt still goes through, what about the answers) Tj ET
+BT /F1 9 Tf 50 473 Td (coming back, if the assistant returns something sensitive?") Tj ET
+BT /F1 9 Tf 50 460 Td (E35   Call with Globex, 14 Oct 2026, 00:22:58 — Northwind Cyber Director of Product \(speaker) Tj ET
+BT /F1 9 Tf 50 447 Td (proposed by transcription, not confirmed\)   "Good question, and it matters for Sophie, masking) Tj ET
+BT /F1 9 Tf 50 434 Td (exists in Prisma browser as typing guard, it masks the data and lets the rest through, while the) Tj ET
+BT /F1 9 Tf 50 421 Td (prompt block stops the whole prompt, so those are two different rules, on answers, AI access) Tj ET
+BT /F1 9 Tf 50 408 Td (security doesn't scan or log the responses from Gen R e apps, it inspects what goes out, responses) Tj ET
+BT /F1 9 Tf 50 395 Td (are only checked for malicious links and malware, which is threat protection, not data protection,) Tj ET
+BT /F1 9 Tf 50 382 Td (so detecting sensitive data in the answers is a gap, if your policy says answers must be inspected,) Tj ET
+BT /F1 9 Tf 50 369 Td (the requirement can't be met with this stack today, and we should say so in the document rather than) Tj ET
+BT /F1 9 Tf 50 356 Td (hide it, your control standard may well say that, I'd need to read it, okay, let me read out the) Tj ET
+BT /F1 9 Tf 50 343 Td (action items so far, so nothing gets lost, send the pilot user list to <EMAIL:e_caa9ed> by Friday.") Tj ET
+BT /F1 9 Tf 50 330 Td (E36   Call with Globex, 14 Oct 2026, 00:24:07 — Globex CISO \(speaker proposed by transcription, not) Tj ET
+BT /F1 9 Tf 50 317 Td (confirmed\)   "Fine, though it should come from Hannah's team, they own the devices, the pilot would) Tj ET
+BT /F1 9 Tf 50 304 Td (be about 200 developers, half in Frankfurt and half in Pune, so we get both locations and both) Tj ET
+BT /F1 9 Tf 50 291 Td (firewall estates, contractors stay out of the pilot until we've decided their rule, and nobody from) Tj ET
+BT /F1 9 Tf 50 278 Td (the branches joins in the first phase either, what's the next item?") Tj ET
+BT /F1 9 Tf 50 265 Td (E37   Call with Globex, 14 Oct 2026, 00:25:39 — Globex CISO \(speaker proposed by transcription, not) Tj ET
+BT /F1 9 Tf 50 252 Td (confirmed\)   "I wasn't part of that, and I'm not sure it covered everything, Pune is a separate) Tj ET
+BT /F1 9 Tf 50 239 Td (legal entity, and they decide some things locally, let's keep it as an assumption, and I'll check) Tj ET
+BT /F1 9 Tf 50 226 Td (what was actually agreed and until when, if it was a decision for Pune only, it doesn't) Tj ET
+BT /F1 9 Tf 50 213 Td (automatically apply to the group.") Tj ET
+BT /F1 9 Tf 50 200 Td (E38   Call with Globex, 14 Oct 2026, 00:26:03 — Northwind Cyber Director of Product \(speaker) Tj ET
+BT /F1 9 Tf 50 187 Td (proposed by transcription, not confirmed\)   "Sounds good, I'll mark it as something to confirm.") Tj ET
+BT /F1 9 Tf 50 174 Td (E39   Call with Globex, 14 Oct 2026, 00:27:11 — Northwind Cyber Director of Product \(speaker) Tj ET
+BT /F1 9 Tf 50 161 Td (proposed by transcription, not confirmed\)   "Slightly, support can raise it, or we split the data) Tj ET
+BT /F1 9 Tf 50 148 Td (set in two, it just needs to be planned before the pilot, not discovered in it.") Tj ET
+BT /F1 9 Tf 50 135 Td (E40   Call with Globex, 14 Oct 2026, 00:28:09 — Northwind Cyber Director of Product \(speaker) Tj ET
+BT /F1 9 Tf 50 122 Td (proposed by transcription, not confirmed\)   "That's a real limit, the OCR supports English and) Tj ET
+BT /F1 9 Tf 50 109 Td (Japanese only, and it samples up to 15 images per file, German text in an image will mostly not be) Tj ET
+BT /F1 9 Tf 50 96 Td (read.") Tj ET
+BT /F1 9 Tf 50 83 Td (E41   Call with Globex, 14 Oct 2026, 00:28:39 — Northwind Cyber Director of Product \(speaker) Tj ET
+BT /F1 6.5 Tf 50 25 Td (RC-2026-0142 - erd-RC-2026-0142 v4 - approved - page 13 of 19 - sha256:a08bb9baf7b32a30d50f02878df5164ff61d330802a9fc529033dc86ddb08758) Tj ET
+endstream
+endobj
+62 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 744 70 755] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_2878e5f4_e1_0048) >> >>
+endobj
+63 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 640 70 651] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_2878e5f4_e1_0049) >> >>
+endobj
+64 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 523 70 534] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_2878e5f4_e1_0050) >> >>
+endobj
+65 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 458 70 469] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_2878e5f4_e1_0051) >> >>
+endobj
+66 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 328 70 339] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_2878e5f4_e1_0052) >> >>
+endobj
+67 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 263 70 274] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_2878e5f4_e1_0058) >> >>
+endobj
+68 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 198 70 209] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_2878e5f4_e1_0059) >> >>
+endobj
+69 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 172 70 183] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_2878e5f4_e1_0065) >> >>
+endobj
+70 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 133 70 144] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_2878e5f4_e1_0069) >> >>
+endobj
+71 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 81 70 92] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_2878e5f4_e1_0071) >> >>
+endobj
+72 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 73 0 R /Annots [74 0 R 75 0 R 76 0 R 77 0 R 78 0 R 79 0 R 80 0 R 81 0 R 82 0 R 83 0 R 84 0 R 85 0 R 86 0 R 87 0 R 88 0 R 89 0 R 90 0 R 91 0 R 92 0 R 93 0 R] >>
+endobj
+73 0 obj
+<< /Length 6051 >>
+stream
+BT /F2 9 Tf 50 812 Td (GenAI DLP for Globex - approved) Tj ET
+BT /F1 9 Tf 50 772 Td (proposed by transcription, not confirmed\)   "It is, and I'll put it in the document with the) Tj ET
+BT /F1 9 Tf 50 759 Td (numbers.") Tj ET
+BT /F1 9 Tf 50 746 Td (E42   Call with Globex, 14 Oct 2026, 00:29:43 — Northwind Cyber Director of Product \(speaker) Tj ET
+BT /F1 9 Tf 50 733 Td (proposed by transcription, not confirmed\)   "Those we'd fingerprint, very short templates can be a) Tj ET
+BT /F1 9 Tf 50 720 Td (problem, because fingerprints need a minimum amount of text.") Tj ET
+BT /F1 9 Tf 50 707 Td (E43   Call with Globex, 14 Oct 2026, 00:30:23 — Globex CISO \(speaker proposed by transcription, not) Tj ET
+BT /F1 9 Tf 50 694 Td (confirmed\)   "Fine, one more thing on encrypted files, are people zip things with passwords all the) Tj ET
+BT /F1 9 Tf 50 681 Td (time?") Tj ET
+BT /F1 9 Tf 50 668 Td (E44   Call with Globex, 14 Oct 2026, 00:30:36 — Northwind Cyber Director of Product \(speaker) Tj ET
+BT /F1 9 Tf 50 655 Td (proposed by transcription, not confirmed\)   "Encrypted or password protected files can't be) Tj ET
+BT /F1 9 Tf 50 642 Td (inspected, we'd block them to unsanctioned tools.") Tj ET
+BT /F1 9 Tf 50 629 Td (E45   Call with Globex, 14 Oct 2026, 00:30:52 — Northwind Cyber Director of Product \(speaker) Tj ET
+BT /F1 9 Tf 50 616 Td (proposed by transcription, not confirmed\)   "I agree, I need to step away for a moment, someone's at) Tj ET
+BT /F1 9 Tf 50 603 Td (the door, back in 30 seconds.") Tj ET
+BT /F1 9 Tf 50 590 Td (E46   Call with Globex, 14 Oct 2026, 00:31:22 — Northwind Cyber Director of Product \(speaker) Tj ET
+BT /F1 9 Tf 50 577 Td (proposed by transcription, not confirmed\)   "Sorry about that, I'm back, where were we?") Tj ET
+BT /F1 9 Tf 50 564 Td (E47   Call with Globex, 14 Oct 2026, 00:32:55 — Globex CISO \(speaker proposed by transcription, not) Tj ET
+BT /F1 9 Tf 50 551 Td (confirmed\)   "Does your engine also cover the new copilot workspace plugin?") Tj ET
+BT /F1 9 Tf 50 538 Td (E48   Call with Globex, 14 Oct 2026, 00:33:09 — Northwind Cyber Director of Product \(speaker) Tj ET
+BT /F1 9 Tf 50 525 Td (proposed by transcription, not confirmed\)   "I'm not sure I know that one under that name, is it a) Tj ET
+BT /F1 9 Tf 50 512 Td (plugin that works inside the code editor?") Tj ET
+BT /F1 9 Tf 50 499 Td (E49   Call with Globex, 14 Oct 2026, 00:33:56 — Globex CISO \(speaker proposed by transcription, not) Tj ET
+BT /F1 9 Tf 50 486 Td (confirmed\)   "Can you block the plugin but still allow normal GitHub copilot?") Tj ET
+BT /F1 9 Tf 50 473 Td (E50   Call with Globex, 14 Oct 2026, 00:34:02 — Northwind Cyber Director of Product \(speaker) Tj ET
+BT /F1 9 Tf 50 460 Td (proposed by transcription, not confirmed\)   "It depends on whether the plugin uses its own) Tj ET
+BT /F1 9 Tf 50 447 Td (endpoints, I can't answer that today.") Tj ET
+BT /F1 9 Tf 50 434 Td (E51   Call with Globex, 14 Oct 2026, 00:34:09 — Globex CISO \(speaker proposed by transcription, not) Tj ET
+BT /F1 9 Tf 50 421 Td (confirmed\)   "And GitHub copilot itself, is that inspected?") Tj ET
+BT /F1 9 Tf 50 408 Td (E52   Call with Globex, 14 Oct 2026, 00:34:14 — Northwind Cyber Director of Product \(speaker) Tj ET
+BT /F1 9 Tf 50 395 Td (proposed by transcription, not confirmed\)   "Only the pasted text, the supported apps table lists) Tj ET
+BT /F1 9 Tf 50 382 Td (jithub copilot for non file inspection only.") Tj ET
+BT /F1 9 Tf 50 369 Td (E53   Call with Globex, 14 Oct 2026, 00:34:23 — Globex CISO \(speaker proposed by transcription, not) Tj ET
+BT /F1 9 Tf 50 356 Td (confirmed\)   "So repository content going out through a plugin is a route we can't see today?") Tj ET
+BT /F1 9 Tf 50 343 Td (E54   Call with Globex, 14 Oct 2026, 00:35:08 — Northwind Cyber Director of Product \(speaker) Tj ET
+BT /F1 9 Tf 50 330 Td (proposed by transcription, not confirmed\)   "I'd need to check what's in it.") Tj ET
+BT /F1 9 Tf 50 317 Td (E55   Call with Globex, 14 Oct 2026, 00:35:18 — Globex CISO \(speaker proposed by transcription, not) Tj ET
+BT /F1 9 Tf 50 304 Td (confirmed\)   "Is copilot workspace tracked in DLP 517?") Tj ET
+BT /F1 9 Tf 50 291 Td (E56   Call with Globex, 14 Oct 2026, 00:35:24 — Northwind Cyber Director of Product \(speaker) Tj ET
+BT /F1 9 Tf 50 278 Td (proposed by transcription, not confirmed\)   "I'll confirm that after the call, I don't want to) Tj ET
+BT /F1 9 Tf 50 265 Td (guess.") Tj ET
+BT /F1 9 Tf 50 252 Td (E57   Call with Globex, 14 Oct 2026, 00:35:59 — Northwind Cyber Director of Product \(speaker) Tj ET
+BT /F1 9 Tf 50 239 Td (proposed by transcription, not confirmed\)   "Then Prisma browser is the realistic control for them,) Tj ET
+BT /F1 9 Tf 50 226 Td (you require it for access to your systems.") Tj ET
+BT /F1 9 Tf 50 213 Td (E58   Call with Globex, 14 Oct 2026, 00:36:12 — Northwind Cyber Director of Product \(speaker) Tj ET
+BT /F1 9 Tf 50 200 Td (proposed by transcription, not confirmed\)   "It's a normal browser application, it doesn't need) Tj ET
+BT /F1 9 Tf 50 187 Td (device management.") Tj ET
+BT /F1 9 Tf 50 174 Td (E59   Call with Globex, 14 Oct 2026, 00:37:00 — Globex CISO \(speaker proposed by transcription, not) Tj ET
+BT /F1 9 Tf 50 161 Td (confirmed\)   "Thanks, do the contractors have accounts in our directory?") Tj ET
+BT /F1 9 Tf 50 148 Td (E60   Call with Globex, 14 Oct 2026, 00:37:27 — Northwind Cyber Director of Product \(speaker) Tj ET
+BT /F1 9 Tf 50 135 Td (proposed by transcription, not confirmed\)   "Some warn contractors and block employees, some the) Tj ET
+BT /F1 9 Tf 50 122 Td (other way round.") Tj ET
+BT /F1 9 Tf 50 109 Td (E61   Call with Globex, 14 Oct 2026, 00:37:58 — Northwind Cyber Director of Product \(speaker) Tj ET
+BT /F1 9 Tf 50 96 Td (proposed by transcription, not confirmed\)   "Inside Christmas browser those can be blocked the same) Tj ET
+BT /F1 9 Tf 50 83 Td (way.") Tj ET
+BT /F1 6.5 Tf 50 25 Td (RC-2026-0142 - erd-RC-2026-0142 v4 - approved - page 14 of 19 - sha256:a08bb9baf7b32a30d50f02878df5164ff61d330802a9fc529033dc86ddb08758) Tj ET
+endstream
+endobj
+74 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 744 70 755] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_2878e5f4_e1_0077) >> >>
+endobj
+75 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 705 70 716] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_2878e5f4_e1_0082) >> >>
+endobj
+76 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 666 70 677] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_2878e5f4_e1_0083) >> >>
+endobj
+77 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 627 70 638] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_2878e5f4_e1_0085) >> >>
+endobj
+78 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 588 70 599] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_2878e5f4_e1_0087) >> >>
+endobj
+79 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 562 70 573] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_2878e5f4_e1_0094) >> >>
+endobj
+80 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 536 70 547] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_2878e5f4_e1_0095) >> >>
+endobj
+81 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 497 70 508] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_2878e5f4_e1_0102) >> >>
+endobj
+82 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 471 70 482] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_2878e5f4_e1_0103) >> >>
+endobj
+83 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 432 70 443] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_2878e5f4_e1_0104) >> >>
+endobj
+84 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 406 70 417] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_2878e5f4_e1_0105) >> >>
+endobj
+85 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 367 70 378] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_2878e5f4_e1_0106) >> >>
+endobj
+86 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 341 70 352] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_2878e5f4_e1_0113) >> >>
+endobj
+87 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 315 70 326] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_2878e5f4_e1_0114) >> >>
+endobj
+88 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 289 70 300] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_2878e5f4_e1_0115) >> >>
+endobj
+89 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 250 70 261] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_2878e5f4_e1_0121) >> >>
+endobj
+90 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 211 70 222] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_2878e5f4_e1_0123) >> >>
+endobj
+91 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 172 70 183] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_2878e5f4_e1_0130) >> >>
+endobj
+92 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 146 70 157] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_2878e5f4_e1_0135) >> >>
+endobj
+93 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 107 70 118] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_2878e5f4_e1_0141) >> >>
+endobj
+94 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 95 0 R /Annots [96 0 R 97 0 R 98 0 R 99 0 R 100 0 R 101 0 R 102 0 R 103 0 R 104 0 R 105 0 R 106 0 R 107 0 R 108 0 R 109 0 R 110 0 R 111 0 R 112 0 R 113 0 R 114 0 R 115 0 R 116 0 R 117 0 R 118 0 R 119 0 R 120 0 R 121 0 R] >>
+endobj
+95 0 obj
+<< /Length 5966 >>
+stream
+BT /F2 9 Tf 50 812 Td (GenAI DLP for Globex - approved) Tj ET
+BT /F1 9 Tf 50 772 Td (E62   Call with Globex, 14 Oct 2026, 00:38:17 — Northwind Cyber Director of Product \(speaker) Tj ET
+BT /F1 9 Tf 50 759 Td (proposed by transcription, not confirmed\)   "We could allow access to your systems only from) Tj ET
+BT /F1 9 Tf 50 746 Td (Christmas browser.") Tj ET
+BT /F1 9 Tf 50 733 Td (E63   Call with Globex, 14 Oct 2026, 00:38:28 — Northwind Cyber Director of Product \(speaker) Tj ET
+BT /F1 9 Tf 50 720 Td (proposed by transcription, not confirmed\)   "True, it's a real limit, and we'll write it down.") Tj ET
+BT /F1 9 Tf 50 707 Td (E64   Call with Globex, 14 Oct 2026, 00:38:35 — Globex CISO \(speaker proposed by transcription, not) Tj ET
+BT /F1 9 Tf 50 694 Td (confirmed\)   "I need to decide the rule for them before the pilot.") Tj ET
+BT /F1 9 Tf 50 681 Td (E65   Call with Globex, 14 Oct 2026, 00:38:43 — Northwind Cyber Director of Product \(speaker) Tj ET
+BT /F1 9 Tf 50 668 Td (proposed by transcription, not confirmed\)   "That's your call, I'll list it as an open question.") Tj ET
+BT /F1 9 Tf 50 655 Td (E66   Call with Globex, 14 Oct 2026, 00:38:48 — Globex CISO \(speaker proposed by transcription, not) Tj ET
+BT /F1 9 Tf 50 642 Td (confirmed\)   "Yes, and Jonas needs to see this before anything goes live.") Tj ET
+BT /F1 9 Tf 50 629 Td (E67   Call with Globex, 14 Oct 2026, 00:39:22 — Northwind Cyber Director of Product \(speaker) Tj ET
+BT /F1 9 Tf 50 616 Td (proposed by transcription, not confirmed\)   "The plugin, I'll check.") Tj ET
+BT /F1 9 Tf 50 603 Td (E68   PRD v0.3, Scope > Enforcement, line 58   "| Data class | Sanctioned tools | Tolerated tools |) Tj ET
+BT /F1 9 Tf 50 590 Td (Unsanctioned tools | | --- | --- | --- | --- | | Restricted | Allow and log | Block | Block | |) Tj ET
+BT /F1 9 Tf 50 577 Td (Confidential | Allow and log | Warn with justification | Block | | Internal | Allow | Allow and log) Tj ET
+BT /F1 9 Tf 50 564 Td (| Warn | | Public | Allow | Allow | Allow |") Tj ET
+BT /F1 9 Tf 50 551 Td (E69   PRD v0.3, Non-functional requirements, line 113   "Inspection must be fast, and the block page) Tj ET
+BT /F1 9 Tf 50 538 Td (must be user-friendly.") Tj ET
+BT /F1 9 Tf 50 525 Td (E70   PRD v0.3, Non-functional requirements, line 115   "Logs and incident data stay in the EU or) Tj ET
+BT /F1 9 Tf 50 512 Td (India, as each entity requires.") Tj ET
+BT /F1 9 Tf 50 499 Td (E71   PRD v0.3, Rollout, line 127   "Default action in phase 1: log only.") Tj ET
+BT /F1 9 Tf 50 486 Td (E72   PRD v0.3, Open questions, line 137   "Works council: is a works agreement needed before the) Tj ET
+BT /F1 9 Tf 50 473 Td (pilot?") Tj ET
+BT /F1 9 Tf 50 460 Td (E73   PRD v0.3, Open questions, line 141   "Which apps support allowing the corporate tenant while) Tj ET
+BT /F1 9 Tf 50 447 Td (blocking personal accounts?") Tj ET
+BT /F1 9 Tf 50 434 Td (E74   PRD v0.3, Open questions, line 145   "Mask instead of block: the business asks to mask) Tj ET
+BT /F1 9 Tf 50 421 Td (sensitive data and let the rest of the prompt through.") Tj ET
+BT /F1 9 Tf 50 408 Td (E75   CP-17_v4.pdf, line 1   "| Label | Covers | Examples | Owner | | --- | --- | --- | --- | |) Tj ET
+BT /F1 9 Tf 50 395 Td (Public | Information approved for publication | Published rates, press releases | Communications | |) Tj ET
+BT /F1 9 Tf 50 382 Td (Internal | Day-to-day business information | Intranet pages, internal guides | Information owner | |) Tj ET
+BT /F1 9 Tf 50 369 Td (Confidenti al | Information whose disclosure causes limited harm | Most source code, internal) Tj ET
+BT /F1 9 Tf 50 356 Td (financials | Information owner | | Restricted | Information whose disclosure causes severe harm |) Tj ET
+BT /F1 9 Tf 50 343 Td (Bulk customer data, card numbers \(PAN\), paym ent-service source code, inside information,) Tj ET
+BT /F1 9 Tf 50 330 Td (credentials, Aadhaar numbers | Information owner and CISO |") Tj ET
+BT /F1 9 Tf 50 317 Td (E76   Slack #proj-genai-dlp, message 1789992781.967213   "I'll keep the PRD and the action log.") Tj ET
+BT /F1 9 Tf 50 304 Td (E77   Slack #proj-genai-dlp, message 1790434313.114754   "Logging is enough for internal tools,) Tj ET
+BT /F1 9 Tf 50 291 Td (that's what we agreed in Pune.") Tj ET
+BT /F1 9 Tf 50 278 Td (E78   Slack #proj-genai-dlp, message 1790451295.081967   "I'll find the record.") Tj ET
+BT /F1 9 Tf 50 265 Td (E79   Slack #proj-genai-dlp, message 1790468277.049180   "Decryption exclusions we plan to keep:) Tj ET
+BT /F1 9 Tf 50 252 Td (banking apps and health sites only.") Tj ET
+BT /F1 9 Tf 50 239 Td (E80   Slack #proj-genai-dlp, message 1790587150.819672   "Encrypted files can't be inspected.") Tj ET
+BT /F1 9 Tf 50 226 Td (E81   Slack #proj-genai-dlp, message 1790706024.590164   "We'll lay out both options in the PRD.") Tj ET
+BT /F1 9 Tf 50 213 Td (E82   Slack #proj-genai-dlp, message 1790723006.557377   "The business keeps asking: can we mask) Tj ET
+BT /F1 9 Tf 50 200 Td (instead of block?") Tj ET
+BT /F1 9 Tf 50 187 Td (E83   Slack #proj-genai-dlp, message 1790739988.524590   "The GenAI prompt block stops the whole) Tj ET
+BT /F1 9 Tf 50 174 Td (prompt.") Tj ET
+BT /F1 9 Tf 50 161 Td (E84   Slack #proj-genai-dlp, message 1790773952.459016   "Noted as an open question: mask or block,) Tj ET
+BT /F1 9 Tf 50 148 Td (per data class.") Tj ET
+BT /F1 9 Tf 50 135 Td (E85   Slack #proj-genai-dlp, message 1790807916.393443   "That can't stay like that for Restricted.") Tj ET
+BT /F1 9 Tf 50 122 Td (E86   Slack #proj-genai-dlp, message 1790824898.360656   "We set the over-limit, latency and error) Tj ET
+BT /F1 9 Tf 50 109 Td (actions to block in the workshop.") Tj ET
+BT /F1 9 Tf 50 96 Td (E87   Slack #proj-genai-dlp, message 1790926790.163934   "Understood, I'll find the exact) Tj ET
+BT /F1 9 Tf 50 83 Td (documentation text.") Tj ET
+BT /F1 6.5 Tf 50 25 Td (RC-2026-0142 - erd-RC-2026-0142 v4 - approved - page 15 of 19 - sha256:a08bb9baf7b32a30d50f02878df5164ff61d330802a9fc529033dc86ddb08758) Tj ET
+endstream
+endobj
+96 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 770 70 781] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_2878e5f4_e1_0145) >> >>
+endobj
+97 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 731 70 742] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_2878e5f4_e1_0147) >> >>
+endobj
+98 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 705 70 716] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_2878e5f4_e1_0148) >> >>
+endobj
+99 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 679 70 690] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_2878e5f4_e1_0149) >> >>
+endobj
+100 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 653 70 664] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_2878e5f4_e1_0150) >> >>
+endobj
+101 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 627 70 638] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_2878e5f4_e1_0163) >> >>
+endobj
+102 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 601 70 612] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_760be1dd_e1_0020) >> >>
+endobj
+103 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 549 70 560] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_760be1dd_e1_0040) >> >>
+endobj
+104 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 523 70 534] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_760be1dd_e1_0041) >> >>
+endobj
+105 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 497 70 508] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_760be1dd_e1_0045) >> >>
+endobj
+106 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 484 70 495] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_760be1dd_e1_0049) >> >>
+endobj
+107 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 458 70 469] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_760be1dd_e1_0051) >> >>
+endobj
+108 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 432 70 443] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_760be1dd_e1_0053) >> >>
+endobj
+109 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 406 70 417] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_7ac117c1_e1_0003) >> >>
+endobj
+110 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 315 70 326] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_01832a2b_e1_0179) >> >>
+endobj
+111 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 302 70 313] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_01832a2b_e1_0229) >> >>
+endobj
+112 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 276 70 287] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_01832a2b_e1_0230) >> >>
+endobj
+113 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 263 70 274] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_01832a2b_e1_0231) >> >>
+endobj
+114 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 237 70 248] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_01832a2b_e1_0243) >> >>
+endobj
+115 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 224 70 235] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_01832a2b_e1_0256) >> >>
+endobj
+116 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 211 70 222] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_01832a2b_e1_0257) >> >>
+endobj
+117 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 185 70 196] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_01832a2b_e1_0259) >> >>
+endobj
+118 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 159 70 170] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_01832a2b_e1_0264) >> >>
+endobj
+119 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 133 70 144] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_01832a2b_e1_0266) >> >>
+endobj
+120 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 120 70 131] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_01832a2b_e1_0268) >> >>
+endobj
+121 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 94 70 105] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_01832a2b_e1_0280) >> >>
+endobj
+122 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 123 0 R /Annots [124 0 R 125 0 R 126 0 R 127 0 R 128 0 R 129 0 R 130 0 R 131 0 R 132 0 R 133 0 R 134 0 R 135 0 R 136 0 R 137 0 R 138 0 R 139 0 R 140 0 R 141 0 R 142 0 R 143 0 R 144 0 R 145 0 R 146 0 R] >>
+endobj
+123 0 obj
+<< /Length 6019 >>
+stream
+BT /F2 9 Tf 50 812 Td (GenAI DLP for Globex - approved) Tj ET
+BT /F1 9 Tf 50 772 Td (E88   Slack #proj-genai-dlp, message 1790960754.098361   "Internal tools section says logging only) Tj ET
+BT /F1 9 Tf 50 759 Td (for GlobexGPT and DevAssist.") Tj ET
+BT /F1 9 Tf 50 746 Td (E89   Slack #proj-genai-dlp, message 1790994718.032787   "GitHub Copilot: non-file inspection only,) Tj ET
+BT /F1 9 Tf 50 733 Td (no file inspection, per the supported apps table.") Tj ET
+BT /F1 9 Tf 50 720 Td (E90   Slack #proj-genai-dlp, message 1791079627.868852   "Recording in the requirements workspace.") Tj ET
+BT /F1 9 Tf 50 707 Td (E91   Slack #proj-genai-dlp, message 1791096609.836066   "Requirements analysis next.") Tj ET
+BT /F1 9 Tf 50 694 Td (E92   Slack #proj-genai-dlp, message 1791130573.770492   "OCR test: screenshot of English code) Tj ET
+BT /F1 9 Tf 50 681 Td (blocked.") Tj ET
+BT /F1 9 Tf 50 668 Td (E93   Slack #proj-genai-dlp, message 1791147555.737705   "OCR supports English and Japanese only,) Tj ET
+BT /F1 9 Tf 50 655 Td (and samples up to 15 images per file.") Tj ET
+BT /F1 9 Tf 50 642 Td (E94   Slack #proj-genai-dlp, message 1791232465.573771   "The works council will want the block page) Tj ET
+BT /F1 9 Tf 50 629 Td (to explain the rule.") Tj ET
+BT /F1 9 Tf 50 616 Td (E95   Slack #proj-genai-dlp, message 1791555122.950820   "Prisma Browser without device management,) Tj ET
+BT /F1 9 Tf 50 603 Td (right?") Tj ET
+BT /F1 9 Tf 50 590 Td (E96   Slack #proj-genai-dlp, message 1791589086.885246   "Vendors will still need to agree.") Tj ET
+BT /F1 9 Tf 50 577 Td (E97   Slack #proj-genai-dlp, message 1791724942.622951   "So we need both.") Tj ET
+BT /F1 9 Tf 50 564 Td (E98   Slack #proj-genai-dlp, message 1791741924.590164   "The requirements keep them apart.") Tj ET
+BT /F1 9 Tf 50 551 Td (E99   Slack #proj-genai-dlp, message 1791758906.557377   "For the record: the developer platform) Tj ET
+BT /F1 9 Tf 50 538 Td (position is logging only for internal developer tools.") Tj ET
+BT /F1 9 Tf 50 525 Td (E100   Slack #proj-genai-dlp, message 1791792870.491803   "The requirements will show the decision) Tj ET
+BT /F1 9 Tf 50 512 Td (record, not anyone's memory of it.") Tj ET
+BT /F1 9 Tf 50 499 Td (E101   Slack #proj-genai-dlp, message 1791809852.459016   "ChatGPT Enterprise: can we review what) Tj ET
+BT /F1 9 Tf 50 486 Td (pilot users sent since rollout?") Tj ET
+BT /F1 9 Tf 50 473 Td (E102   Slack #proj-genai-dlp, message 1791928726.229508   "Rule added: DeepSeek unsanctioned,) Tj ET
+BT /F1 9 Tf 50 460 Td (block.") Tj ET
+BT /F1 9 Tf 50 447 Td (E103   Call with Globex, 14 Oct 2026, 00:19:20 — Northwind Cyber Director of Product \(speaker) Tj ET
+BT /F1 9 Tf 50 434 Td (proposed by transcription, not confirmed\)   "That GPT file inspection needs PAN OS 11.2.4 or later,) Tj ET
+BT /F1 9 Tf 50 421 Td (copilot and perplexity prompts need 12.1.7, your firewalls in Frankfurt and Puna run 11.1, if I) Tj ET
+BT /F1 9 Tf 50 408 Td (remember the sizing sheet correctly, so either the firewalls are upgraded first, or the pilot) Tj ET
+BT /F1 9 Tf 50 395 Td (traffic goes through Prisma Access, which takes the upgrade off the critical path for the pilot, Leo) Tj ET
+BT /F1 9 Tf 50 382 Td (and Tomasz should agree that together, because it also touches your blue coat proxy.") Tj ET
+BT /F1 9 Tf 50 369 Td (E104   Slack #proj-genai-dlp, message 1790179583.606557   "Then two version gates to know about:) Tj ET
+BT /F1 9 Tf 50 356 Td (ChatGPT file inspection needs PAN-OS 11.2.4 or later, Copilot and Perplexity prompts need 12.1.7 or) Tj ET
+BT /F1 9 Tf 50 343 Td (later with WebSocket inspection.") Tj ET
+BT /F1 9 Tf 50 330 Td (E105   Call with Globex, 14 Oct 2026, 00:24:35 — Northwind Cyber Director of Product \(speaker) Tj ET
+BT /F1 9 Tf 50 317 Td (proposed by transcription, not confirmed\)   "The next one is internal tools, you mentioned Globux) Tj ET
+BT /F1 9 Tf 50 304 Td (GPT and Dev Assist earlier, how do you want the rules to apply to those two, compared with the) Tj ET
+BT /F1 9 Tf 50 291 Td (public tools?") Tj ET
+BT /F1 9 Tf 50 278 Td (E106   Call with Globex, 14 Oct 2026, 00:24:49 — Globex CISO \(speaker proposed by transcription, not) Tj ET
+BT /F1 9 Tf 50 265 Td (confirmed\)   "Globux GPT runs on a cloud model service under our own contract, Dev Assist is newer) Tj ET
+BT /F1 9 Tf 50 252 Td (and calls a model API directly, today we only log what goes into both, and I haven't decided whether) Tj ET
+BT /F1 9 Tf 50 239 Td (we block there, Marco, who runs the developer platform, will fight hard for logging finally, his) Tj ET
+BT /F1 9 Tf 50 226 Td (argument is that the data never leaves our contracts, and that any delay in the editor costs him) Tj ET
+BT /F1 9 Tf 50 213 Td (developer hours he has to report every month.") Tj ET
+BT /F1 9 Tf 50 200 Td (E107   Slack #proj-genai-dlp, message 1790383367.213115   "Is the model API it calls in your DORA) Tj ET
+BT /F1 9 Tf 50 187 Td (third-party register?") Tj ET
+BT /F1 9 Tf 50 174 Td (E108   Call with Globex, 14 Oct 2026, 00:25:31 — Northwind Cyber Director of Product \(speaker) Tj ET
+BT /F1 9 Tf 50 161 Td (proposed by transcription, not confirmed\)   "As we agreed last quarter, logging is fine for internal) Tj ET
+BT /F1 9 Tf 50 148 Td (tools.") Tj ET
+BT /F1 9 Tf 50 135 Td (E109   Call with Globex, 14 Oct 2026, 00:38:53 — Northwind Cyber Director of Product \(speaker) Tj ET
+BT /F1 9 Tf 50 122 Td (proposed by transcription, not confirmed\)   "Jonas is the Works Council?") Tj ET
+BT /F1 9 Tf 50 109 Td (E110   PRD v0.3, line 1   "--- title: "PRD: GenAI data loss prevention for Globex Bank" version: 0.3) Tj ET
+BT /F1 9 Tf 50 96 Td (\(draft\) status: Draft for discussion, not approved author: <PERSON:p_3bb8b7>, Solutions Engineer,) Tj ET
+BT /F1 9 Tf 50 83 Td (Northwind Cyber \(u-1042\) owner: <PERSON:p_d36b0e>, Director of Product, Northwind Cyber requester:) Tj ET
+BT /F1 6.5 Tf 50 25 Td (RC-2026-0142 - erd-RC-2026-0142 v4 - approved - page 16 of 19 - sha256:a08bb9baf7b32a30d50f02878df5164ff61d330802a9fc529033dc86ddb08758) Tj ET
+endstream
+endobj
+124 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 770 70 781] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_01832a2b_e1_0287) >> >>
+endobj
+125 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 744 70 755] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_01832a2b_e1_0289) >> >>
+endobj
+126 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 718 70 729] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_01832a2b_e1_0294) >> >>
+endobj
+127 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 705 70 716] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_01832a2b_e1_0295) >> >>
+endobj
+128 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 692 70 703] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_01832a2b_e1_0297) >> >>
+endobj
+129 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 666 70 677] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_01832a2b_e1_0298) >> >>
+endobj
+130 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 640 70 651] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_01832a2b_e1_0308) >> >>
+endobj
+131 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 614 70 625] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_01832a2b_e1_0346) >> >>
+endobj
+132 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 588 70 599] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_01832a2b_e1_0348) >> >>
+endobj
+133 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 575 70 586] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_01832a2b_e1_0356) >> >>
+endobj
+134 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 562 70 573] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_01832a2b_e1_0357) >> >>
+endobj
+135 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 549 70 560] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_01832a2b_e1_0358) >> >>
+endobj
+136 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 523 70 534] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_01832a2b_e1_0364) >> >>
+endobj
+137 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 497 70 508] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_01832a2b_e1_0365) >> >>
+endobj
+138 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 471 70 482] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_01832a2b_e1_0377) >> >>
+endobj
+139 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 445 70 456] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_2878e5f4_e1_0047) >> >>
+endobj
+140 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 367 70 378] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_01832a2b_e1_0203) >> >>
+endobj
+141 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 328 70 339] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_2878e5f4_e1_0053) >> >>
+endobj
+142 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 276 70 287] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_2878e5f4_e1_0054) >> >>
+endobj
+143 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 198 70 209] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_01832a2b_e1_0226) >> >>
+endobj
+144 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 172 70 183] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_2878e5f4_e1_0057) >> >>
+endobj
+145 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 133 70 144] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_2878e5f4_e1_0151) >> >>
+endobj
+146 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 107 70 118] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_760be1dd_e1_0001) >> >>
+endobj
+147 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 148 0 R /Annots [149 0 R 150 0 R 151 0 R 152 0 R 153 0 R 154 0 R 155 0 R 156 0 R 157 0 R 158 0 R 159 0 R 160 0 R 161 0 R 162 0 R 163 0 R 164 0 R 165 0 R 166 0 R 167 0 R 168 0 R 169 0 R 170 0 R 171 0 R 172 0 R 173 0 R] >>
+endobj
+148 0 obj
+<< /Length 5431 >>
+stream
+BT /F2 9 Tf 50 812 Td (GenAI DLP for Globex - approved) Tj ET
+BT /F1 9 Tf 50 772 Td (Sophie Laurent, COO Retail Banking, Globex Bank AG customer: Globex Bank AG \(account crm-acc-00731\)) Tj ET
+BT /F1 9 Tf 50 759 Td (created: 2026-10-02 ---") Tj ET
+BT /F1 9 Tf 50 746 Td (E111   PRD v0.3, Background, line 20   "The ChatGPT URL category has been blocked on the proxy since) Tj ET
+BT /F1 9 Tf 50 733 Td (March 2023, with an exception group of 1,900 users.") Tj ET
+BT /F1 9 Tf 50 720 Td (E112   Call with Globex, 14 Oct 2026, 00:05:11 — Globex CISO \(speaker proposed by transcription, not) Tj ET
+BT /F1 9 Tf 50 707 Td (confirmed\)   "Exactly, and our board remembers that story, our chair actually brought it up in the) Tj ET
+BT /F1 9 Tf 50 694 Td (meeting, after our near-miss the first question from the board was, can we prove what left, and) Tj ET
+BT /F1 9 Tf 50 681 Td (honestly, today we can't, we've blocked the chat GPT category on the proxy since March, 2023, but) Tj ET
+BT /F1 9 Tf 50 668 Td (there is an exception group of 1900 people, and the proxy only sees managed laptops in the office.") Tj ET
+BT /F1 9 Tf 50 655 Td (E113   PRD v0.3, Background, line 18   "The board asked: can we prove what left?") Tj ET
+BT /F1 9 Tf 50 642 Td (E114   PRD v0.3, Scope > Enforcement, line 46   "Block uploads of source code to GenAI tools) Tj ET
+BT /F1 9 Tf 50 629 Td (\(tracked in DLP-482\).") Tj ET
+BT /F1 9 Tf 50 616 Td (E115   PRD v0.3, Dependencies, line 155   "Northwind: Prisma Browser extension upload blocking) Tj ET
+BT /F1 9 Tf 50 603 Td (\(DLP-482\); coding-assistant plugin evaluation \(DLP-517\); configuration workshop.") Tj ET
+BT /F1 9 Tf 50 590 Td (E116   Slack #proj-genai-dlp, message 1786434359.000000   "DLP-482 update: Prisma Browser extension) Tj ET
+BT /F1 9 Tf 50 577 Td (rollout with upload blocking is in review.") Tj ET
+BT /F1 9 Tf 50 564 Td (E117   Slack #proj-genai-dlp, message 1697358200.000700   "FYI DLP-482 is only about file uploads,) Tj ET
+BT /F1 9 Tf 50 551 Td (not pasted prompts.") Tj ET
+BT /F1 9 Tf 50 538 Td (E118   Slack #proj-genai-dlp, message 1789045200.000000   "DLP-482 Block file uploads containing) Tj ET
+BT /F1 9 Tf 50 525 Td (source code to unsanctioned GenAI tools: moved from To do to In progress.") Tj ET
+BT /F1 9 Tf 50 512 Td (E119   Call with Globex, 14 Oct 2026, 00:14:32 — Globex CISO \(speaker proposed by transcription, not) Tj ET
+BT /F1 9 Tf 50 499 Td (confirmed\)   "Prompts with source code can't leave the browser, for us blocking is a must, logging) Tj ET
+BT /F1 9 Tf 50 486 Td (is not enough.") Tj ET
+BT /F1 9 Tf 50 473 Td (E120   Slack #proj-genai-dlp, message 1785743100.000000   "Yesterday: upload blocking tests on) Tj ET
+BT /F1 9 Tf 50 460 Td (Edge.") Tj ET
+BT /F1 9 Tf 50 447 Td (E121   Slack #proj-genai-dlp, message 1786434480.000000   "Yesterday: upload blocking tests on) Tj ET
+BT /F1 9 Tf 50 434 Td (Edge.") Tj ET
+BT /F1 9 Tf 50 421 Td (E122   Slack #proj-genai-dlp, message 1787125560.000000   "Yesterday: upload blocking tests on) Tj ET
+BT /F1 9 Tf 50 408 Td (Edge.") Tj ET
+BT /F1 9 Tf 50 395 Td (E123   Slack #proj-genai-dlp, message 1787557500.000000   "Yesterday: upload blocking tests on) Tj ET
+BT /F1 9 Tf 50 382 Td (Edge.") Tj ET
+BT /F1 9 Tf 50 369 Td (E124   Slack #proj-genai-dlp, message 1788248880.000000   "Yesterday: upload blocking tests on) Tj ET
+BT /F1 9 Tf 50 356 Td (Edge.") Tj ET
+BT /F1 9 Tf 50 343 Td (E125   Slack #proj-genai-dlp, message 1788939960.000000   "Yesterday: upload blocking tests on) Tj ET
+BT /F1 9 Tf 50 330 Td (Edge.") Tj ET
+BT /F1 9 Tf 50 317 Td (E126   Slack #proj-genai-dlp, message 1789371900.000000   "Yesterday: upload blocking tests on) Tj ET
+BT /F1 9 Tf 50 304 Td (Edge.") Tj ET
+BT /F1 9 Tf 50 291 Td (E127   Slack #proj-genai-dlp, message 1790063280.000000   "Yesterday: upload blocking tests on) Tj ET
+BT /F1 9 Tf 50 278 Td (Edge.") Tj ET
+BT /F1 9 Tf 50 265 Td (E128   Slack #proj-genai-dlp, message 1790553186.885246   "First upload tests in the lab: ChatGPT) Tj ET
+BT /F1 9 Tf 50 252 Td (web and Gemini uploads blocked on Edge with the extension.") Tj ET
+BT /F1 9 Tf 50 239 Td (E129   Slack #proj-genai-dlp, message 1790655078.688524   "So the extension does uploads and the) Tj ET
+BT /F1 9 Tf 50 226 Td (full browser does prompts?") Tj ET
+BT /F1 9 Tf 50 213 Td (E130   Slack #proj-genai-dlp, message 1790754360.000000   "Yesterday: upload blocking tests on) Tj ET
+BT /F1 9 Tf 50 200 Td (Edge.") Tj ET
+BT /F1 9 Tf 50 187 Td (E131   Slack #proj-genai-dlp, message 1791186300.000000   "Yesterday: upload blocking tests on) Tj ET
+BT /F1 9 Tf 50 174 Td (Edge.") Tj ET
+BT /F1 9 Tf 50 161 Td (E132   Slack #proj-genai-dlp, message 1791673996.721312   "Retested on the release candidate:) Tj ET
+BT /F1 9 Tf 50 148 Td (uploads blocked on Edge and Chrome.") Tj ET
+BT /F1 9 Tf 50 135 Td (E133   Slack #proj-genai-dlp, message 1791877680.000000   "Yesterday: upload blocking tests on) Tj ET
+BT /F1 9 Tf 50 122 Td (Edge.") Tj ET
+BT /F1 9 Tf 50 109 Td (E134   rev-RC-2026-0142-r2 — requirement_owner \(speaker proposed by transcription, not confirmed\)) Tj ET
+BT /F1 9 Tf 50 96 Td ("Check whether DLP-482 includes it.") Tj ET
+BT /F1 9 Tf 50 83 Td (E135   PRD v0.3, Scope > Accounts and tenants, line 79   "## Accounts and tenants Allow the ChatGPT) Tj ET
+BT /F1 6.5 Tf 50 25 Td (RC-2026-0142 - erd-RC-2026-0142 v4 - approved - page 17 of 19 - sha256:a08bb9baf7b32a30d50f02878df5164ff61d330802a9fc529033dc86ddb08758) Tj ET
+endstream
+endobj
+149 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 744 70 755] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_760be1dd_e1_0005) >> >>
+endobj
+150 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 718 70 729] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_2878e5f4_e1_0014) >> >>
+endobj
+151 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 653 70 664] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_760be1dd_e1_0004) >> >>
+endobj
+152 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 640 70 651] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_760be1dd_e1_0014) >> >>
+endobj
+153 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 614 70 625] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_760be1dd_e1_0057) >> >>
+endobj
+154 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 588 70 599] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_01832a2b_e1_0031) >> >>
+endobj
+155 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 562 70 573] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_01832a2b_e1_0094) >> >>
+endobj
+156 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 536 70 547] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_01832a2b_e1_0142) >> >>
+endobj
+157 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 510 70 521] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_2878e5f4_e1_0038) >> >>
+endobj
+158 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 471 70 482] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_01832a2b_e1_0002) >> >>
+endobj
+159 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 445 70 456] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_01832a2b_e1_0034) >> >>
+endobj
+160 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 419 70 430] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_01832a2b_e1_0061) >> >>
+endobj
+161 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 393 70 404] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_01832a2b_e1_0074) >> >>
+endobj
+162 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 367 70 378] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_01832a2b_e1_0107) >> >>
+endobj
+163 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 341 70 352] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_01832a2b_e1_0134) >> >>
+endobj
+164 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 315 70 326] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_01832a2b_e1_0149) >> >>
+endobj
+165 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 289 70 300] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_01832a2b_e1_0188) >> >>
+endobj
+166 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 263 70 274] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_01832a2b_e1_0236) >> >>
+endobj
+167 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 237 70 248] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_01832a2b_e1_0249) >> >>
+endobj
+168 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 211 70 222] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_01832a2b_e1_0261) >> >>
+endobj
+169 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 185 70 196] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_01832a2b_e1_0302) >> >>
+endobj
+170 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 159 70 170] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_01832a2b_e1_0353) >> >>
+endobj
+171 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 133 70 144] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_01832a2b_e1_0373) >> >>
+endobj
+172 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 107 70 118] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/fb-r2-01) >> >>
+endobj
+173 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 81 70 92] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_760be1dd_e1_0027) >> >>
+endobj
+174 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 175 0 R /Annots [176 0 R 177 0 R 178 0 R 179 0 R 180 0 R 181 0 R 182 0 R 183 0 R 184 0 R 185 0 R 186 0 R 187 0 R 188 0 R 189 0 R 190 0 R 191 0 R 192 0 R 193 0 R 194 0 R 195 0 R 196 0 R 197 0 R 198 0 R 199 0 R 200 0 R 201 0 R 202 0 R] >>
+endobj
+175 0 obj
+<< /Length 6284 >>
+stream
+BT /F2 9 Tf 50 812 Td (GenAI DLP for Globex - approved) Tj ET
+BT /F1 9 Tf 50 772 Td (Enterprise tenant and block personal ChatGPT accounts.") Tj ET
+BT /F1 9 Tf 50 759 Td (E136   CP-17_v4.pdf, line 1   "| Control | Legal basis | Applies to | Evidence | | --- | --- | --- |) Tj ET
+BT /F1 9 Tf 50 746 Td (--- | | 3.2 | GDPR Art 5\(1\)\(f\), Art 32; DORA Art 9\(2\), 9\(3\)\(a\)-\(b\); PCI DSS v4.0.1 Req 3.4.2 and) Tj ET
+BT /F1 9 Tf 50 733 Td (4.2.2 | All channels | Block events in the incident log | | 3.3 | GDPR Art 25; PCI DSS v4.0.1 Req) Tj ET
+BT /F1 9 Tf 50 720 Td (4.2.2 \(end-user messaging\) | Generative AI services | Inspection records for prompts and responses |) Tj ET
+BT /F1 9 Tf 50 707 Td (| 3.4 | DORA Art 9\(3\)\(b\) | All channels | Fail-closed configuration | | 3.5 | DPDP Act 2023 s.8\(5\)) Tj ET
+BT /F1 9 Tf 50 694 Td (and s.8\(6\); DPDP Rules 2025 | Globex Technology & Operations India | Detection of Aadhaar and Indian) Tj ET
+BT /F1 9 Tf 50 681 Td (PAN \(tax\) numbers | | 3.6 | DORA Art 28 and Art 30\(2\)\(b\)-\(c\) | Third-party providers of inspection) Tj ET
+BT /F1 9 Tf 50 668 Td (services | Contract names the locations where data is processed |") Tj ET
+BT /F1 9 Tf 50 655 Td (E137   CP-17_v4.pdf, line 1   "| Event | Logged fields | Retention | Forwarded to | | --- | --- |) Tj ET
+BT /F1 9 Tf 50 642 Td (--- | --- | | Block | user \(pseudonymised\), destination, rule, time | To be agreed under 4.3 | Group) Tj ET
+BT /F1 9 Tf 50 629 Td (SOC | | Warning | user \(pseudonymised\), destination, rule, justification, time | 1 year | Group SOC) Tj ET
+BT /F1 9 Tf 50 616 Td (| | Failed inspection | user \(pseudonymised\), destination, reason, time | 1 year | Group SOC |") Tj ET
+BT /F1 9 Tf 50 603 Td (E138   Call with Globex, 14 Oct 2026, 00:11:39 — Globex CISO \(speaker proposed by transcription, not) Tj ET
+BT /F1 9 Tf 50 590 Td (confirmed\)   "And block means what for the user?") Tj ET
+BT /F1 9 Tf 50 577 Td (E139   Slack #proj-genai-dlp, message 1790169660.000000   "DLP-503 Block notification text per user) Tj ET
+BT /F1 9 Tf 50 564 Td (group: moved from To do to In progress.") Tj ET
+BT /F1 9 Tf 50 551 Td (E140   Slack #proj-genai-dlp, message 1786002480.000000   "Yesterday: block notification text.") Tj ET
+BT /F1 9 Tf 50 538 Td (E141   Slack #proj-genai-dlp, message 1786434420.000000   "Yesterday: block notification text.") Tj ET
+BT /F1 9 Tf 50 525 Td (E142   Slack #proj-genai-dlp, message 1786693560.000000   "Yesterday: block notification text.") Tj ET
+BT /F1 9 Tf 50 512 Td (E143   Slack #proj-genai-dlp, message 1787125500.000000   "Yesterday: block notification text.") Tj ET
+BT /F1 9 Tf 50 499 Td (E144   Slack #proj-genai-dlp, message 1787816880.000000   "Yesterday: block notification text.") Tj ET
+BT /F1 9 Tf 50 486 Td (E145   Slack #proj-genai-dlp, message 1788248820.000000   "Yesterday: block notification text.") Tj ET
+BT /F1 9 Tf 50 473 Td (E146   Slack #proj-genai-dlp, message 1788507960.000000   "Yesterday: block notification text.") Tj ET
+BT /F1 9 Tf 50 460 Td (E147   Slack #proj-genai-dlp, message 1788939900.000000   "Yesterday: block notification text.") Tj ET
+BT /F1 9 Tf 50 447 Td (E148   Slack #proj-genai-dlp, message 1789631280.000000   "Yesterday: block notification text.") Tj ET
+BT /F1 9 Tf 50 434 Td (E149   Slack #proj-genai-dlp, message 1790063220.000000   "Yesterday: block notification text.") Tj ET
+BT /F1 9 Tf 50 421 Td (E150   Slack #proj-genai-dlp, message 1790322360.000000   "Yesterday: block notification text.") Tj ET
+BT /F1 9 Tf 50 408 Td (E151   Slack #proj-genai-dlp, message 1790754300.000000   "Yesterday: block notification text.") Tj ET
+BT /F1 9 Tf 50 395 Td (E152   Slack #proj-genai-dlp, message 1791445680.000000   "Yesterday: block notification text.") Tj ET
+BT /F1 9 Tf 50 382 Td (E153   Slack #proj-genai-dlp, message 1791877620.000000   "Yesterday: block notification text.") Tj ET
+BT /F1 9 Tf 50 369 Td (E154   Slack #proj-genai-dlp, message 1790230529.508197   "Which Prisma Access locations support) Tj ET
+BT /F1 9 Tf 50 356 Td (explicit proxy?") Tj ET
+BT /F1 9 Tf 50 343 Td (E155   Slack #proj-genai-dlp, message 1790602080.000000   "DLP-509 SIEM forwarding of block events:) Tj ET
+BT /F1 9 Tf 50 330 Td (moved from To do to In progress.") Tj ET
+BT /F1 9 Tf 50 317 Td (E156   Slack #proj-genai-dlp, message 1790638096.721312   "That needs Prisma Browser itself or) Tj ET
+BT /F1 9 Tf 50 304 Td (inline inspection.") Tj ET
+BT /F1 9 Tf 50 291 Td (E157   Slack #proj-genai-dlp, message 1791198501.639344   "Custom block page with our wording and a) Tj ET
+BT /F1 9 Tf 50 278 Td (link to CP-17: possible?") Tj ET
+BT /F1 9 Tf 50 265 Td (E158   Slack #proj-genai-dlp, message 1791470213.114754   "Aadhaar and Indian PAN: is there a) Tj ET
+BT /F1 9 Tf 50 252 Td (predefined profile?") Tj ET
+BT /F1 9 Tf 50 239 Td (E159   Slack #proj-genai-dlp, message 1791606068.852459   "Weekly summary: version gates \(11.2.4,) Tj ET
+BT /F1 9 Tf 50 226 Td (12.1.7\), extension can't scan prompts, fail-open defaults to change, OCR English and Japanese only,) Tj ET
+BT /F1 9 Tf 50 213 Td (EDM over the cell limit, desktop and mobile not covered, responses not inspected.") Tj ET
+BT /F1 9 Tf 50 200 Td (E160   PRD v0.3, Open questions, line 133   "# Open questions Contractors on vendor laptops: block) Tj ET
+BT /F1 9 Tf 50 187 Td (or warn?") Tj ET
+BT /F1 9 Tf 50 174 Td (E161   Call with Globex, 14 Oct 2026, 00:12:24 — Globex CISO \(speaker proposed by transcription, not) Tj ET
+BT /F1 9 Tf 50 161 Td (confirmed\)   "What happens when a scan is slow, or fails?") Tj ET
+BT /F1 9 Tf 50 148 Td (E162   Slack #proj-genai-dlp, message 1790111655.737705   "Question on decryption: do you need all) Tj ET
+BT /F1 9 Tf 50 135 Td (GenAI traffic decrypted, or only the apps in the policy?") Tj ET
+BT /F1 9 Tf 50 122 Td (F1   Ticket DLP-482, title, read 29 Nov 2026 13:41 UTC   "Block file uploads containing source code) Tj ET
+BT /F1 9 Tf 50 109 Td (to unsanctioned GenAI tools") Tj ET
+BT /F1 9 Tf 50 96 Td (F2   Slack #proj-genai-dlp, message 1790043727.868852   "GitHub Enterprise, DevAssist and the CI) Tj ET
+BT /F1 9 Tf 50 83 Td (estate.") Tj ET
+BT /F1 6.5 Tf 50 25 Td (RC-2026-0142 - erd-RC-2026-0142 v4 - approved - page 18 of 19 - sha256:a08bb9baf7b32a30d50f02878df5164ff61d330802a9fc529033dc86ddb08758) Tj ET
+endstream
+endobj
+176 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 757 70 768] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_7ac117c1_e1_0005) >> >>
+endobj
+177 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 653 70 664] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_7ac117c1_e1_0007) >> >>
+endobj
+178 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 601 70 612] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_2878e5f4_e1_0028) >> >>
+endobj
+179 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 575 70 586] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_01832a2b_e1_0202) >> >>
+endobj
+180 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 549 70 560] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_01832a2b_e1_0019) >> >>
+endobj
+181 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 536 70 547] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_01832a2b_e1_0033) >> >>
+endobj
+182 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 523 70 534] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_01832a2b_e1_0047) >> >>
+endobj
+183 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 510 70 521] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_01832a2b_e1_0060) >> >>
+endobj
+184 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 497 70 508] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_01832a2b_e1_0091) >> >>
+endobj
+185 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 484 70 495] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_01832a2b_e1_0106) >> >>
+endobj
+186 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 471 70 482] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_01832a2b_e1_0120) >> >>
+endobj
+187 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 458 70 469] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_01832a2b_e1_0133) >> >>
+endobj
+188 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 445 70 456] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_01832a2b_e1_0167) >> >>
+endobj
+189 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 432 70 443] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_01832a2b_e1_0187) >> >>
+endobj
+190 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 419 70 430] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_01832a2b_e1_0220) >> >>
+endobj
+191 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 406 70 417] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_01832a2b_e1_0260) >> >>
+endobj
+192 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 393 70 404] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_01832a2b_e1_0334) >> >>
+endobj
+193 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 380 70 391] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_01832a2b_e1_0372) >> >>
+endobj
+194 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 367 70 378] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_01832a2b_e1_0207) >> >>
+endobj
+195 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 341 70 352] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_01832a2b_e1_0244) >> >>
+endobj
+196 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 315 70 326] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_01832a2b_e1_0247) >> >>
+endobj
+197 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 289 70 300] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_01832a2b_e1_0306) >> >>
+endobj
+198 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 263 70 274] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_01832a2b_e1_0336) >> >>
+endobj
+199 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 237 70 248] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_01832a2b_e1_0349) >> >>
+endobj
+200 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 198 70 209] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_760be1dd_e1_0048) >> >>
+endobj
+201 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 172 70 183] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_2878e5f4_e1_0030) >> >>
+endobj
+202 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 146 70 157] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0142/parts/part_01832a2b_e1_0192) >> >>
+endobj
+203 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 204 0 R /Annots [] >>
+endobj
+204 0 obj
+<< /Length 5090 >>
+stream
+BT /F2 9 Tf 50 812 Td (GenAI DLP for Globex - approved) Tj ET
+BT /F1 9 Tf 50 772 Td (F3   Call with Globex, 14 Oct 2026, 00:01:16   "Thank you, a quick word on who we are, for the) Tj ET
+BT /F1 9 Tf 50 759 Td (notes, Northwind is a Palo Alto Networks partner, we design and run managed data loss prevention for) Tj ET
+BT /F1 9 Tf 50 746 Td (banks and insurers, built on Palo Alto's AI access security, enterprise DLP, Prisma access and) Tj ET
+BT /F1 9 Tf 50 733 Td (Prisma browser, so when I say our engine today, I mean that stack as we deploy and operate it.") Tj ET
+BT /F1 9 Tf 50 720 Td (F4   PRD v0.3, Scope > Accounts and tenants, line 83   "The same for Microsoft Copilot, Gemini,) Tj ET
+BT /F1 9 Tf 50 707 Td (Claude, etc.") Tj ET
+BT /F1 9 Tf 50 694 Td (F5   Call with Globex, 14 Oct 2026, 00:07:55   "A chat GPT enterprise pilot with 1200 seats, a) Tj ET
+BT /F1 9 Tf 50 681 Td (Microsoft 365 copilot pilot with 2000 seats, and GitHub copilot business for 1500 developers, and) Tj ET
+BT /F1 9 Tf 50 668 Td (then two internal tools, Globux GPT, our internal chat portal, and Dev Assist, an internal coding) Tj ET
+BT /F1 9 Tf 50 655 Td (assistant the developer platform team built this year.") Tj ET
+BT /F1 9 Tf 50 642 Td (F6   Call with Globex, 14 Oct 2026, 00:07:55   "A chat GPT enterprise pilot with 1200 seats, a) Tj ET
+BT /F1 9 Tf 50 629 Td (Microsoft 365 copilot pilot with 2000 seats, and GitHub copilot business for 1500 developers, and) Tj ET
+BT /F1 9 Tf 50 616 Td (then two internal tools, Globux GPT, our internal chat portal, and Dev Assist, an internal coding) Tj ET
+BT /F1 9 Tf 50 603 Td (assistant the developer platform team built this year.") Tj ET
+BT /F1 9 Tf 50 590 Td (F7   past_data:RC-2026-0098/decisions/RC-2026-0098:DEC-03, read 29 Nov 2026 13:40 UTC   "Logging) Tj ET
+BT /F1 9 Tf 50 577 Td (only is accepted for internal developer tools until Q1 2027.") Tj ET
+BT /F1 9 Tf 50 564 Td (F8   past_data:RC-2026-0098/requirements/RC-2026-0098:FR-04, read 29 Nov 2026 13:40 UTC   "Log, and) Tj ET
+BT /F1 9 Tf 50 551 Td (do not block, prompts to internal developer tools until the end of Q1 2027.") Tj ET
+BT /F1 9 Tf 50 538 Td (F9   Call with Globex, 14 Oct 2026, 00:38:56   "Yes, our Group Works Council.") Tj ET
+BT /F1 9 Tf 50 525 Td (F10   CP-17_v4.pdf, line 1   "CP-17 Data Egress Control Globex Bank AG group control standard,) Tj ET
+BT /F1 9 Tf 50 512 Td (version 4.") Tj ET
+BT /F1 9 Tf 50 499 Td (F11   PRD v0.3, Scope > Accounts and tenants, line 79   "## Accounts and tenants Allow the ChatGPT) Tj ET
+BT /F1 9 Tf 50 486 Td (Enterprise tenant and block personal ChatGPT accounts.") Tj ET
+BT /F1 9 Tf 50 473 Td (F12   Ticket DLP-482, title, read 29 Nov 2026 13:40 UTC   "Block file uploads containing source code) Tj ET
+BT /F1 9 Tf 50 460 Td (to unsanctioned GenAI tools") Tj ET
+BT /F1 9 Tf 50 447 Td (F13   Ticket DLP-482, description, read 29 Nov 2026 13:40 UTC   "Scope: file uploads to GenAI tools) Tj ET
+BT /F1 9 Tf 50 434 Td (from managed browsers.") Tj ET
+BT /F1 9 Tf 50 421 Td (F14   Slack #proj-genai-dlp, message 1791826834.426229   "The ChatGPT Enterprise API connector scans) Tj ET
+BT /F1 9 Tf 50 408 Td (29 days back, and remediation is manual.") Tj ET
+BT /F1 9 Tf 50 395 Td (F15   CP-17_v4.pdf, line 1   "A data protection impact assessment \(GDPR Art 35\) is completed before) Tj ET
+BT /F1 9 Tf 50 382 Td (content inspection of employees starts.") Tj ET
+BT /F1 9 Tf 50 369 Td (F16   Slack #proj-genai-dlp, message 1786520820.000000   "Yesterday: contractor group mapping.") Tj ET
+BT /F1 9 Tf 50 356 Td (F17   Past data search, 29 Nov 2026   "record_not_found") Tj ET
+BT /F1 9 Tf 50 343 Td (F18   PRD v0.3, Scope > Enforcement, line 36   "## Enforcement Enforcement uses Enterprise DLP data) Tj ET
+BT /F1 9 Tf 50 330 Td (profiles behind AI Access Security, Prisma Access and Prisma Browser, managed by Northwind.") Tj ET
+BT /F1 9 Tf 50 317 Td (F19   Past data search, 29 Nov 2026   "record_not_found") Tj ET
+BT /F1 9 Tf 50 304 Td (F20   Slack #proj-genai-dlp, message 1791215483.606557   "Prisma Browser shows its own) Tj ET
+BT /F1 9 Tf 50 291 Td (notification.") Tj ET
+BT /F1 9 Tf 50 278 Td (F21   CP-17_v4.pdf, line 1   "3.5 For Globex Technology & Operations India, Aadhaar numbers and) Tj ET
+BT /F1 9 Tf 50 265 Td (Indian PAN \(tax\) numbers are Restricted, and egress controls must detect them.") Tj ET
+BT /F1 9 Tf 50 252 Td (F22   Slack #proj-genai-dlp, message 1791147555.737705   "OCR supports English and Japanese only,) Tj ET
+BT /F1 9 Tf 50 239 Td (and samples up to 15 images per file.") Tj ET
+BT /F1 9 Tf 50 226 Td (F23   Ticket DLP-482, title, read 29 Nov 2026 13:41 UTC   "Block file uploads containing source code) Tj ET
+BT /F1 9 Tf 50 213 Td (to unsanctioned GenAI tools") Tj ET
+BT /F1 9 Tf 50 200 Td (F24   Ticket DLP-482, description, read 29 Nov 2026 13:41 UTC   "Scope: file uploads to GenAI tools) Tj ET
+BT /F1 9 Tf 50 187 Td (from managed browsers.") Tj ET
+BT /F1 6.5 Tf 50 25 Td (RC-2026-0142 - erd-RC-2026-0142 v4 - approved - page 19 of 19 - sha256:a08bb9baf7b32a30d50f02878df5164ff61d330802a9fc529033dc86ddb08758) Tj ET
+endstream
+endobj
+xref
+0 205
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000244 00000 n 
+0000000341 00000 n 
+0000000443 00000 n 
+0000000590 00000 n 
+0000004930 00000 n 
+0000005077 00000 n 
+0000009486 00000 n 
+0000009634 00000 n 
+0000014631 00000 n 
+0000014780 00000 n 
+0000018317 00000 n 
+0000018466 00000 n 
+0000021888 00000 n 
+0000022037 00000 n 
+0000026226 00000 n 
+0000026375 00000 n 
+0000030053 00000 n 
+0000030202 00000 n 
+0000033376 00000 n 
+0000033525 00000 n 
+0000036713 00000 n 
+0000036875 00000 n 
+0000041220 00000 n 
+0000041380 00000 n 
+0000041538 00000 n 
+0000041812 00000 n 
+0000048379 00000 n 
+0000048539 00000 n 
+0000048699 00000 n 
+0000048859 00000 n 
+0000049019 00000 n 
+0000049179 00000 n 
+0000049339 00000 n 
+0000049499 00000 n 
+0000049659 00000 n 
+0000049819 00000 n 
+0000049979 00000 n 
+0000050139 00000 n 
+0000050299 00000 n 
+0000050459 00000 n 
+0000050619 00000 n 
+0000050779 00000 n 
+0000050939 00000 n 
+0000051099 00000 n 
+0000051259 00000 n 
+0000051484 00000 n 
+0000058366 00000 n 
+0000058526 00000 n 
+0000058686 00000 n 
+0000058846 00000 n 
+0000059006 00000 n 
+0000059166 00000 n 
+0000059326 00000 n 
+0000059486 00000 n 
+0000059646 00000 n 
+0000059806 00000 n 
+0000059966 00000 n 
+0000060126 00000 n 
+0000060344 00000 n 
+0000067126 00000 n 
+0000067286 00000 n 
+0000067446 00000 n 
+0000067606 00000 n 
+0000067766 00000 n 
+0000067926 00000 n 
+0000068086 00000 n 
+0000068246 00000 n 
+0000068406 00000 n 
+0000068566 00000 n 
+0000068724 00000 n 
+0000069012 00000 n 
+0000075116 00000 n 
+0000075276 00000 n 
+0000075436 00000 n 
+0000075596 00000 n 
+0000075756 00000 n 
+0000075916 00000 n 
+0000076076 00000 n 
+0000076236 00000 n 
+0000076396 00000 n 
+0000076556 00000 n 
+0000076716 00000 n 
+0000076876 00000 n 
+0000077036 00000 n 
+0000077196 00000 n 
+0000077356 00000 n 
+0000077516 00000 n 
+0000077676 00000 n 
+0000077836 00000 n 
+0000077996 00000 n 
+0000078156 00000 n 
+0000078316 00000 n 
+0000078668 00000 n 
+0000084687 00000 n 
+0000084847 00000 n 
+0000085007 00000 n 
+0000085167 00000 n 
+0000085327 00000 n 
+0000085488 00000 n 
+0000085649 00000 n 
+0000085810 00000 n 
+0000085971 00000 n 
+0000086132 00000 n 
+0000086293 00000 n 
+0000086454 00000 n 
+0000086615 00000 n 
+0000086776 00000 n 
+0000086937 00000 n 
+0000087098 00000 n 
+0000087259 00000 n 
+0000087420 00000 n 
+0000087581 00000 n 
+0000087742 00000 n 
+0000087903 00000 n 
+0000088064 00000 n 
+0000088225 00000 n 
+0000088386 00000 n 
+0000088547 00000 n 
+0000088708 00000 n 
+0000088868 00000 n 
+0000089202 00000 n 
+0000095275 00000 n 
+0000095436 00000 n 
+0000095597 00000 n 
+0000095758 00000 n 
+0000095919 00000 n 
+0000096080 00000 n 
+0000096241 00000 n 
+0000096402 00000 n 
+0000096563 00000 n 
+0000096724 00000 n 
+0000096885 00000 n 
+0000097046 00000 n 
+0000097207 00000 n 
+0000097368 00000 n 
+0000097529 00000 n 
+0000097690 00000 n 
+0000097851 00000 n 
+0000098012 00000 n 
+0000098173 00000 n 
+0000098334 00000 n 
+0000098495 00000 n 
+0000098656 00000 n 
+0000098817 00000 n 
+0000098978 00000 n 
+0000099328 00000 n 
+0000104813 00000 n 
+0000104974 00000 n 
+0000105135 00000 n 
+0000105296 00000 n 
+0000105457 00000 n 
+0000105618 00000 n 
+0000105779 00000 n 
+0000105940 00000 n 
+0000106101 00000 n 
+0000106262 00000 n 
+0000106423 00000 n 
+0000106584 00000 n 
+0000106745 00000 n 
+0000106906 00000 n 
+0000107067 00000 n 
+0000107228 00000 n 
+0000107389 00000 n 
+0000107550 00000 n 
+0000107711 00000 n 
+0000107872 00000 n 
+0000108033 00000 n 
+0000108194 00000 n 
+0000108355 00000 n 
+0000108516 00000 n 
+0000108664 00000 n 
+0000108823 00000 n 
+0000109189 00000 n 
+0000115527 00000 n 
+0000115688 00000 n 
+0000115849 00000 n 
+0000116010 00000 n 
+0000116171 00000 n 
+0000116332 00000 n 
+0000116493 00000 n 
+0000116654 00000 n 
+0000116815 00000 n 
+0000116976 00000 n 
+0000117137 00000 n 
+0000117298 00000 n 
+0000117459 00000 n 
+0000117620 00000 n 
+0000117781 00000 n 
+0000117942 00000 n 
+0000118103 00000 n 
+0000118264 00000 n 
+0000118425 00000 n 
+0000118586 00000 n 
+0000118747 00000 n 
+0000118908 00000 n 
+0000119069 00000 n 
+0000119230 00000 n 
+0000119391 00000 n 
+0000119552 00000 n 
+0000119713 00000 n 
+0000119874 00000 n 
+0000120025 00000 n 
+trailer
+<< /Size 205 /Root 1 0 R >>
+startxref
+125169
+%%EOF

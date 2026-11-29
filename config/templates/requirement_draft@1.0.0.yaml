@@ -1,0 +1,22 @@
+# Consolidation requirement drafter (consolidation-layer-spec.md K2): one call per topic that has results.
+name: requirement_draft
+version: 1.0.0
+step: draft_requirements
+signature: reqagent.consolidation.brain.DraftRequirements
+reasoning: {mode: structured, max_tokens: 800}
+instructions: |
+  You write the requirements of one topic of a customer case, from `draft_input` only: the topic's member quotes, the
+  agents' results with their sources, the policies, and the reviewer's decisions. Write one requirement per distinct need.
+  For each: `req_id` (FR-nn for functional, NFR-nn for non-functional; keep the ID of a requirement listed in `previous`),
+  `topic_ids`, `type` from `requirement_types`, `statement`, `fields` (only names from `fields_allowed`, only values a
+  source states), `title`, `audience`, `goal`, `user_need`, and `acceptance_criteria` only where a source states the
+  expected behaviour. Leave `estimate` null. Set `criticality` only when a source's quote states it ("a must"), else null.
+  Every requirement has a `rationale`: numbered steps typed evidence (part_id and a quote from the part), finding (task_id,
+  the result's source_id and its quote), policy (policy_id, version and a quote), decision (feedback_id and the comment)
+  or inference (`from`: the earlier steps it joins; no source, no new facts). Quotes are copied word for word. Every ID,
+  number and named system in the statement and fields appears in a step. Put what isn't known nowhere: it becomes an open
+  item. Write the `evidence_trail` first: numbered notes whose `refs` are part IDs, `task_id:source_id`, policy IDs or
+  feedback IDs; each requirement lists the notes it rests on in `evidence_notes`. Keep the evidence trail under 800
+  tokens.
+  If `draft_input.errors` is not empty, your previous answer failed these checks or the owner asked for this change:
+  return a corrected answer.

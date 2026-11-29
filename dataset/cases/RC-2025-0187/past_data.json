@@ -1,0 +1,50 @@
+{
+  "note": "Past data of RC-2025-0187 (Kestrel Versicherung AG, GenAI visibility), approved 2025-12-09. An older case for another customer: a decoy.",
+  "index_version": "pd-idx-1",
+  "records": [
+    {
+      "doc_id": "pd-RC-2025-0187-DEC-01",
+      "source_kind": "decision",
+      "text": "Logging only is accepted for the internal claims assistant until the end of Q2 2026.",
+      "fields": {
+        "case_id": "RC-2025-0187",
+        "account_id": "crm-acc-00655",
+        "product_area": "GenAI DLP",
+        "decided_at": "2025-12-09",
+        "decided_by_role": "security_owner",
+        "approved": true,
+        "entity": "Kestrel Versicherung AG",
+        "scope": "Internal claims assistant",
+        "decision_maker": "Jens Albrecht, CISO",
+        "expires": "2026-06-30",
+        "compensating_controls": [
+          "Claims assistant has no internet egress",
+          "Monthly log review by the ISMS team"
+        ]
+      },
+      "ref": "past_data:RC-2025-0187/decisions/DEC-01",
+      "vector_ref": "vec:pd-RC-2025-0187-DEC-01",
+      "index_version": "pd-idx-1"
+    },
+    {
+      "doc_id": "pd-RC-2025-0187-DEC-02",
+      "source_kind": "decision",
+      "text": "Discovery of GenAI apps runs in monitor mode for six months before any blocking.",
+      "fields": {
+        "case_id": "RC-2025-0187",
+        "account_id": "crm-acc-00655",
+        "product_area": "GenAI DLP",
+        "decided_at": "2025-12-09",
+        "decided_by_role": "security_owner",
+        "approved": true,
+        "entity": "Kestrel Versicherung AG",
+        "scope": "All staff",
+        "decision_maker": "Jens Albrecht, CISO",
+        "expires": "2026-06-09"
+      },
+      "ref": "past_data:RC-2025-0187/decisions/DEC-02",
+      "vector_ref": "vec:pd-RC-2025-0187-DEC-02",
+      "index_version": "pd-idx-1"
+    }
+  ]
+}

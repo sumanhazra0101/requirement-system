@@ -1,0 +1,8 @@
+signal_rules:
+  - {id: jira_key, pattern: "[A-Z]+-[0-9]+"}
+  - {id: as_we_agreed, pattern: "(?i)as (we )?agreed|as discussed|like last (time|quarter)"}
+  - {id: not_in_known_terms, pattern: null}   # computed against the brief's known terms
+filler_rules:
+  - {id: filler.audio_check, pattern: "(?i)^(can you hear me|you're on mute|one sec)"}
+  - {id: filler.signature, pattern: "(?i)^(best|kind) regards"}
+  - {id: filler.legal_footer, pattern: "(?i)this (e-?mail|message) (is|may be) confidential"}

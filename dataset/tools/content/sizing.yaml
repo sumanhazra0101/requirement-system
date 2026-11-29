@@ -1,0 +1,41 @@
+# Globex's sizing inventory (package-2/sizing_inventory_v1.xlsx), macro-free so the Office adapter reads it.
+# Numbers follow dataset/research/scenario-brief.md section 4 (fictional, anchored to documented product limits).
+file: sizing_inventory_v1.xlsx
+created: "2026-10-19T12:00:00Z"   # file metadata, as in package 2's header
+author: Hannah Fischer
+sheets:
+  Devices:
+  - [Device group, Count, Managed by, Browser or app, Note]
+  - [Windows 11 laptops, 39800, Intune, Edge, Standard build]
+  - [macOS laptops (developers, design), 2700, Intune, "Chrome; ChatGPT desktop app popular", Desktop app not in the supported apps table]
+  - [Linux developer workstations, 600, Config management, Chrome, Ubuntu 22.04.5]
+  - [Corporate iPhones, 16500, MDM, "Safari; ChatGPT and Copilot apps", Prompt control not supported on mobile]
+  - [Personal phones (Outlook and Teams only), 7000, Intune app protection, n/a, App-level management only]
+  - [Contractor laptops (vendor-owned), 2800, Not managed, Any, Prisma Browser candidate]
+  Network:
+  - [Component, Site, Version, Note]
+  - [PA-5400 pair, Frankfurt data centre, PAN-OS 11.1.x, "ChatGPT file inspection needs 11.2.4+; Copilot and Perplexity prompts need 12.1.7+"]
+  - [PA-5400 pair, Pune data centre, PAN-OS 11.1.x, Same version gates]
+  - [Panorama, Frankfurt, 11.1.x, Manages both pairs]
+  - [Blue Coat ProxySG, Frankfurt and Pune, n/a, "PAC files; ChatGPT category blocked since March 2023; exception group of 1,900 users"]
+  - [GlobalProtect VPN, On premises, n/a, Prisma Access pilot planned]
+  GenAI apps:
+  - [Measure, Value, Source]
+  - [Distinct GenAI apps seen on the proxy (Sep 2026), 71, Blue Coat logs]
+  - [Top apps, "ChatGPT, Copilot, Gemini, DeepL Write, Claude, Perplexity, DeepSeek", Blue Coat logs]
+  - [ChatGPT Enterprise seats (pilot since March 2026), 1200, Licence register]
+  - [Microsoft 365 Copilot seats (pilot), 2000, Licence register]
+  - [GitHub Copilot Business seats, 1500, Licence register]
+  Data sets:
+  - [Data set, Rows, Columns, Cells, Method, Note]
+  - [Customer master, 9400000, 14, 131600000, Exact data match, Above the 120M cells per data set default]
+  - [Issued cards, 2100000, 6, 12600000, Exact data match and pattern, PCI DSS scope question for stored snippets]
+  - [Term sheet and credit memo templates, 340, n/a, n/a, Document fingerprint, Many under 1 page; fingerprints need 250+ characters]
+  - [Aadhaar and Indian PAN (tax) numbers, n/a, n/a, n/a, Custom pattern, No predefined India profile found]
+  People:
+  - [Group, Count, Device, Note]
+  - [Employees, 38000, Managed, "EU 27,500; India 9,000; other 1,500"]
+  - [Contractors in Pune (two IT-services vendors), 4100, "Mostly vendor laptops", ""]
+  - [Contractors in the EU, 2400, Mixed, ""]
+  - [Contractors on vendor-owned laptops, 2800, Not managed, Block or warn is an open question]
+  - [Developers, 5200, Managed, "3,400 in Pune"]

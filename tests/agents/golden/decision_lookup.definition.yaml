@@ -1,0 +1,64 @@
+# A DefinitionAgent: configuration only, no code
+agent_id: decision_lookup
+name: Decision Lookup
+version: 1.0.0
+identity: agent:decision_lookup
+owner: u-agent-1
+roles:
+- role:task_runner
+- role:case_reader
+- role:past_data_reader
+- role:model_user
+handles:
+- decision_lookup
+reply_schema: reqagent.agent.verdicts/1.0
+capabilities:
+- rag_past_data
+- model_step
+- rule_engine
+tools:
+- past_data.search
+limits:
+  llm_calls: 2
+  loops: 0
+  tool_calls:
+    past_data.search: 1
+deadline: PT5M
+attempts: 3
+evals:
+  golden_set: evalset:decision_lookup@1
+  suites:
+  - regression
+plan:
+- step_id: S1
+  name: Search past data
+  capability: rag_past_data
+  call: past_data.search
+  input_from:
+    query_text: working_context.evidence[role=evidence][0].text
+    k: 5
+- step_id: S2
+  name: Judge
+  capability: model_step
+  prompt: precedent_match@1.0.0
+  input_from:
+    question: working_context.question
+    evidence: working_context.evidence
+    candidates: S1.output.results
+    policies: working_context.policies
+  skip_if: this.candidates is empty
+  reasoning:
+    mode: structured
+    max_tokens: 600
+- step_id: S3
+  name: Rule-type policies
+  capability: rule_engine
+  op: policy_rules
+  input_from:
+    policies: working_context.policies
+    values: S2.output.values
+reply_map:
+  answer.matched_records: S2.output.matches
+  answer.summary_verdict: S2.output.summary_verdict
+  verdicts: S2.output.verdicts
+  policy_results: S3.output.results

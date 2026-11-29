@@ -1,0 +1,48 @@
+{
+  "package_id": "pkg-2026-07-22-0002",
+  "case_id": "RC-2026-0098",
+  "source": "upload",
+  "submitted_by": "u-1042",
+  "submitted_at": "2026-07-22T09:40:00Z",
+  "consent": {
+    "recording_consent": false,
+    "external_model_allowed": true
+  },
+  "classification": "internal",
+  "metadata": {
+    "account": {
+      "account_id": "crm-acc-00412",
+      "company": "Globex Technology & Operations India Pvt Ltd",
+      "industry": "Financial services",
+      "region": "APAC"
+    },
+    "case_type": "customer_requirements",
+    "product_area": "GenAI DLP",
+    "participants": [
+      {
+        "name": "Arjun Mehta",
+        "email": "arjun.mehta@globex.example",
+        "org": "Globex Technology & Operations India",
+        "side": "customer",
+        "role": "Site leader",
+        "source": "crm"
+      }
+    ]
+  },
+  "files": [
+    {
+      "file_name": "call_notes_2026-07-14.md",
+      "declared_type": "text/markdown",
+      "author": "u-1042",
+      "created_at": "2026-07-14T09:00:00Z",
+      "size_bytes": 1061
+    },
+    {
+      "file_name": "prd_v1.md",
+      "declared_type": "text/markdown",
+      "author": "u-1042",
+      "created_at": "2026-07-21T15:00:00Z",
+      "size_bytes": 835
+    }
+  ]
+}

@@ -1,0 +1,328 @@
+{
+  "case_id": "RC-2026-0001",
+  "round": 1,
+  "review_pack_version": 1,
+  "requirements": [
+    {
+      "req_id": "FR-01",
+      "statement": "The solution shall block pastes of card numbers into public GenAI chat tools for all users.",
+      "rationale_ref": "FR-01",
+      "marks": []
+    },
+    {
+      "req_id": "FR-02",
+      "statement": "The solution shall apply paste blocking in the Microsoft Teams desktop app as well as in browsers.",
+      "rationale_ref": "FR-02",
+      "marks": []
+    },
+    {
+      "req_id": "FR-03",
+      "statement": "The solution shall, for the HR team only, show a warning instead of a block for the first month and then switch to blocking.",
+      "rationale_ref": "FR-03",
+      "marks": []
+    },
+    {
+      "req_id": "FR-04",
+      "statement": "The solution shall keep DevAssist in Pune on logging only until the end of March, the year of which the source does not state.",
+      "rationale_ref": "FR-04",
+      "marks": [
+        "Critic: unconfirmed basis"
+      ]
+    },
+    {
+      "req_id": "FR-05",
+      "statement": "The solution shall allow the Codeloom Workspace plugin for one team and keep it blocked for everyone else.",
+      "rationale_ref": "FR-05",
+      "marks": [
+        "Critic: ambiguous"
+      ]
+    },
+    {
+      "req_id": "FR-06",
+      "statement": "The solution shall produce a weekly summary report showing which GenAI tools people use, how many blocks occurred, and the top ten users by blocks in each department.",
+      "rationale_ref": "FR-06",
+      "marks": []
+    },
+    {
+      "req_id": "FR-07",
+      "statement": "The solution shall send the weekly summary to the requester and to the DPO, Katrin Vogel.",
+      "rationale_ref": "FR-07",
+      "marks": []
+    }
+  ],
+  "rationales": {
+    "FR-01": [
+      {
+        "n": 1,
+        "type": "evidence",
+        "text": "The requester asks for card-number pastes into public GenAI chat tools to be blocked for everyone.",
+        "source": {
+          "quote": "I want pastes of card numbers into public GenAI chat tools blocked for everyone",
+          "part_id": "part_b7ad6dd7_e1_0006",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      }
+    ],
+    "FR-02": [
+      {
+        "n": 1,
+        "type": "evidence",
+        "text": "The customer says the control must reach the Teams desktop app, not only browsers.",
+        "source": {
+          "quote": "Paste blocking must also cover the Microsoft Teams desktop app, not only browsers.",
+          "part_id": "part_5ba4fe0c_e1_0004",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      }
+    ],
+    "FR-03": [
+      {
+        "n": 1,
+        "type": "evidence",
+        "text": "The customer asks for a one-month warning period for the HR team only, then blocking.",
+        "source": {
+          "quote": "For the HR team only, please start with a warning instead of a block for the first month, then switch to blocking.",
+          "part_id": "part_5ba4fe0c_e1_0005",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      }
+    ],
+    "FR-04": [
+      {
+        "n": 1,
+        "type": "evidence",
+        "text": "The customer states the Pune setting and its end date.",
+        "source": {
+          "quote": "For Pune, DevAssist stays on logging only until the end of March.",
+          "part_id": "part_b7ad6dd7_e1_0007",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 2,
+        "type": "inference",
+        "text": "The source names no year for the end of March, so the requirement repeats the source wording and the year is left as an open item and not guessed.",
+        "source": null,
+        "from": [
+          1
+        ]
+      }
+    ],
+    "FR-05": [
+      {
+        "n": 1,
+        "type": "evidence",
+        "text": "The customer asks for the plugin to be allowed for one team and kept blocked for everyone else.",
+        "source": {
+          "quote": "Can you allow it for that one team and keep it blocked for everyone else?",
+          "part_id": "part_b7ad6dd7_e1_0009",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 2,
+        "type": "evidence",
+        "text": "The plugin is currently blocked, which is the state the customer wants changed for one team only.",
+        "source": {
+          "quote": "The Codeloom Workspace plugin has been blocked since October",
+          "part_id": "part_b7ad6dd7_e1_0009",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 3,
+        "type": "inference",
+        "text": "The request is for a team-scoped exception to an existing block, so the plugin must be usable by that team and remain blocked for all other users.",
+        "source": null,
+        "from": [
+          1,
+          2
+        ]
+      }
+    ],
+    "FR-06": [
+      {
+        "n": 1,
+        "type": "evidence",
+        "text": "The requester asks for a weekly summary with tool usage, block counts and the top ten users by blocks per department.",
+        "source": {
+          "quote": "I want a weekly summary for me: which GenAI tools people use, how many blocks, and the top ten users by blocks in each department.",
+          "part_id": "part_b7ad6dd7_e1_0012",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      }
+    ],
+    "FR-07": [
+      {
+        "n": 1,
+        "type": "evidence",
+        "text": "The requester asks for the weekly summary for themselves.",
+        "source": {
+          "quote": "I want a weekly summary for me",
+          "part_id": "part_b7ad6dd7_e1_0012",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 2,
+        "type": "evidence",
+        "text": "The summary is to go to the requester and to the DPO, Katrin Vogel.",
+        "source": {
+          "quote": "the weekly summary should go to me and to our DPO, Katrin Vogel.",
+          "part_id": "part_5ba4fe0c_e1_0007",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 3,
+        "type": "inference",
+        "text": "The two statements together give the recipients of the weekly summary: the requester and Katrin Vogel.",
+        "source": null,
+        "from": [
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  "open_questions": [
+    {
+      "question_id": "T3-n2",
+      "question": "For the HR team only, please start with a warning instead of a block for the first month, then switch to blocking.",
+      "source_quote": "For the HR team only, please start with a warning instead of a block for the first month, then switch to blocking.",
+      "part_id": "part_5ba4fe0c_e1_0005"
+    },
+    {
+      "question_id": "T4-n6",
+      "question": "Someone needs to say which one applies to DevAssist in Pune.",
+      "source_quote": "Someone needs to say which one applies to DevAssist in Pune.",
+      "part_id": "part_1ee86ece_e1_0003"
+    },
+    {
+      "question_id": "T5-n2",
+      "question": "Can you allow it for that one team and keep it blocked for everyone else?",
+      "source_quote": "Can you allow it for that one team and keep it blocked for everyone else?",
+      "part_id": "part_b7ad6dd7_e1_0009"
+    },
+    {
+      "question_id": "T5-n3",
+      "question": "Globex would have to sanction it on their side first.",
+      "source_quote": "Globex would have to sanction it on their side first.",
+      "part_id": "part_1ee86ece_e1_0003"
+    }
+  ],
+  "policy_marks": [],
+  "critic_notes": [
+    {
+      "finding_id": "cr-r1-04",
+      "req_id": null,
+      "req_ids": [
+        "FR-01",
+        "FR-03"
+      ],
+      "note": "FR-01 'block ... for all users' conflicts with FR-03 'show a warning instead of a block' for the HR team in the first month."
+    },
+    {
+      "finding_id": "cr-r1-05",
+      "req_id": "FR-04",
+      "req_ids": null,
+      "note": "FR-04 'keep DevAssist in Pune on logging only' rests on the Pune exception from RC-2026-0098, but group case RC-2026-0142 blocks Restricted data and nobody has said which applies (T4-n6)."
+    },
+    {
+      "finding_id": "cr-r1-06",
+      "req_id": "FR-05",
+      "req_ids": null,
+      "note": "FR-05 'allow the Codeloom Workspace plugin for one team' does not say which team, and the Globex sanctioning prerequisite (T5-n3) is not captured."
+    },
+    {
+      "finding_id": "cr-r1-01",
+      "req_id": null,
+      "req_ids": null,
+      "note": "Topic T1 has neither a requirement nor an open question."
+    },
+    {
+      "finding_id": "cr-r1-02",
+      "req_id": null,
+      "req_ids": null,
+      "note": "Topic T2 has neither a requirement nor an open question."
+    },
+    {
+      "finding_id": "cr-r1-03",
+      "req_id": null,
+      "req_ids": null,
+      "note": "Topic T6 has neither a requirement nor an open question."
+    }
+  ],
+  "unverified": [],
+  "pending_estimates": [
+    "FR-01",
+    "FR-02",
+    "FR-03",
+    "FR-04",
+    "FR-05",
+    "FR-06",
+    "FR-07"
+  ],
+  "feedback_resolution": [],
+  "changes_since_last_round": null,
+  "feedback_types": [
+    "answer",
+    "edit",
+    "remove",
+    "accept_flag",
+    "recheck",
+    "missing_or_wrong",
+    "add"
+  ],
+  "not_drafted": [
+    "T1"
+  ],
+  "rules_only": [],
+  "policy_unchecked": [],
+  "allowed_findings": []
+}

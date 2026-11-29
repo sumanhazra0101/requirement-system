@@ -1,0 +1,19 @@
+# Demo users (plan GAP-001). Sign-in picks one; no passwords.
+- {person_id: u-sub-1, name: Sofia Marchetti, roles: [submitter]}
+- {person_id: u-rev-1, name: Ritu Sharma, roles: [requirement_owner]}
+# The demo case's people (dataset/README.md). The submitter may not decide their own case's review (plan M8).
+- {person_id: u-1042, name: Leo Martins, roles: [submitter]}
+- {person_id: u-1007, name: Daniel Ortiz, roles: [requirement_owner]}
+- {person_id: u-priv-1, name: Clara Neumann, roles: [privacy_owner]}
+- {person_id: u-sec-1, name: Samuel Okafor, roles: [security_owner]}
+- {person_id: u-agent-1, name: Ana Ferreira, roles: [agent_owner]}
+- {person_id: u-agent-2, name: Ari Levin, roles: [agent_owner]}
+- {person_id: u-maint-1, name: Moritz Klein, roles: [config_maintainer]}
+- {person_id: u-maint-2, name: Mia Jansen, roles: [config_maintainer]}
+- {person_id: u-pol-1, name: Patrick Byrne, roles: [policy_owner]}
+- {person_id: u-pol-2, name: Paz Romero, roles: [policy_owner]}
+- {person_id: u-access-1, name: Aisha Rahman, roles: [access_admin]}
+- {person_id: u-eval-1, name: Eva Lindqvist, roles: [eval_annotator]}
+- {person_id: u-eval-2, name: Elias Brenner, roles: [eval_annotator]}
+- {person_id: u-admin-1, name: Adrian Moreau, roles: [platform_admin]}
+- {person_id: u-audit-1, name: Audrey Collins, roles: [auditor]}
