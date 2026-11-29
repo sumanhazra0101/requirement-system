@@ -129,3 +129,7 @@ make test
 | `docs/` | Design documents |
 | `ui/` | The React UI |
 | `outputs/` | The sample run |
+
+## License
+
+MIT. See `LICENSE`.

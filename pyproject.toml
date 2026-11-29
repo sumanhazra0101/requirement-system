@@ -1,5 +1,6 @@
 [project]
 name = "reqagent"
+license = "MIT"
 version = "0.1.0"
 description = "Enterprise Requirement Analysis Agent (prototype)"
 requires-python = ">=3.12,<3.13"
