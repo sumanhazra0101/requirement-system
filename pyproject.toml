@@ -1,0 +1,28 @@
+[project]
+name = "reqagent"
+version = "0.1.0"
+description = "Enterprise Requirement Analysis Agent (prototype)"
+requires-python = ">=3.12,<3.13"
+dependencies = []
+
+[project.scripts]
+reqagent = "reqagent.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/reqagent"]
+
+[dependency-groups]
+dev = ["pytest>=9"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+  "spec(ref): spec section or inventory ID this test proves",
+  "docker: needs the docker compose stack",
+  "live: calls a live API",
+  "slow: slow test",
+]
