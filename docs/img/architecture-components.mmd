@@ -1,0 +1,37 @@
+flowchart LR
+    SRC["Requirement Sources<br/>calls · docs · chat · images"]
+    subgraph L1G["1 · Ingestion layer"]
+        GW["Gateway"] --> AD["Adapters"] --> TB["To-buffer"] --> GS["Guardrails Service"] --> ST["Package store"]
+    end
+    ORC{{"Orchestrator<br/>rule-based · run and case records · limits · revision plans"}}
+    subgraph L2G["2 · Context layer"]
+        BR["C1–C3 → Brain (C4 extract, C5 organise) → C6 Task builder"]
+    end
+    subgraph L3G["3 · Multi-agent layer"]
+        PA["Precedent Agent"] ~~~ LV["Live System Verifier"] ~~~ ER["External Research Agent"]
+    end
+    subgraph L4G["4 · Consolidation layer"]
+        CO["Drafter + rationale → Critics → Policy Agent → Guardrails → BRD / ERD (JSON · MD · PDF)"]
+    end
+    HUM(["Human review<br/>Slack · email · others"])
+    subgraph STORES["Stores"]
+        direction TB
+        M1[("L1 case context")] ~~~ M2[("Past data (L2)")] ~~~ M6[("L6 procedural")]
+        PR[("Policy registry")] ~~~ DR[("Document repository")] ~~~ AR[("Case archive")]
+    end
+    subgraph GOV["Shared services"]
+        direction TB
+        MG["Model gateway"] ~~~ TG["Tool gateway (MCP)"] ~~~ IDS["Identity service"] ~~~ OBS["Traces + metrics"]
+    end
+    SRC --> GW
+    ST -->|package.ingested| ORC
+    ORC <-->|context.run / revise / update| BR
+    ORC <-->|agent.run / completed| L3G
+    ORC <-->|consolidation.run / completed / held| CO
+    ORC <-->|review.request / decided| HUM
+    ORC -->|publish| DR
+    ORC -->|archive| AR
+    classDef orch fill:#ffe8cc,stroke:#d9480f,color:#1c1c1c,font-weight:bold
+    classDef store fill:#dbe4ff,stroke:#364fc7,color:#1c1c1c
+    class ORC orch
+    class M1,M2,M6,PR,DR,AR store

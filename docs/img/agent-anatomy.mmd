@@ -1,0 +1,45 @@
+flowchart TB
+    IN["agent.run<br/><i>from the orchestrator</i>"]
+    DEF[("Agent definition<br/>in L6")]
+    IDS[("Identity service<br/>access grant per task")]
+    EVH["Eval harness<br/>replay mode · golden set"]
+    subgraph SHELL["Agent shell: the same for every agent"]
+        direction TB
+        A1["A1 Task intake<br/>validate · resume"]
+        A2["A2 Working context builder<br/>evidence · policies · feedback · case facts"]
+        A3["A3 Step runner<br/>runs the plan, step by step"]
+        A6["A6 Reply builder"]
+        A7["A7 Reply check<br/>code checks"]
+        A8["A8 Result writer"]
+        A4[("A4 Budget meter")]
+        A5[("A5 Checkpoint store")]
+        A9["A9 Trace emitter"]
+    end
+    subgraph CAPS["Capabilities: shared services, called by name"]
+        direction LR
+        C1["Model step"] ~~~ C2["RAG over past data"] ~~~ C3["Case search"]
+        C4["Live system call"] ~~~ C5["Web research"] ~~~ C6["Policy registry read"] ~~~ C7["Rule engine"]
+    end
+    OUT["agent.completed<br/><i>to the orchestrator</i><br/>+ result document"]
+    IN --> A1 --> A2 --> A3
+    A3 -->|"step input"| CAPS
+    CAPS -->|"step output"| A3
+    A3 --> A6 --> A7 --> A8 --> OUT
+    A7 -.->|"fail: repair once"| A3
+    DEF -.-> A1
+    IDS -.->|"grant checked"| A1
+    IDS -.->|"grant on every call"| CAPS
+    EVH -.->|"runs the same shell"| SHELL
+    DEF -.-> A3
+    A4 -.- A3
+    A5 -.- A3
+    A9 -.- A3
+    classDef shell fill:#e6fcf5,stroke:#0ca678,color:#1c1c1c
+    classDef cap fill:#e5dbff,stroke:#6741d9,color:#1c1c1c
+    classDef io fill:#fff9db,stroke:#c79100,color:#1c1c1c
+    classDef mem fill:#dbe4ff,stroke:#364fc7,color:#1c1c1c
+    class A1,A2,A3,A6,A7,A8,A9 shell
+    class C1,C2,C3,C4,C5,C6,C7 cap
+    class IN,OUT io
+    class DEF,A4,A5,IDS mem
+    class EVH io

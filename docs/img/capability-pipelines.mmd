@@ -1,0 +1,21 @@
+flowchart LR
+    subgraph MS["Model step"]
+        direction LR
+        M1["M1 Prompt builder"] --> M2["M2 Model gateway call"] --> M3["M3 Output parser"] --> M4["M4 Output validator"]
+        M4 -.->|"invalid: once"| M5["M5 Repair"] -.-> M2
+    end
+    subgraph RAG["Retrieval pipeline: RAG over past data, case search"]
+        direction LR
+        R1["R1 Query builder"] --> R2["R2 Keyword retriever"] & R3["R3 Vector retriever"]
+        R2 & R3 --> R4["R4 Merge"] --> R5["R5 Filter"] --> R6["R6 Re-ranker"] --> R7["R7 Result packer"]
+    end
+    subgraph LIVE["Live system call"]
+        direction LR
+        T1["T1 Tool resolver"] --> T2["T2 Argument builder"] --> T3["T3 Tool gateway"] --> T4["T4 Connector (MCP)"] --> T5["T5 Response normaliser"] --> T6["T6 Content check"] --> T7["T7 Snapshot writer"]
+    end
+    subgraph WEB["Web research"]
+        direction LR
+        W1["W1 Search request"] --> W2["W2 Search via tool gateway"] --> W3["W3 Allow-list filter"] --> W4["W4 Fetcher"] --> W5["W5 Content extractor"] --> W6["W6 Page check"] --> W7["W7 Page store"]
+    end
+    classDef cap fill:#e5dbff,stroke:#6741d9,color:#1c1c1c
+    class M1,M2,M3,M4,M5,R1,R2,R3,R4,R5,R6,R7,T1,T2,T3,T4,T5,T6,T7,W1,W2,W3,W4,W5,W6,W7 cap

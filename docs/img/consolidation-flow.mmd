@@ -1,0 +1,33 @@
+flowchart TB
+    IN["Orchestrator<br/><i>consolidation.run</i> · <i>consolidation.resume</i> · <i>consolidation.finalize</i>"]
+    subgraph CL["Consolidation layer"]
+        direction TB
+        K1["K1 Intake<br/>load topics · results · feedback"]
+        K2["K2 Requirement drafter<br/>model step, structured · one call per topic"]
+        K3["K3 Rationale and value checks<br/>code"]
+        K4["K4 Feedback accounting<br/>code · rounds 2+"]
+        K5["K5 Critics<br/>code checks + model step<br/><i>Critics + Guardrails + PII stage</i>"]
+        K6["K6 Policy Agent<br/>multi-agent spec §7"]
+        K7["K7 Guardrails check<br/>stop classes · output escaping"]
+        K8{{"K8 Hold<br/>stop class found"}}
+        K9["K9 Document builder<br/>BRD · ERD"]
+        K10["K10 Provenance + review pack"]
+        K11["K11 Completion"]
+    end
+    OUT["Orchestrator<br/><i>consolidation.completed</i> · <i>consolidation.held</i> · <i>consolidation.failed</i>"]
+    IN --> K1 --> K2 --> K3 --> K4 --> K5 --> K6 --> K7
+    K5 -.->|"fixable: re-draft once"| K2
+    K3 -.->|"check failed: rebuild once"| K2
+    K7 -->|"pass"| K9
+    K7 -->|"stop class"| K8
+    K8 -->|"consolidation.held"| OUT
+    K8 -.->|"after resume: fix → re-draft · allow → record"| K2
+    K9 --> K10 --> K11 --> OUT
+    classDef code fill:#e6fcf5,stroke:#0ca678,color:#1c1c1c
+    classDef llm fill:#e5dbff,stroke:#6741d9,color:#1c1c1c
+    classDef io fill:#fff9db,stroke:#c79100,color:#1c1c1c
+    classDef stop fill:#ffe3e3,stroke:#c92a2a,color:#1c1c1c
+    class K1,K3,K4,K7,K9,K10,K11 code
+    class K2,K5,K6 llm
+    class IN,OUT io
+    class K8 stop

@@ -1,0 +1,56 @@
+sequenceDiagram
+    autonumber
+    participant ING as Ingestion layer
+    participant ORC as Orchestrator
+    participant CTX as Context layer (Brain)
+    participant MAL as Multi-agent layer
+    participant CON as Consolidation layer
+    participant OWN as Class owner<br/>(privacy, security)
+    participant PUB as Publisher +<br/>document repository
+    participant HUM as Human review<br/>(Slack, email, others)
+    participant ARC as Case archive
+    ING->>ORC: package.ingested
+    ORC->>CTX: context.run
+    CTX->>ORC: context.completed (tasks + policies, open question IDs)
+    loop each round, at most 3 (limits in L6)
+        par tasks with no depends_on (each with limits + access grant)
+            ORC->>MAL: agent.run (live_system_verifier, T4)
+            ORC->>MAL: agent.run (external_research, T7-n1)
+            ORC->>MAL: agent.run (precedent, T9)
+        end
+        MAL->>ORC: agent.completed + usage
+        ORC->>MAL: agent.run (live_system_verifier, T7-n2), released by depends_on
+        ORC->>CON: consolidation.run (every task closed)
+        opt a stopping Guardrails class (personal data, insider information)
+            CON->>ORC: consolidation.held
+            ORC->>OWN: guardrail.review.request
+            OWN->>ORC: guardrail.review.decided (fix / allow)
+            ORC->>CON: consolidation.resume
+        end
+        CON->>ORC: consolidation.completed (BRD, ERD as JSON + MD + PDF, review pack, provenance)
+        ORC->>PUB: publish.request (draft)
+        PUB->>ORC: publish.completed (version URL)
+        ORC->>HUM: review.request (links to the published draft)
+        HUM->>ORC: review.decided (approved / rejected with typed feedback / closed)
+        alt rejected
+            ORC->>HUM: revision.plan (what will be re-run, re-read, reused)
+            ORC->>MAL: agent.run (re-run, for "recheck")
+            opt only for "missing_or_wrong" or "add"
+                ORC->>CTX: context.revise (scoped to the topics concerned)
+                CTX->>ORC: context.completed (new tasks in scope only)
+            end
+        end
+    end
+    alt approved
+        ORC->>CTX: context.update
+        CTX->>ORC: context.updated (case context + past data)
+        ORC->>PUB: publish.request (approved)
+        PUB->>ORC: publish.completed (current version)
+    else closed
+        ORC->>CON: consolidation.finalize (as it stands, open items marked)
+        CON->>ORC: consolidation.completed (final)
+        ORC->>PUB: publish.request (closed)
+        PUB->>ORC: publish.completed
+    end
+    ORC->>ARC: archive.write
+    ARC->>ORC: archive.written (done or closed)

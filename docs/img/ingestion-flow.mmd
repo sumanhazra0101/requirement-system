@@ -1,0 +1,19 @@
+flowchart LR
+    S["Requirement Sources"] --> G["Gateway<br/>shared file checks<br/>picks adapter · sets model policy"]
+    subgraph AD["Adapters in code: one per format (examples)"]
+        direction TB
+        A1["Text"] ~~~ A4["Email"] ~~~ A7["Video"]
+        A2["PDF"] ~~~ A5["Chat export"] ~~~ A8["Image"]
+        A3["Office"] ~~~ A6["Audio"] ~~~ A9["Zip"]
+    end
+    G --> AD
+    AD -->|"typed parts + coverage"| X["To-buffer<br/>LLM-ready parts<br/>coverage check"]
+    X --> GR["Guardrails Service<br/>buffer check"]
+    GR --> U["Upload to S3"]
+    U --> E["Event to<br/>orchestrator"]
+    G -->|reject| R["Reject package"]
+    AD -->|format check failed| R
+    GR -->|invalid content| R
+    MG["Model gateway<br/>enforces model policy"]
+    AD -.->|"speech-to-text, OCR"| MG
+    GR -.->|"classifier, vision check"| MG
