@@ -1,0 +1,57 @@
+{
+  "case_id": "RC-2026-0003",
+  "version": 1,
+  "requirements": {
+    "FR-01": {
+      "topic_ids": [
+        "T1"
+      ],
+      "task_ids": [],
+      "part_ids": [
+        "part_1ee86ece_e1_0003"
+      ],
+      "policy_ids": [],
+      "feedback_ids": []
+    },
+    "FR-02": {
+      "topic_ids": [
+        "T2"
+      ],
+      "task_ids": [],
+      "part_ids": [
+        "part_1ee86ece_e1_0003"
+      ],
+      "policy_ids": [],
+      "feedback_ids": []
+    },
+    "FR-03": {
+      "topic_ids": [
+        "T3"
+      ],
+      "task_ids": [],
+      "part_ids": [
+        "part_1ee86ece_e1_0003"
+      ],
+      "policy_ids": [],
+      "feedback_ids": []
+    }
+  },
+  "open_questions": {
+    "T1-n5": {
+      "topic_ids": [
+        "T1"
+      ],
+      "part_ids": [
+        "part_1ee86ece_e1_0003"
+      ]
+    },
+    "T1-n6": {
+      "topic_ids": [
+        "T1"
+      ],
+      "part_ids": [
+        "part_1ee86ece_e1_0003"
+      ]
+    }
+  }
+}

@@ -27,9 +27,15 @@ class ClaudeServiceEngine:
         self.url, self.model, self.timeout = url, model, timeout
         # Claude Code loads the CLAUDE.md of the folder it runs in into every call; the proxy's default folder has one that
         # asks the model to write out its thinking, which Sonnet 5.5 declines even for "say hello" (reasoning_extraction)
-        self.workdir = Path(workdir).resolve()
-        self.workdir.mkdir(parents=True, exist_ok=True)
+        self.workdir = Path(workdir)
         self.post = httpx.post
+
+    def folder(self) -> str:
+        # resolved on every call: a path fixed at start-up goes stale when the project folder is renamed, and the
+        # service runs a missing folder in its own one, CLAUDE.md and all
+        folder = self.workdir.resolve()
+        folder.mkdir(parents=True, exist_ok=True)
+        return str(folder)
 
     def complete(self, request):
         system = request.system if isinstance(request.system, str) else _text(request.system or [])
@@ -38,7 +44,7 @@ class ClaudeServiceEngine:
         try:
             # one attempt: the gateway decides what is worth retrying (a refusal never is)
             r = self.post(self.url, json={"prompt": prompt, "model": self.model, "max_retries": 1,
-                                          "working_dir": str(self.workdir)}, timeout=self.timeout)
+                                          "working_dir": self.folder()}, timeout=self.timeout)
             r.raise_for_status()
             body = r.json()
         except httpx.TransportError as e:  # the service is down or too slow: the next model

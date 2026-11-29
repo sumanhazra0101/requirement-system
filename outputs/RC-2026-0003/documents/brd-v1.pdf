@@ -1,0 +1,206 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R /Annots [] >>
+endobj
+6 0 obj
+<< /Length 3480 >>
+stream
+BT /F2 9 Tf 50 812 Td (ai and security for Globex - draft) Tj ET
+BT /F2 15 Tf 50 772 Td (Business Requirements Document: ai and security for Globex) Tj ET
+BT /F1 9 Tf 50 759 Td () Tj ET
+BT /F1 9 Tf 50 746 Td (Case RC-2026-0003 � Document brd-RC-2026-0003 � Version 1 � Round 1) Tj ET
+BT /F1 9 Tf 50 733 Td (Status: DRAFT, awaiting review � Generated 29 Nov 2026, 23:40 UTC) Tj ET
+BT /F1 9 Tf 50 720 Td (Content hash sha256:09d690568d8aa0923653f4aca8b4374ab636b3efea280dae3b227f4467c2ffb4) Tj ET
+BT /F1 9 Tf 50 707 Td () Tj ET
+BT /F2 12 Tf 50 694 Td (How to read this document) Tj ET
+BT /F1 9 Tf 50 681 Td () Tj ET
+BT /F1 9 Tf 50 668 Td (Each requirement says what is needed and why. Every reason under Why comes only from the evidence it) Tj ET
+BT /F1 9 Tf 50 655 Td (cites; nothing in it is new information. Checks show what was verified against live systems and) Tj ET
+BT /F1 9 Tf 50 642 Td (policies. Marks show where a requirement doesn't match a policy, rests on something unconfirmed, or) Tj ET
+BT /F1 9 Tf 50 629 Td (is incomplete. Evidence references \(E for case material, F for findings, P for policies\) are listed) Tj ET
+BT /F1 9 Tf 50 616 Td (at the end.) Tj ET
+BT /F1 9 Tf 50 603 Td () Tj ET
+BT /F2 12 Tf 50 590 Td (Summary) Tj ET
+BT /F1 9 Tf 50 577 Td () Tj ET
+BT /F1 9 Tf 50 564 Td () Tj ET
+BT /F1 9 Tf 50 551 Td () Tj ET
+BT /F1 9 Tf 50 538 Td (Requirements   3 \(3 not yet set\)) Tj ET
+BT /F1 9 Tf 50 525 Td (Open questions   2) Tj ET
+BT /F1 9 Tf 50 512 Td (Marks   3, on FR-01, FR-02, FR-03) Tj ET
+BT /F1 9 Tf 50 499 Td (Estimates pending   3 \(from engineering\)) Tj ET
+BT /F1 9 Tf 50 486 Td (Sources   internal_note_2026-11-25.md) Tj ET
+BT /F1 9 Tf 50 473 Td () Tj ET
+BT /F2 12 Tf 50 460 Td (Background) Tj ET
+BT /F1 9 Tf 50 447 Td () Tj ET
+BT /F1 9 Tf 50 434 Td (RC-2026-0142 was approved on 29 October 2026 and set the group scope. [E1]) Tj ET
+BT /F1 9 Tf 50 421 Td () Tj ET
+BT /F1 9 Tf 50 408 Td (The earlier case, RC-2026-0098, set the scope for the Pune entity only. [E1]) Tj ET
+BT /F1 9 Tf 50 395 Td () Tj ET
+BT /F1 9 Tf 50 382 Td (Arjun's "logging only until the end of March" is the Pune exception from RC-2026-0098. [E1]) Tj ET
+BT /F1 9 Tf 50 369 Td () Tj ET
+BT /F1 9 Tf 50 356 Td () Tj ET
+BT /F2 12 Tf 50 343 Td (Constraints) Tj ET
+BT /F1 9 Tf 50 330 Td () Tj ET
+BT /F1 9 Tf 50 317 Td (Allowing it for one team means a new rule, and Globex would have to sanction it on their side first.) Tj ET
+BT /F1 9 Tf 50 304 Td ([E1]) Tj ET
+BT /F1 9 Tf 50 291 Td () Tj ET
+BT /F1 9 Tf 50 278 Td () Tj ET
+BT /F2 12 Tf 50 265 Td (Dependencies) Tj ET
+BT /F1 9 Tf 50 252 Td () Tj ET
+BT /F1 9 Tf 50 239 Td (Paste control with data profiles is ticket DLP-544. [E1]) Tj ET
+BT /F1 9 Tf 50 226 Td () Tj ET
+BT /F1 9 Tf 50 213 Td () Tj ET
+BT /F2 12 Tf 50 200 Td (Requirements) Tj ET
+BT /F1 9 Tf 50 187 Td () Tj ET
+BT /F2 11 Tf 50 174 Td (FR-01: Block Restricted data) Tj ET
+BT /F1 9 Tf 50 161 Td () Tj ET
+BT /F1 9 Tf 50 148 Td (The solution shall block Restricted data for internal tools, as set by the approved group) Tj ET
+BT /F1 9 Tf 50 135 Td (requirement.) Tj ET
+BT /F1 9 Tf 50 122 Td () Tj ET
+BT /F1 9 Tf 50 109 Td () Tj ET
+BT /F1 9 Tf 50 96 Td () Tj ET
+BT /F1 9 Tf 50 83 Td (Criticality   Not set \(no source states it\)) Tj ET
+BT /F1 6.5 Tf 50 25 Td (RC-2026-0003 - brd-RC-2026-0003 v1 - draft - page 1 of 3 - sha256:09d690568d8aa0923653f4aca8b4374ab636b3efea280dae3b227f4467c2ffb4) Tj ET
+q 0.85 g BT /F2 60 Tf 0.7071 0.7071 -0.7071 0.7071 150 250 Tm (DRAFT) Tj ET Q
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R /Annots [] >>
+endobj
+8 0 obj
+<< /Length 3381 >>
+stream
+BT /F2 9 Tf 50 812 Td (ai and security for Globex - draft) Tj ET
+BT /F1 9 Tf 50 772 Td () Tj ET
+BT /F1 9 Tf 50 759 Td (Why) Tj ET
+BT /F1 9 Tf 50 746 Td () Tj ET
+BT /F1 9 Tf 50 733 Td (1. The approved group requirement for internal tools says Restricted data is blocked. [E1]) Tj ET
+BT /F1 9 Tf 50 720 Td () Tj ET
+BT /F1 9 Tf 50 707 Td (Checks) Tj ET
+BT /F1 9 Tf 50 694 Td () Tj ET
+BT /F1 9 Tf 50 681 Td (- Not verified against a live system) Tj ET
+BT /F1 9 Tf 50 668 Td () Tj ET
+BT /F1 9 Tf 50 655 Td (Marks) Tj ET
+BT /F1 9 Tf 50 642 Td () Tj ET
+BT /F1 9 Tf 50 629 Td (- ! Ambiguous: FR-01 'block Restricted data for internal tools, as set by the approved group) Tj ET
+BT /F1 9 Tf 50 616 Td (requirement' does not say whether it covers DevAssist in Pune, which has a logging-only exception) Tj ET
+BT /F1 9 Tf 50 603 Td (until the end of March. This is open question T1-n6.) Tj ET
+BT /F1 9 Tf 50 590 Td () Tj ET
+BT /F2 11 Tf 50 577 Td (FR-02: Block source-code uploads) Tj ET
+BT /F1 9 Tf 50 564 Td () Tj ET
+BT /F1 9 Tf 50 551 Td (The solution shall block source-code uploads for everyone.) Tj ET
+BT /F1 9 Tf 50 538 Td () Tj ET
+BT /F1 9 Tf 50 525 Td () Tj ET
+BT /F1 9 Tf 50 512 Td () Tj ET
+BT /F1 9 Tf 50 499 Td (Criticality   Not set \(no source states it\)) Tj ET
+BT /F1 9 Tf 50 486 Td () Tj ET
+BT /F1 9 Tf 50 473 Td (Why) Tj ET
+BT /F1 9 Tf 50 460 Td () Tj ET
+BT /F1 9 Tf 50 447 Td (1. Priya states that source-code upload blocking is live for everyone. [E1]) Tj ET
+BT /F1 9 Tf 50 434 Td () Tj ET
+BT /F1 9 Tf 50 421 Td (Therefore: The control is described as covering everyone. It is written as a requirement without) Tj ET
+BT /F1 9 Tf 50 408 Td (asserting that it is already live, because the lookups did not confirm the current state.) Tj ET
+BT /F1 9 Tf 50 395 Td () Tj ET
+BT /F1 9 Tf 50 382 Td (Checks) Tj ET
+BT /F1 9 Tf 50 369 Td () Tj ET
+BT /F1 9 Tf 50 356 Td (- Not verified against a live system) Tj ET
+BT /F1 9 Tf 50 343 Td () Tj ET
+BT /F1 9 Tf 50 330 Td (Marks) Tj ET
+BT /F1 9 Tf 50 317 Td () Tj ET
+BT /F1 9 Tf 50 304 Td (- ! Unconfirmed basis: FR-02 'block source-code uploads for everyone' rests on 'Priya thinks source-) Tj ET
+BT /F1 9 Tf 50 291 Td (code upload blocking is live for everyone', and the lookups did not confirm it.) Tj ET
+BT /F1 9 Tf 50 278 Td () Tj ET
+BT /F2 11 Tf 50 265 Td (FR-03: Weekly summary user ranking) Tj ET
+BT /F1 9 Tf 50 252 Td () Tj ET
+BT /F1 9 Tf 50 239 Td (The solution shall rank users in the weekly summary.) Tj ET
+BT /F1 9 Tf 50 226 Td () Tj ET
+BT /F1 9 Tf 50 213 Td () Tj ET
+BT /F1 9 Tf 50 200 Td () Tj ET
+BT /F1 9 Tf 50 187 Td (User need   Priya asked for a weekly summary that ranks users.) Tj ET
+BT /F1 9 Tf 50 174 Td (Criticality   Not set \(no source states it\)) Tj ET
+BT /F1 9 Tf 50 161 Td () Tj ET
+BT /F1 9 Tf 50 148 Td (Why) Tj ET
+BT /F1 9 Tf 50 135 Td () Tj ET
+BT /F1 9 Tf 50 122 Td (1. The weekly summary Priya asked for ranks users. [E1]) Tj ET
+BT /F1 9 Tf 50 109 Td () Tj ET
+BT /F1 9 Tf 50 96 Td (Therefore: The solution shall rank users in the weekly summary, as the quoted part states. The) Tj ET
+BT /F1 9 Tf 50 83 Td (ranking criteria are not stated and are an open item.) Tj ET
+BT /F1 6.5 Tf 50 25 Td (RC-2026-0003 - brd-RC-2026-0003 v1 - draft - page 2 of 3 - sha256:09d690568d8aa0923653f4aca8b4374ab636b3efea280dae3b227f4467c2ffb4) Tj ET
+q 0.85 g BT /F2 60 Tf 0.7071 0.7071 -0.7071 0.7071 150 250 Tm (DRAFT) Tj ET Q
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R /Annots [11 0 R] >>
+endobj
+10 0 obj
+<< /Length 2123 >>
+stream
+BT /F2 9 Tf 50 812 Td (ai and security for Globex - draft) Tj ET
+BT /F1 9 Tf 50 772 Td () Tj ET
+BT /F1 9 Tf 50 759 Td (Checks) Tj ET
+BT /F1 9 Tf 50 746 Td () Tj ET
+BT /F1 9 Tf 50 733 Td (- Not verified against a live system) Tj ET
+BT /F1 9 Tf 50 720 Td () Tj ET
+BT /F1 9 Tf 50 707 Td (Marks) Tj ET
+BT /F1 9 Tf 50 694 Td () Tj ET
+BT /F1 9 Tf 50 681 Td (- ! Ambiguous: FR-03 'shall rank users in the weekly summary' gives no ranking criterion, so two) Tj ET
+BT /F1 9 Tf 50 668 Td (engineers would rank by different measures.) Tj ET
+BT /F1 9 Tf 50 655 Td () Tj ET
+BT /F2 12 Tf 50 642 Td (Open questions) Tj ET
+BT /F1 9 Tf 50 629 Td () Tj ET
+BT /F1 9 Tf 50 616 Td (Question   Raised) Tj ET
+BT /F1 9 Tf 50 603 Td () Tj ET
+BT /F1 9 Tf 50 590 Td (Q1   Allowing it for one team means a new rule, and Globex would have to sanction it on their side) Tj ET
+BT /F1 9 Tf 50 577 Td (first.   internal_note_2026-11-25.md, Internal note: Globex follow-up \(Northwind Cyber only\), line 8) Tj ET
+BT /F1 9 Tf 50 564 Td ([E1]) Tj ET
+BT /F1 9 Tf 50 551 Td (Q2   Someone needs to say which one applies to DevAssist in Pune.   internal_note_2026-11-25.md,) Tj ET
+BT /F1 9 Tf 50 538 Td (Internal note: Globex follow-up \(Northwind Cyber only\), line 8 [E1]) Tj ET
+BT /F1 9 Tf 50 525 Td () Tj ET
+BT /F2 12 Tf 50 512 Td (Notes from the checks) Tj ET
+BT /F1 9 Tf 50 499 Td () Tj ET
+BT /F1 9 Tf 50 486 Td (- Topic T4 has neither a requirement nor an open question.) Tj ET
+BT /F1 9 Tf 50 473 Td () Tj ET
+BT /F2 12 Tf 50 460 Td (Evidence and sources) Tj ET
+BT /F1 9 Tf 50 447 Td () Tj ET
+BT /F1 9 Tf 50 434 Td (Ref   Where   Quote) Tj ET
+BT /F1 9 Tf 50 421 Td () Tj ET
+BT /F1 9 Tf 50 408 Td (E1   internal_note_2026-11-25.md, Internal note: Globex follow-up \(Northwind Cyber only\), line 8) Tj ET
+BT /F1 9 Tf 50 395 Td ("The approved group requirement for internal tools says Restricted data is blocked.") Tj ET
+BT /F1 6.5 Tf 50 25 Td (RC-2026-0003 - brd-RC-2026-0003 v1 - draft - page 3 of 3 - sha256:09d690568d8aa0923653f4aca8b4374ab636b3efea280dae3b227f4467c2ffb4) Tj ET
+q 0.85 g BT /F2 60 Tf 0.7071 0.7071 -0.7071 0.7071 150 250 Tm (DRAFT) Tj ET Q
+endstream
+endobj
+11 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 406 70 417] /Border [0 0 0] /A << /S /URI /URI (/cases/RC-2026-0003/parts/part_1ee86ece_e1_0003) >> >>
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000127 00000 n 
+0000000224 00000 n 
+0000000326 00000 n 
+0000000473 00000 n 
+0000004005 00000 n 
+0000004152 00000 n 
+0000007585 00000 n 
+0000007739 00000 n 
+0000009915 00000 n 
+trailer
+<< /Size 12 /Root 1 0 R >>
+startxref
+10075
+%%EOF

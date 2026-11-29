@@ -1,0 +1,156 @@
+{
+  "doc": "erd",
+  "doc_id": "erd-RC-2026-0003",
+  "case_id": "RC-2026-0003",
+  "title": "ai and security for Globex",
+  "version": 1,
+  "round": 1,
+  "status": "draft",
+  "generated_at": "2026-11-29T23:40:03.453959Z",
+  "content_sha256": "64cc0c6f95fd03035d4da0a9f7b7d984313744446010d31108f8eb12a6b9ad84",
+  "approval": null,
+  "summary": {
+    "requirements": 3,
+    "by_criticality": {
+      "unset": 3
+    },
+    "open_questions": 2,
+    "marks": 3,
+    "pending_estimates": 3,
+    "sources": [
+      "internal_note_2026-11-25.md"
+    ]
+  },
+  "requirements": [
+    {
+      "req_id": "FR-01",
+      "title": "Block Restricted data",
+      "summary": "The solution shall block Restricted data for internal tools, as set by the approved group requirement.",
+      "details": "Enforcement: blocked",
+      "type": "FR",
+      "acceptance_criteria": [
+        "When Restricted data is submitted to an internal tool covered by the approved group requirement, the request is blocked."
+      ],
+      "acceptance_source": "proposed",
+      "estimate": null,
+      "criticality": null,
+      "tracked_in": null,
+      "why": [
+        {
+          "n": 1,
+          "text": "The approved group requirement for internal tools says Restricted data is blocked.",
+          "cite": "E1"
+        }
+      ],
+      "conclusion": null,
+      "checks": {
+        "verified_against": [],
+        "policies": []
+      },
+      "marks": [
+        {
+          "mark": "Ambiguous",
+          "detail": "FR-01 'block Restricted data for internal tools, as set by the approved group requirement' does not say whether it covers DevAssist in Pune, which has a logging-only exception until the end of March. This is open question T1-n6."
+        }
+      ],
+      "unverified": false
+    },
+    {
+      "req_id": "FR-02",
+      "title": "Block source-code uploads",
+      "summary": "The solution shall block source-code uploads for everyone.",
+      "details": "User group: everyone",
+      "type": "FR",
+      "acceptance_criteria": [
+        "A user in any user group who attempts to upload a source-code file is blocked.",
+        "The block applies equally to every user, with no user excluded."
+      ],
+      "acceptance_source": "proposed",
+      "estimate": null,
+      "criticality": null,
+      "tracked_in": null,
+      "why": [
+        {
+          "n": 1,
+          "text": "Priya states that source-code upload blocking is live for everyone.",
+          "cite": "E1"
+        }
+      ],
+      "conclusion": "The control is described as covering everyone. It is written as a requirement without asserting that it is already live, because the lookups did not confirm the current state.",
+      "checks": {
+        "verified_against": [],
+        "policies": []
+      },
+      "marks": [
+        {
+          "mark": "Unconfirmed basis",
+          "detail": "FR-02 'block source-code uploads for everyone' rests on 'Priya thinks source-code upload blocking is live for everyone', and the lookups did not confirm it."
+        }
+      ],
+      "unverified": false
+    },
+    {
+      "req_id": "FR-03",
+      "title": "Weekly summary user ranking",
+      "summary": "The solution shall rank users in the weekly summary.",
+      "details": "",
+      "type": "FR",
+      "acceptance_criteria": [
+        "The weekly summary lists users in rank order.",
+        "Each user listed in the weekly summary shows a rank position."
+      ],
+      "acceptance_source": "proposed",
+      "estimate": null,
+      "criticality": null,
+      "tracked_in": null,
+      "why": [
+        {
+          "n": 1,
+          "text": "The weekly summary Priya asked for ranks users.",
+          "cite": "E1"
+        }
+      ],
+      "conclusion": "The solution shall rank users in the weekly summary, as the quoted part states. The ranking criteria are not stated and are an open item.",
+      "checks": {
+        "verified_against": [],
+        "policies": []
+      },
+      "marks": [
+        {
+          "mark": "Ambiguous",
+          "detail": "FR-03 'shall rank users in the weekly summary' gives no ranking criterion, so two engineers would rank by different measures."
+        }
+      ],
+      "unverified": false
+    }
+  ],
+  "open_questions": [
+    {
+      "id": "Q1",
+      "question_id": "T1-n5",
+      "question": "Allowing it for one team means a new rule, and Globex would have to sanction it on their side first.",
+      "cite": "E1"
+    },
+    {
+      "id": "Q2",
+      "question_id": "T1-n6",
+      "question": "Someone needs to say which one applies to DevAssist in Pune.",
+      "cite": "E1"
+    }
+  ],
+  "review_notes": [
+    {
+      "note": "Topic T4 has neither a requirement nor an open question.",
+      "req_ids": []
+    }
+  ],
+  "decisions_in_review": [],
+  "evidence": {
+    "E1": {
+      "kind": "document",
+      "where": "internal_note_2026-11-25.md, Internal note: Globex follow-up (Northwind Cyber only), line 8",
+      "part_id": "part_1ee86ece_e1_0003",
+      "quote": "The approved group requirement for internal tools says Restricted data is blocked."
+    }
+  }
+}

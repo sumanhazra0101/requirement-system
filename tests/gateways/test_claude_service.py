@@ -1,4 +1,6 @@
 """A model behind the local Claude HTTP service: POST {"prompt", "model"} -> {"success", "output", "error"}."""
+from pathlib import Path
+
 import dspy
 import httpx
 import pytest
@@ -97,3 +99,16 @@ def test_calls_run_in_a_folder_with_no_project_instructions(tmp_path):
     folder = sent[0][1]["working_dir"]
     assert folder == str(SETTINGS.claude_service_workdir.resolve()) and not any(
         (p / "CLAUDE.md").exists() for p in [SETTINGS.claude_service_workdir.resolve(), *SETTINGS.claude_service_workdir.resolve().parents])
+
+
+def test_calls_still_name_a_real_folder_after_the_project_folder_is_renamed(tmp_path, monkeypatch):
+    """A server started before the project folder was renamed kept sending the old path; the service, finding no such
+    folder, ran Claude in its own folder, whose CLAUDE.md brought the reasoning_extraction refusals back."""
+    (tmp_path / "old").mkdir()
+    monkeypatch.chdir(tmp_path / "old")
+    sent = []
+    lm = lm_with({"success": True, "output": '{"answer": "ok"}'}, sent)
+    (tmp_path / "old").rename(tmp_path / "new")
+    ask(lm)
+    folder = sent[0][1]["working_dir"]
+    assert Path(folder).is_dir() and Path(folder).is_relative_to((tmp_path / "new").resolve())

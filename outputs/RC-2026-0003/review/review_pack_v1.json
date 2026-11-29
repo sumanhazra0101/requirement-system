@@ -1,0 +1,164 @@
+{
+  "case_id": "RC-2026-0003",
+  "round": 1,
+  "review_pack_version": 1,
+  "requirements": [
+    {
+      "req_id": "FR-01",
+      "statement": "The solution shall block Restricted data for internal tools, as set by the approved group requirement.",
+      "rationale_ref": "FR-01",
+      "marks": [
+        "Critic: ambiguous"
+      ]
+    },
+    {
+      "req_id": "FR-02",
+      "statement": "The solution shall block source-code uploads for everyone.",
+      "rationale_ref": "FR-02",
+      "marks": [
+        "Critic: unconfirmed basis"
+      ]
+    },
+    {
+      "req_id": "FR-03",
+      "statement": "The solution shall rank users in the weekly summary.",
+      "rationale_ref": "FR-03",
+      "marks": [
+        "Critic: ambiguous"
+      ]
+    }
+  ],
+  "rationales": {
+    "FR-01": [
+      {
+        "n": 1,
+        "type": "evidence",
+        "text": "The approved group requirement for internal tools says Restricted data is blocked.",
+        "source": {
+          "quote": "The approved group requirement for internal tools says Restricted data is blocked.",
+          "part_id": "part_1ee86ece_e1_0003",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      }
+    ],
+    "FR-02": [
+      {
+        "n": 1,
+        "type": "evidence",
+        "text": "Priya states that source-code upload blocking is live for everyone.",
+        "source": {
+          "quote": "Priya thinks source-code upload blocking is live for everyone.",
+          "part_id": "part_1ee86ece_e1_0003",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 2,
+        "type": "inference",
+        "text": "The control is described as covering everyone. It is written as a requirement without asserting that it is already live, because the lookups did not confirm the current state.",
+        "source": null,
+        "from": [
+          1
+        ]
+      }
+    ],
+    "FR-03": [
+      {
+        "n": 1,
+        "type": "evidence",
+        "text": "The weekly summary Priya asked for ranks users.",
+        "source": {
+          "quote": "The weekly summary Priya asked for ranks users.",
+          "part_id": "part_1ee86ece_e1_0003",
+          "task_id": null,
+          "source_id": null,
+          "policy_id": null,
+          "version": null,
+          "feedback_id": null
+        },
+        "from": null
+      },
+      {
+        "n": 2,
+        "type": "inference",
+        "text": "The solution shall rank users in the weekly summary, as the quoted part states. The ranking criteria are not stated and are an open item.",
+        "source": null,
+        "from": [
+          1
+        ]
+      }
+    ]
+  },
+  "open_questions": [
+    {
+      "question_id": "T1-n5",
+      "question": "Allowing it for one team means a new rule, and Globex would have to sanction it on their side first.",
+      "source_quote": "Allowing it for one team means a new rule, and Globex would have to sanction it on their side first.",
+      "part_id": "part_1ee86ece_e1_0003"
+    },
+    {
+      "question_id": "T1-n6",
+      "question": "Someone needs to say which one applies to DevAssist in Pune.",
+      "source_quote": "Someone needs to say which one applies to DevAssist in Pune.",
+      "part_id": "part_1ee86ece_e1_0003"
+    }
+  ],
+  "policy_marks": [],
+  "critic_notes": [
+    {
+      "finding_id": "cr-r1-02",
+      "req_id": "FR-02",
+      "req_ids": null,
+      "note": "FR-02 'block source-code uploads for everyone' rests on 'Priya thinks source-code upload blocking is live for everyone', and the lookups did not confirm it."
+    },
+    {
+      "finding_id": "cr-r1-03",
+      "req_id": "FR-01",
+      "req_ids": null,
+      "note": "FR-01 'block Restricted data for internal tools, as set by the approved group requirement' does not say whether it covers DevAssist in Pune, which has a logging-only exception until the end of March. This is open question T1-n6."
+    },
+    {
+      "finding_id": "cr-r1-04",
+      "req_id": "FR-03",
+      "req_ids": null,
+      "note": "FR-03 'shall rank users in the weekly summary' gives no ranking criterion, so two engineers would rank by different measures."
+    },
+    {
+      "finding_id": "cr-r1-01",
+      "req_id": null,
+      "req_ids": null,
+      "note": "Topic T4 has neither a requirement nor an open question."
+    }
+  ],
+  "unverified": [],
+  "pending_estimates": [
+    "FR-01",
+    "FR-02",
+    "FR-03"
+  ],
+  "feedback_resolution": [],
+  "changes_since_last_round": null,
+  "feedback_types": [
+    "answer",
+    "edit",
+    "remove",
+    "accept_flag",
+    "recheck",
+    "missing_or_wrong",
+    "add"
+  ],
+  "not_drafted": [],
+  "rules_only": [],
+  "policy_unchecked": [],
+  "allowed_findings": []
+}
