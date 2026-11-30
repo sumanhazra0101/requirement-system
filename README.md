@@ -6,6 +6,15 @@ Markdown and PDF, where every requirement says *why*, with its evidence.
 
 The sample case, **RC-2026-0142**, is a fictional bank asking for GenAI data-loss prevention.
 
+## Submission
+
+| What | Where |
+| --- | --- |
+| Candidate-created enterprise dataset | [`dataset/`](dataset/) (the sample case's input files: [`dataset/cases/RC-2026-0142/`](dataset/cases/RC-2026-0142/)) |
+| Sample generated output | [`outputs/RC-2026-0142/`](outputs/RC-2026-0142/) (BRD and ERD in [`documents/`](outputs/RC-2026-0142/documents/)) |
+| Architecture and design | [`architecture/architecture-and-design.pdf`](architecture/architecture-and-design.pdf) |
+| AI as digital labour | [`architecture/Ai-as-digital-labour.pdf`](architecture/Ai-as-digital-labour.pdf) |
+
 ## How it works
 
 ```
@@ -126,6 +135,7 @@ make test
 | `config/`, `policies/` | Configuration, prompt templates, agent definitions, policies |
 | `dataset/` | The sample case's input files, an earlier case, mock systems, scripted reviews, an answer key, unseen input |
 | `data/knowledge/` | Researched documents for the knowledge base |
+| `architecture/` | Architecture and design, and AI as digital labour (PDF) |
 | `docs/` | Design documents |
 | `ui/` | The React UI |
 | `outputs/` | The sample run |
