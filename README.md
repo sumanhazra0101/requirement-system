@@ -28,6 +28,9 @@ package ──► Ingestion ──► Orchestrator ──► Context Brain ─�
 - **Evidence trail:** model steps write numbered notes that cite their inputs; code checks them before they are used.
 - **Observability:** one trace per case (Jaeger), and per-step latency, model calls, cost and failures.
 
+## video recording
+https://drive.google.com/file/d/11JtWsu9yH_VyAydf0k4AprhzyrRJv7f4/view?usp=drive_link
+
 ## Prerequisites
 
 - macOS or Linux, 8 GB RAM, Docker with Compose v2
